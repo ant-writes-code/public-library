@@ -1,8 +1,14 @@
-# Library 1.0.0
+# Library 1.0.1
 
 **Download Library.html** and double-click it to open Library in a desktop browser. If you prefer a smaller download, extract the same file from **Library.zip**. You only need one of these downloads.
 
-Browse books, audiobooks, films, datasets and art offline. Connect to the internet when you want to open the full work on its provider’s website.
+## What changed
+
+- Library now checks book and video links before displaying them. The YouTube label appears only for links to YouTube.
+- The optional local development server now serves a fixed set of files and content types. Restart it after rebuilding the interface.
+- The [README](https://github.com/ant-writes-code/public-library#how-to-access-it) explains why I built Library and how to download it.
+
+The catalog is unchanged from [1.0.0](https://github.com/ant-writes-code/public-library/releases/tag/v1.0.0). To get these fixes, download the new file. Existing copies stay offline and do not update themselves.
 
 ## Explore
 

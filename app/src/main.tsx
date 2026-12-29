@@ -804,13 +804,22 @@ function Browse({ params: p, info }: { params: Filters; info: Info }) {
   )
 }
 
-function Link({ href, children }: { href?: string; children: ReactNode }) {
-  return href && /^https?:\/\//.test(href) ? (
-    <a href={href} target="_blank" rel="noopener noreferrer">
-      {children}
+function Link({ href, children }: { href?: string; children?: ReactNode }) {
+  if (!href) return null
+  let target: URL
+  try {
+    target = new URL(href)
+  } catch {
+    return null
+  }
+  if (target.protocol !== 'https:' || target.username || target.password || target.port) return null
+  const youtube = target.hostname === 'www.youtube.com' || target.hostname === 'youtube.com'
+  return (
+    <a href={target.href} target="_blank" rel="noopener noreferrer">
+      {children ?? (youtube ? 'YouTube' : 'View source')}
       <ArrowUpRight size={16} />
     </a>
-  ) : null
+  )
 }
 function duration(seconds: number) {
   if (!seconds) return ''
@@ -847,7 +856,7 @@ function VideoLinks({ book, query, source, language }: {
               <p>{[v.source, v.language !== 'Unknown' && v.language, duration(v.seconds || 0)].filter(Boolean).join(' · ')}</p>
               <p>{v.rights}</p>
             </div>
-            <Link href={v.url}>{v.url.includes('youtube.com') ? 'YouTube' : 'View source'}</Link>
+            <Link href={v.url} />
           </div>
         ))}
       </div>

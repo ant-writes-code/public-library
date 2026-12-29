@@ -87,6 +87,7 @@ def main():
             expect(first).to_contain_text("Great Depression")
             lecture = "https://www.youtube.com/watch?v=0ZLNbxWH8Lc"
             expect(first.locator("a")).to_have_attribute("href", lecture)
+            expect(first.locator("a")).to_have_text("YouTube")
             check_link(lecture)
             dialog.get_by_role("button", name="Save video · Financial Markets").click()
             dialog.get_by_role("button", name="Close video").click()
@@ -126,6 +127,33 @@ def main():
             check_link("https://archive.org/details/79074TheRiver_201601")
             expect(page.locator("iframe, video, audio")).to_have_count(0)
             fits_mobile()
+
+            # Exercise untrusted metadata in memory, without following any links.
+            dialog.get_by_role("button", name="Close video").click()
+            expect(dialog).to_have_count(0)
+            page.evaluate("""() => {
+                const library = window.portableLibrary
+                const query = library.query
+                library.query = async (path, signal) => {
+                    const work = await query(path, signal)
+                    if (!path.startsWith('/api/book?')) return work
+                    const urls = [
+                        'https://archive.org/details/youtube.com',
+                        'https://youtube.com.example.org/',
+                        'https://user@www.youtube.com/', 'https://archive.org:8443/',
+                        'http://www.youtube.com/', 'invalid'
+                    ]
+                    return {...work, wikipedia: 'data:,invalid',
+                        videos: urls.map(url => ({...work.videos[0], url}))}
+                }
+            }""")
+            card("The River").click()
+            expect(dialog.locator(".version")).to_have_count(6)
+            links = dialog.locator(".version a")
+            expect(links).to_have_text(["View source", "View source"])
+            expect(links.first).to_have_attribute("href", "https://archive.org/details/youtube.com")
+            expect(links.last).to_have_attribute("href", "https://youtube.com.example.org/")
+            expect(dialog.get_by_role("link", name="Wikipedia")).to_have_count(0)
             if errors:
                 raise AssertionError(errors)
             print("Passed offline mixed search, course filtering, lecture, save/reload, provider and mobile checks.")

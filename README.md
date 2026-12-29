@@ -1,12 +1,12 @@
 # Library
 
-**114,797 works. 40 curated collections. 416 interactive charts. One HTML file.**
+I’ve always been fascinated by how much free knowledge is out there on sites like [Project Gutenberg](https://www.gutenberg.org/) and [LibriVox](https://librivox.org/). But I find that many sites like those are often thin slices of information (e.g., just ebooks) and have UI/UX that's hard to navigate. Hence, this project!
+
+This is my attempt at bringing together dispersed, free knowledge sources into one "public library" that makes it easy to search for works on topics you're interested in and even easier to discover works you may be interested in but have never heard of before. **114,797 works. 40 curated collections. 416 interactive charts. One HTML file.**
+
+## How to access it
 
 **[Open Library.html on GitHub](https://github.com/ant-writes-code/public-library/blob/main/Library.html)** and click the **↓ Download raw file** button in the upper right. That’s the only file you need (about 24 MB). You can download it even if GitHub says it’s too large to preview.
-
-I’ve always been fascinated by how much people have made freely available on sites like [Project Gutenberg](https://www.gutenberg.org/) and [LibriVox](https://librivox.org/). But I often got stuck at the search box. What do you type when you don’t know what you’re looking for yet?
-
-I built Library to make it easier to follow a question across books, audiobooks, films, datasets and art. I also wanted the fun of wandering the shelves and finding unexpected connections.
 
 ## Get started
 

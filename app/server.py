@@ -5,7 +5,6 @@ from difflib import get_close_matches
 import contextlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
-import mimetypes
 import re
 import sqlite3
 from urllib.parse import urlsplit, parse_qsl, unquote
@@ -332,6 +331,25 @@ def find(db, params):
     return result
 
 
+class LibraryServer(ThreadingHTTPServer):
+    """Serve a fixed snapshot of the UI. Request paths are only lookup keys."""
+
+    def __init__(self, address, dist=DIST):
+        types = {
+            ".html": "text/html", ".css": "text/css", ".js": "text/javascript",
+            ".woff2": "font/woff2", ".webp": "image/webp", ".svg": "image/svg+xml",
+            ".jpg": "image/jpeg", ".txt": "text/plain", ".zip": "application/zip",
+        }
+        self.assets = {}
+        for file in dist.rglob("*"):
+            if file.is_symlink() or not file.is_file():
+                continue
+            name = "/" + file.relative_to(dist).as_posix()
+            mime = types.get(file.suffix.lower(), "application/octet-stream")
+            self.assets[name] = (file.read_bytes(), mime)
+        super().__init__(address, Handler)
+
+
 class Handler(BaseHTTPRequestHandler):
     def log_request(self, code="-", size="-"):
         # Search terms and saved-book IDs are personal, even in a local terminal.
@@ -356,13 +374,10 @@ class Handler(BaseHTTPRequestHandler):
         url = urlsplit(self.path)
         path = unquote(url.path)
         if not path.startswith("/api/"):
-            file = (DIST / (path.lstrip("/") or "index.html")).resolve()
-            if not file.is_relative_to(DIST) or not file.is_file():
+            asset = self.server.assets.get("/index.html" if path == "/" else path)
+            if asset is None:
                 return self.send_error(404)
-            return self.send(
-                file.read_bytes(),
-                mimetypes.guess_type(file.name)[0] or "application/octet-stream",
-            )
+            return self.send(*asset)
         if path == "/api/notices":
             return self.send(source_notices().encode("utf-8"), "text/plain; charset=utf-8")
         params = dict(parse_qsl(url.query))
@@ -399,9 +414,8 @@ if __name__ == "__main__":
     config = parser.parse_args()
     if not (DIST / "index.html").is_file():
         parser.error("Build the interface with npm ci and npm run build first.")
-    mimetypes.add_type("text/javascript", ".js")
     prepare()
-    with ThreadingHTTPServer((config.host, config.port), Handler) as server:
+    with LibraryServer((config.host, config.port)) as server:
         host = "127.0.0.1" if config.host == "0.0.0.0" else config.host
         print(f"Open http://{host}:{server.server_port} in your browser. Press Ctrl+C to stop.", flush=True)
         with contextlib.suppress(KeyboardInterrupt):
