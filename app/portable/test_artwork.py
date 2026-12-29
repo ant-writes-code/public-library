@@ -79,10 +79,17 @@ def main():
             select("Movement", "Impressionism")
             select("Medium", "Painting")
             select("Period", "1800-1899")
-            page.get_by_label("Public domain only").check()
-            page.get_by_label("Offline previews only").check()
+            # The URL change can reach React after Playwright finishes the click.
+            filters = (page.get_by_label("Public domain only", exact=True),
+                       page.get_by_label("Offline previews only", exact=True))
+            for field in filters:
+                expect(field).not_to_be_checked()
+                field.click()
+                expect(field).to_be_checked()
             select("Sort by", "oldest")
             expect(cards).to_have_count(1)
+            for field in filters:
+                expect(field).to_be_checked()
             expect(parasol).to_contain_text("1875")
             page.set_viewport_size({"width": 390, "height": 830})
             button("List view").click()
