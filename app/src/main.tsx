@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client'
-import { useState, useEffect, useRef, useContext, createContext, type ReactNode } from 'react'
+import { useState, useEffect, useLayoutEffect, useRef, useContext, createContext, type ReactNode } from 'react'
 import {
   ArrowRight,
   ArrowUpRight,
@@ -50,7 +50,7 @@ import {
   Directory, Guide, GuideGrid, MatchingGuide, featuredGroups,
   surpriseCollection,
 } from './Collections'
-import { AboutLibrary, UpdateChoice } from './AboutLibrary'
+import { AboutLibrary } from './AboutLibrary'
 import { Saved, Organizer } from './Saved'
 import { guideId, useSaved, type Saves } from './saves'
 import { Categories, WorkLinks } from './Categories'
@@ -379,9 +379,9 @@ function Hero({ params, page }: { params: Filters; page: string }) {
     return () => window.removeEventListener('keydown', shortcut)
   }, [])
   return (
-    <div className="hero">
+    <div className="hero" role="region" aria-labelledby="library-heading">
       <div className="container">
-        <h1>Explore the library</h1>
+        <h1 id="library-heading">Explore the library</h1>
         <form
           className="search"
           role="search"
@@ -552,7 +552,10 @@ function Browse({ params: p, info }: { params: Filters; info: Info }) {
     ...(overview ? {split: '1', limit: '6'} : {}) }), p.q ? 190 : 0)
   const offset = Number(p.offset) || 0
   function update(changes: Filters) {
-    go('browse', { ...p, offset: '', ...changes })
+    // A second filter can change before the previous hashchange reaches React.
+    const current = route().params
+    // Keep the unfiltered page one Back press away while typing a year.
+    go('browse', { ...current, offset: '', ...changes }, 'year' in changes && !!current.year)
   }
   const video = p.format === 'video' || info.videoSources.includes(p.source)
   const dataset = p.format === 'dataset' || info.datasetSources.includes(p.source)
@@ -679,9 +682,6 @@ function Browse({ params: p, info }: { params: Filters; info: Info }) {
                 ['newest', dataset ? 'Latest coverage' : 'Newest first'],
                 ['oldest', dataset ? 'Earliest coverage' : 'Oldest first'],
               ] as [string, string][] : [['popular', 'Popularity'] as [string, string]]),
-              ...(!dataset && !art && window.portableLibrary?.status.added || sort === 'recent'
-                ? [['recent', 'Recently added'] as [string, string]]
-                : []),
               ['title', 'Title A–Z'],
               ['author', art ? 'Artist A–Z' : dataset ? 'Publisher A–Z' : video ? 'Creator A–Z' : 'Author A–Z'],
               ...(!dataset && !video && !art ? [['editions', 'Most editions'], ['audio', 'Most recordings']] as [string, string][] : []),
@@ -1050,7 +1050,7 @@ function SavedNotice() {
 function Modal({ id, index, params, close, info }: { info: Info; id: string; index?: number; params: Filters; close: () => void }) {
   const ref = useRef<HTMLDialogElement>(null)
   const { data, error } = useApi<Details>(url('/api/book', { id }))
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = ref.current!
     el.showModal()
     document.body.style.overflow = 'hidden'
@@ -1059,17 +1059,21 @@ function Modal({ id, index, params, close, info }: { info: Info; id: string; ind
       document.body.style.overflow = ''
     }
   }, [])
+  function dismiss() {
+    if (history.state?.libraryDetail) history.back()
+    else close()
+  }
   return (
     <dialog
       aria-labelledby="modal-title"
       ref={ref}
-      onCancel={close}
+      onCancel={event => { event.preventDefault(); dismiss() }}
       onClick={(e) => {
-        if (e.target === ref.current) close()
+        if (e.target === ref.current) dismiss()
       }}
     >
       <div className="modal">
-        <button className="circle close" aria-label={'Close ' + workType(data)} onClick={close}>
+        <button className="circle close" aria-label={'Close ' + workType(data)} onClick={dismiss}>
           <X />
         </button>
         {error ? (
@@ -1105,56 +1109,6 @@ function Modal({ id, index, params, close, info }: { info: Info; id: string; ind
   )
 }
 
-function CatalogUpdates() {
-  const portable = window.portableLibrary!
-  const [status, setStatus] = useState(portable.status)
-  const [online, setOnline] = useState(navigator.onLine)
-  useEffect(() => {
-    const sync = () => {
-      setStatus(portable.status)
-      setOnline(navigator.onLine)
-    }
-    sync()
-    const events = ['library-status', 'online', 'offline']
-    events.forEach((name) => window.addEventListener(name, sync))
-    return () => events.forEach((name) => window.removeEventListener(name, sync))
-  }, [portable])
-  const names: Filters = { pg: 'Project Gutenberg', lv: 'LibriVox', se: 'Standard Ebooks', film: 'Archive Watch' }
-  const failed = Object.keys(status.failed).map((key) => names[key])
-  const last = Math.max(0, ...Object.values(status.checked))
-  return (
-    <div className="updates">
-      <div>
-        <label>
-          <input
-            type="checkbox"
-            checked={status.automatic}
-            onChange={(event) => portable.schedule(event.target.checked)}
-          />
-          Check weekly for new books and films
-        </label>
-        <button disabled={!online || status.checking} onClick={() => portable.check(true)}>
-          Check now
-        </button>
-      </div>
-      <p role="status">
-        {!online ? 'Offline. ' : status.checking ? 'Checking catalogs… ' : ''}
-        {last > 0 && 'Last checked ' + new Date(last).toLocaleDateString() + '. '}
-        {failed.length > 0 && 'Couldn’t update ' + failed.join(', ') + '. Previous listings are still available. '}
-        {status.temporary && 'Your browser couldn’t save the catalog or update preference. '}
-        {status.added > 0 && (
-          <a href="#browse?sort=recent">Browse recent additions</a>
-        )}
-      </p>
-      <p>
-        Checks download listings from GitHub (about 36 MB before compression, plus LibriVox details).
-        A weekly check runs when Library is open and online. Check now runs once and leaves the weekly setting unchanged.
-        Searches, bookmarks and lists stay on your device.
-      </p>
-    </div>
-  )
-}
-
 function App() {
   const content = useRef<HTMLElement>(null)
   const [{ page, params }, setRoute] = useState(route)
@@ -1163,16 +1117,25 @@ function App() {
   const saves = useSaved()
   const journal = saves.journal
   const {organize} = saves
-  const [modal, setModal] = useState<{id: string; index?: number}>()
+  const [modal, setModal] = useState<{id: string; index?: number} | undefined>(() => history.state?.libraryDetail)
   function open(id: string, index?: number) {
-    setModal(id ? {id, index} : undefined)
+    const detail = id ? {id, index} : undefined
+    if (detail) {
+      // Keep the existing results and scroll position under the detail view.
+      try { history.pushState({libraryDetail: detail}, '') }
+      catch { /* Some local file viewers disable history. The close button still works. */ }
+    }
+    setModal(detail)
   }
   useEffect(() => {
+    function restoreDetail() {
+      setModal(history.state?.libraryDetail)
+      organize(undefined)
+    }
     function change() {
       const next = route()
       setRoute(next)
-      open('')
-      organize(undefined)
+      restoreDetail()
       if (
         next.page !== page ||
         next.params.list !== params.list ||
@@ -1188,7 +1151,11 @@ function App() {
         window.scrollTo(0, 0)
     }
     window.addEventListener('hashchange', change)
-    return () => window.removeEventListener('hashchange', change)
+    window.addEventListener('popstate', restoreDetail)
+    return () => {
+      window.removeEventListener('hashchange', change)
+      window.removeEventListener('popstate', restoreDetail)
+    }
   }, [page, params.offset, params.preview, params.format, params.category, params.list, params.mode, params.tab, params.area, params.q])
   async function surprise() {
     if (info && (page === 'collections' || page === 'collection')) {
@@ -1251,7 +1218,6 @@ function App() {
       </header>
       {discovery && <Hero params={params} page={page} />}
       <main ref={content} tabIndex={-1} className={'container ' + (!discovery ? 'interior' : '')}>
-        {page === 'discover' && window.portableLibrary && <UpdateChoice/>}
         {error ? (
           <Failure />
         ) : !info ? (
@@ -1290,7 +1256,9 @@ function App() {
             <summary>
               <InfoIcon size={16} /> Catalog information
             </summary>
-            {window.portableLibrary && <CatalogUpdates />}
+            {window.portableLibrary && (
+              <p>This file contains an offline snapshot of the catalog. Download a new release of Library for newer listings.</p>
+            )}
             <p>
               Search runs locally across Project Gutenberg, LibriVox, selected Standard Ebooks editions
               and {count(info.videoTotal)} films, courses and other video works. Featured videos are
@@ -1306,13 +1274,11 @@ function App() {
             </p>
             <p>
               {count(info.datasetTotal)} datasets · {count(info.chartTotal)} offline charts. Search uses times,
-              places and related topics. Previews can cover part of a series. Dataset snapshots update with
-              new releases of Library. Check the source for revisions.
+              places and related topics. Previews can cover part of a series. Check the source for revisions.
             </p>
             <p>
               {count(info.artTotal)} artworks from {info.artSources.length} museum collections · {count(info.artCovers)} offline previews.
-              Museum selections and Wikidata links update with new releases of Library. Open a museum record to check
-              the current attribution and image rights.
+              Open a museum record to check the current attribution and image rights.
             </p>
             {!!info.artImages && params.format !== 'art' && (
               <div className="art-settings">

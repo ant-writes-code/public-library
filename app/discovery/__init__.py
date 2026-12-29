@@ -185,7 +185,10 @@ class Dictionary:
         return sorted(areas)
 
     def export(self):
-        return dict(topics=self.topics, areas=self.areas, aliases=self.aliases, qualifiers=QUALIFIERS)
+        # Topic membership is computed during the build. Readers only need the
+        # names and qualifiers used to recognize queries and display results.
+        topics = [{k: v for k, v in t.items() if k not in ("phrases", "exclude")} for t in self.topics]
+        return dict(topics=topics, aliases=self.aliases, qualifiers=QUALIFIERS)
 
     def resolve(self, query):
         """Longest complete topic first, then supported refinements. See portable/search.js."""
@@ -392,8 +395,7 @@ def directory(db):
             WHERE w.artwork AND w.cover IS NOT NULL ORDER BY h.score DESC,w.priority,w.title"""):
         images.setdefault(n, wid)
     profiles = []
-    for n, t in enumerate(client_rules(db)["topics"]):
-        profile = {k: v for k, v in t.items() if k not in ("phrases", "exclude")}
+    for n, profile in enumerate(client_rules(db)["topics"]):
         profile.update(topics.get(n, empty))
         if n in images:
             profile["image"] = images[n]

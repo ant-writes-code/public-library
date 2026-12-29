@@ -56,6 +56,6 @@ Check access and reuse terms per item. These are candidates for future imports.
 
 ## Repeat the check
 
-From `app/`, run `python3 indexer.py` then `python3 benchmark/categories.py`. Review changes to this file after each import. Use `python3 benchmark/categories.py --check` to detect a difference without rewriting the report. Browser-only updates are excluded.
+From `app/`, run `python3 indexer.py` then `python3 benchmark/categories.py`. Review changes to this file after each import. Use `python3 benchmark/categories.py --check` to detect a difference without rewriting the report.
 
 Track which topics gained a first work, which reached three works and which gained another format. Inspect the leading cards for changed topics and rerun the [685 search checks](README.md) with `npm run test:search`. More matches alone cannot establish relevance.

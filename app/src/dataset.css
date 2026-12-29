@@ -149,13 +149,13 @@
   gap: 8px;
   margin: 0 0 13px;
 }
-.dataset-heading h4 {
+.dataset-heading h3 {
   margin: 0;
   font: 585 clamp(20px, 1.8vw, 25px)/1.2 var(--serif);
   letter-spacing: -.035em;
 }
 .data-grid + .dataset-links { margin-top: 28px; }
-.dataset-links .dataset-heading h4 { font: 640 16px/1.4 DM, sans-serif; letter-spacing: -.01em; }
+.dataset-links .dataset-heading h3 { font: 640 16px/1.4 DM, sans-serif; letter-spacing: -.01em; }
 .dataset-row {
   display: flex;
   grid-column: 1 / -1;

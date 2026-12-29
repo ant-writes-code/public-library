@@ -143,6 +143,12 @@ def main():
                 expect(focus).to_have_count(1)
                 expect(charts).to_have_text([re.compile(focus.input_value())] * n)
                 fits()
+                if comparison.inner_text() == "Jobs & wages":
+                    # January precedes the chart’s usual February 2020 reference point.
+                    page.locator(".category-explorer .card-main").first.click()
+                    expect(page.locator("dialog .comparison")).to_contain_text("Compare from Jan 2020")
+                    page.get_by_role("button", name="Close dataset").click()
+                    expect(page.get_by_role("dialog")).to_have_count(0)
             comparisons.filter(has_text="Growth").click()
             focus.select_option("1990")
             expect(charts).to_have_text(["1990"] * 3)

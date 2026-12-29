@@ -20,7 +20,7 @@ function check(valid: unknown): asserts valid {
 }
 
 function parseIds(value: unknown): string[] {
-  // Keep unknown catalog IDs. A newer catalog or weekly update can resolve them later.
+  // Keep unknown catalog IDs. A future release may include them.
   check(Array.isArray(value) && value.every(id => typeof id === 'string' &&
     /^(?:collection:)?[\w.-]{1,512}$/.test(id)))
   check(new Set(value).size === value.length)

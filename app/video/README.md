@@ -29,12 +29,12 @@ The bundled search finds **35 video works and five written works**. Two of the f
 
 Each URL appears once. Prelinger is hosted by the Internet Archive and has its own source filter. Some university links go to the university’s videos or playlists on YouTube. A link can point to a copy, a part, an individual lecture or a full series. The **Versions & parts** and **Lectures & course links** sections retain those distinctions. Adaptations stay separate from books. Related subjects, including the Great Depression, are indexed across formats.
 
-## Search, selection and updates
+## Search and selection
 
 Search matches titles, creators, subjects, providers, descriptions and individual link labels. The mixed preview favors different kinds of featured videos when the query matches a subject. **View all** retains the full relevance order. **Featured** uses editorial choices. The sources lack comparable audience counts, so the video filter offers date and title sorting alongside those choices. A date may identify a course offering or recorded event. Unknown dates sort last. Missing language metadata can exclude an item from a language filter.
 
-With weekly checks enabled, the double-click edition checks Archive Watch for eligible early films when opened online. This independent metadata feed covers selected Internet Archive material. Existing IDs and matching title, director and year combinations are skipped. Other video collections, corrections and reviewed links ship in new builds. Automatic checks can be paused from **Catalog information**.
+[Archive Watch](archive.md) provides an independent index of selected Internet Archive material. The catalog includes the film listings chosen for this release. New selections, corrections and reviewed links ship with future releases.
 
-The included records come from public metadata snapshots. Direct provider requests were blocked during research. The importers validate the metadata and links, and the Archive Watch feed worked in a browser check. Individual films and lectures may have moved, be unavailable in a region or carry restrictions. Check the provider’s item page for rights, attribution and reuse terms.
+The included records come from public metadata snapshots. Direct provider requests were blocked during research. The importers validate the metadata and links. The Archive Watch index was accessible during a browser check. Individual films and lectures may have moved, be unavailable in a region or carry restrictions. Check the provider’s item page for rights, attribution and reuse terms.
 
 The following notes explain each source, import command and selection rule. All commands run from `app/`. The local server rebuilds its search index when a bundled catalog changes. Run `npm run portable` to package updated snapshots in a new HTML file.

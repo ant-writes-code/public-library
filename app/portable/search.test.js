@@ -139,20 +139,20 @@ test('dataset search samples charts and links independently and paginates each s
   assert.deepEqual(keys(saved), ['link2', 'link4'])
 })
 
-test('topics respect filters and include new works without crossing word or field boundaries', () => {
+test('topic search uses the matches and relevance scores bundled in the snapshot', () => {
   const dictionary = {
     qualifiers: ['history'],
     aliases: {'wwi':0, 'world war i':0, 'wwii':1},
     topics: [
-      {name:'World War I', phrases:['world war i','world war 1914 1918'], exclude:[], related:['WWII']},
-      {name:'World War II', phrases:['world war ii'], exclude:[], related:['WWI']}
+      {name:'World War I', related:['WWII']},
+      {name:'World War II', related:['WWI']}
     ]
   }
-  const work = {...defaults, author:'Historian', recent:1}
+  const work = {...defaults, author:'Historian'}
   const lookup = makeSearch([
     {...work, id:'b', title:'Z Letters', _topics:[[0, 1000, '']]},
-    {...work, id:'c', title:'A Diary', subjects:['History — World War, 1914-1918']},
-    {...work, id:'d', title:'World War II'},
+    {...work, id:'c', title:'A Diary', subjects:['History — World War, 1914-1918'], _topics:[[0,400,'']]},
+    {...work, id:'d', title:'World War II', _topics:[[1,400,'']]},
     {...work, id:'e', title:'World War', subjects:['I remember']}
   ], dictionary)
   const names = params => lookup(params).books.map(b=>b.id)
@@ -186,26 +186,23 @@ test('artwork has its own group, filters, museum impressions and Wikidata terms'
   assert.equal(search({medium: 'Painting', rights: 'public'}).total, 0)
 })
 
-test('subject area membership survives two refreshes and respects topic matches and legacy shelves', () => {
+test('subject areas filter bundled works across formats and topics', () => {
   const rules = {
-    areas: [{slug:'literature', tags:['Classics']}, {slug:'performing', tags:[], videoKinds:['Film']}],
-    topics: [{name:'Jane Austen', kind:'Person', phrases:['jane austen'], exclude:[], areas:['people', 'literature']}],
+    topics: [{name:'Jane Austen', kind:'Person'}],
     aliases: {'jane austen':0}, qualifiers:[],
   }
-  const freshlyAdded = {...defaults, title:'Emma', id:'novel', author:'Jane Austen', recent:1}
-  const books = [freshlyAdded,
-    {...defaults, id:'adaptation', title:'Emma', kind:'Film', author:'Director', recent:2, ebook:0},
-    {...defaults, id:'other', title:'Emma', author:'Anonymous', _areas:['life']}]
-  for (let i=0; i<2; i++) {
-    const lookup = makeSearch(books, rules)
-    assert.equal(lookup({area:'people'}).total, 1)
-    assert.equal(lookup({area:'performing'}).total, 1)
-    assert.equal(lookup({area:'literature', format:'video'}).books[0].id, 'adaptation')
-    assert.equal(lookup({area:'literature', group:'1'}).groups.books.total, 1)
-    assert.equal(lookup({category:'Classics', group:'1'}).groups.video.total, 1)
-    assert.equal(lookup({area:'life', q:'Jane Austen'}).total, 0)
-    assert.equal(lookup({area:'unknown'}).total, 0)
-    assert.deepEqual(freshlyAdded._topics, [[0,630,'By the creator']])
-    assert.deepEqual(freshlyAdded._areas, ['literature','people'])
-  }
+  const lookup = makeSearch([
+    {...defaults, title:'Emma', id:'novel', author:'Jane Austen',
+      _areas:['literature','people'], _topics:[[0,630,'By the creator']]},
+    {...defaults, id:'adaptation', title:'Emma', kind:'Film', author:'Director', ebook:0,
+      _areas:['literature','performing']},
+    {...defaults, id:'other', title:'Emma', author:'Anonymous', _areas:['life']}
+  ], rules)
+  assert.equal(lookup({area:'people', q:'Jane Austen'}).total, 1)
+  assert.equal(lookup({area:'performing'}).total, 1)
+  assert.equal(lookup({area:'literature', format:'video'}).books[0].id, 'adaptation')
+  assert.equal(lookup({area:'literature', group:'1'}).groups.books.total, 1)
+  assert.equal(lookup({category:'Classics', group:'1'}).groups.video.total, 1)
+  assert.equal(lookup({area:'life', q:'Jane Austen'}).total, 0)
+  assert.equal(lookup({area:'unknown'}).total, 0)
 })

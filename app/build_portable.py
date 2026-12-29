@@ -12,7 +12,6 @@ import re
 from urllib.parse import parse_qsl
 
 import art_catalog
-import catalog
 import discovery
 from indexer import ROOT, prepare, json_file
 from server import DIST, connect, find, info, source_notices
@@ -53,9 +52,7 @@ def pack(db):
     for query in ("picks=1", "format=audio&sort=audio&skipPicks=1", "format=video&sort=featured", "format=dataset&sort=featured&preview=1",
                   "format=art&sort=featured"):
         cache["/api/books?" + query] = find(db, dict(parse_qsl(query)))
-    rules = dict(discovery=discovery.client_rules(db), languages=catalog.LANGUAGES, names=catalog.NAMES, categories=catalog.CATEGORY,
-                 aliases={a + "|" + t: key for (a, t), key in catalog.ALTERNATES.items()},
-                 lv=json_file("data/lv-index.json")["ids"])
+    rules = dict(discovery=discovery.client_rules(db))
     assets = dict(cache=cache, covers=covers, logo=data_uri(DIST / "book.svg"), rules=rules)
     return b64encode(buffer.getvalue()).decode("ascii"), assets
 
@@ -72,8 +69,7 @@ def export(destination):
     css_path, = (DIST / "assets").glob("*.css")
     js_path, = (DIST / "assets").glob("*.js")
     css = re.sub(r'url\(/([^)]+)\)', lambda m: 'url(' + data_uri(DIST / m[1]) + ')', read(css_path))
-    worker = "\n".join(read(SCRIPTS / name) for name in (
-        "search.js", "feeds.js", "updates.js", "worker.js"))
+    worker = "\n".join(read(SCRIPTS / name) for name in ("search.js", "worker.js"))
     notices = source_notices()
     if not (ROOT / "datasets/PUBLIC.md").is_file():
         raise ValueError("Missing public dataset review notes")
@@ -89,7 +85,7 @@ def export(destination):
 <meta name="library-version" content="{html.escape(version)}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; worker-src blob:; connect-src https://raw.githubusercontent.com/bhwilkoff/Archive-Watch/main/catalog-index.json https://raw.githubusercontent.com/datasets/gutenberg-catalogue/ https://raw.githubusercontent.com/rabiul43/wordtrail-data/ https://api.github.com/orgs/standardebooks/repos; img-src data: {image_hosts}; font-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; worker-src blob:; connect-src 'none'; img-src data: {image_hosts}; font-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>Library — Discover books, audio, video, datasets &amp; art</title>
 <link rel="icon" href="{assets['logo']}">
 <style>{css}</style>

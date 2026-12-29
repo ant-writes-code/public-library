@@ -1,30 +1,7 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
-import { ArrowUpRight, BookOpen, ChevronDown, RefreshCw, X } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { ArrowUpRight, BookOpen, ChevronDown, X } from 'lucide-react'
 import { version } from '../package.json'
 import './about.css'
-
-function subscribe(callback: () => void) {
-  window.addEventListener('library-status', callback)
-  return () => window.removeEventListener('library-status', callback)
-}
-
-export function UpdateChoice() {
-  const portable = window.portableLibrary!
-  const status = useSyncExternalStore(subscribe, () => portable.status)
-  if (status.decided) return null
-  return <section className="update-choice" aria-labelledby="update-heading">
-    <RefreshCw size={19}/>
-    <div>
-      <h2 id="update-heading">Check for new books and films?</h2>
-      <p>Checks download listings from GitHub (about 36 MB plus LibriVox details before compression).
-        Change this in Catalog information.</p>
-    </div>
-    <div className="update-buttons">
-      <button className="full" onClick={() => portable.schedule(false)}>Keep offline</button>
-      <button className="full" onClick={() => portable.schedule(true)}>Check weekly</button>
-    </div>
-  </section>
-}
 
 function Notices() {
   const [text, setText] = useState(() => document.querySelector<HTMLTemplateElement>('#notices')?.content.textContent)
@@ -74,9 +51,8 @@ function AboutDialog({close}: {close: () => void}) {
       <p>Library has no accounts, ads or analytics. Your browser stores your lists, bookmarks and collection progress.
         Clearing browser data can erase them. Back them up in Saved.</p>
       {window.portableLibrary ?
-        <p>Search works offline. During optional catalog checks, GitHub receives your IP address.
-          Search terms and saves stay on this device. Choose when to check in Catalog information.
-          For a new version of Library itself, download a new file.</p> :
+        <p>This file contains an offline snapshot. Search terms and saves stay on this device.
+          For a newer catalog, download Library.html from a future release.</p> :
         <p>Your local server handles searches and requests for items.
           Rebuild the catalog from source to update it.</p>}
       <p>Online art thumbnails are optional. If enabled, image providers can see which images your browser

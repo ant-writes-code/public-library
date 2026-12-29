@@ -16,7 +16,6 @@ function makeSearch(books, discovery) {
     featured: (i, j) => (books[i].priority ?? 100) - (books[j].priority ?? 100) || title(i, j),
     newest: (i, j) => (books[j].dataset?.end ?? books[j].year ?? -10000) - (books[i].dataset?.end ?? books[i].year ?? -10000) || title(i, j),
     oldest: (i, j) => (books[i].dataset?.start ?? books[i].year ?? 10000) - (books[j].dataset?.start ?? books[j].year ?? 10000) || title(i, j),
-    recent: (i, j) => (books[j].recent || 0) - (books[i].recent || 0) || popular(i, j),
     author: (i, j) => compare(authors[i], authors[j]) || title(i, j),
     audio: (i, j) => books[j].audio - books[i].audio || popular(i, j),
     editions: (i, j) => books[j].ebook - books[i].ebook || popular(i, j)
@@ -128,36 +127,11 @@ function makeSearch(books, discovery) {
     }
   }
 
-  // Precomputed matches share relevance tiers with SQLite. Only newly added
-  // works need fresh phrase matching after a weekly catalog refresh.
+  // Topic matches and scores come from the snapshot’s search index.
   const topics = discovery?.topics || []
   const postings = topics.map(() => new Map())
-  function addNew(b, i) {
-    const normalized = s => tokens(s).join(' ')
-    const text = [b.title, ...b.subjects].map(s => ' ' + normalized(s) + ' ').join('|')
-    const contains = p => text.includes(' ' + p + ' ')
-    const author = normalized(b.author)
-    topics.forEach((t, n) => {
-      if (postings[n].has(i) || t.exclude.some(contains)) return
-      const by = ['Artist', 'US president', 'Person'].includes(t.kind) && t.phrases.includes(author)
-      if (!by && !t.phrases.some(contains)) return
-      const fiction = b.categories.some(c => /fiction/i.test(c)) && ['History', 'Place', 'US president'].includes(t.kind)
-      const score = fiction ? 105 : by ? 630 : 400
-      const why = fiction ? 'Fiction' : by && t.kind === 'Person' ? 'By the creator' : ''
-      postings[n].set(i, [score, why])
-      b._topics ??= []
-      b._topics.push([n, score, why])
-    })
-    const areas = new Set(b._areas)
-    for (const a of discovery.areas || []) {
-      if (a.tags.some(tag => b.categories.includes(tag)) || a.videoKinds?.includes(b.kind)) areas.add(a.slug)
-    }
-    for (const [n] of b._topics || []) for (const slug of topics[n].areas || []) areas.add(slug)
-    b._areas = [...areas].sort()
-  }
   if (discovery) books.forEach((b, i) => {
     for (const [n, score, why] of b._topics || []) postings[n].set(i, [score, why])
-    if (b.recent) addNew(b, i)
   })
   // Mirror Dictionary.resolve. Only recognized modifiers can qualify a topic.
   function resolve(words) {

@@ -182,17 +182,6 @@ declare global {
       logo: string
       covers: Record<string, string>
       query: (request: string, signal?: AbortSignal) => Promise<unknown>
-      status: {
-        automatic: boolean
-        decided: boolean
-        temporary: boolean
-        checking: boolean
-        added: number
-        checked: Record<string, number>
-        failed: Record<string, number>
-      }
-      check: (force: boolean) => void
-      schedule: (enabled: boolean) => void
     }
   }
 }
@@ -212,13 +201,6 @@ export function url(path: string, params: Filters = {}) {
 
 export function useApi<T>(request: string, wait = 0) {
   const [state, setState] = useState<{ request: string; data?: T; error?: boolean }>({ request: '' })
-  const [revision, refresh] = useState(0)
-  useEffect(() => {
-    if (!window.portableLibrary) return
-    const invalidate = () => refresh((value) => value + 1)
-    window.addEventListener('library-change', invalidate)
-    return () => window.removeEventListener('library-change', invalidate)
-  }, [])
   useEffect(() => {
     if (!request) return
     const controller = new AbortController()
@@ -234,7 +216,7 @@ export function useApi<T>(request: string, wait = 0) {
       clearTimeout(timer)
       controller.abort()
     }
-  }, [request, wait, revision])
+  }, [request, wait])
   return state.request === request ? state : { data: undefined, error: false }
 }
 export function route() {

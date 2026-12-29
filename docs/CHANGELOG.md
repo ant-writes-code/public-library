@@ -12,7 +12,7 @@ First public release candidate. Download **Library.html**, or extract it from **
 ## Upgrading from an earlier personal copy
 
 - Back up saves before moving files or switching browsers. Use **Saved → Backup & restore** in a version that supports it. If coming from an older version, keep the old file somewhere safe and open the replacement at the original path in the same browser profile.
-- Choose **Keep offline** or **Check weekly** for catalog additions. The file remembers explicit choices. This does not install software updates.
+- **Library.html** is an offline snapshot. Future releases will include newer listings. Keep the old file until you’ve checked that your saved works are available in the new edition.
 - See **About Library** for the edition, version, privacy information and offline credits.
 
 Search rankings, duplicate matches and coverage are imperfect. Some links may change. For the catalog methodology and known gaps, see the user guide and benchmark in the repository.

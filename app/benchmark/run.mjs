@@ -20,19 +20,37 @@ const books = gunzipSync(Buffer.from(take('library-books'), 'base64')).toString(
   .trim().split('\n').map(line => JSON.parse(line))
 assert.equal(books.length, cache['/api/info'].total)
 const byId = new Map(books.map(b => [b.id, b]))
-const worker = Function('self', take('library-worker') +
-  '\nreturn {makeSearch, recount: typeof recount === "function" ? recount : null}')({})
-const find = worker.makeSearch(books, rules.discovery)
+const makeSearch = Function('self', take('library-worker') + '\nreturn makeSearch')({})
+const find = makeSearch(books, rules.discovery)
 const types = {books: 6, video: 4, dataset: 3, art: 4}
-// Check the counters computed by the weekly updater against the snapshot built
-// with SQLite. Check that the scope of every link agrees with its label.
+// Independently check the totals printed on the snapshot's shelves and source directory.
 const info = cache['/api/info']
 if (!process.argv.includes('--original') && !process.argv.includes('--review')) assert.equal(info.areas?.length, 12)
 if (info.areas) {
-  const refreshed = worker.recount(books, structuredClone(info), byId)
-  for (const key of ['total', 'areas', 'profiles', 'formatCounts', 'sourceCounts'])
-    assert.deepEqual(refreshed[key], info[key], 'Weekly recount: ' + key)
+  const sources = new Map()
+  const empty = () => ({books:0, video:0, dataset:0, art:0, ebook:0, audio:0})
+  const totals = empty()
+  const areas = new Map(info.areas.map(area => [area.slug, empty()]))
+  const profiles = info.profiles.map(empty)
+  for (const book of books) {
+    const format = book.art ? 'art' : book.dataset ? 'dataset' : book.kind ? 'video' : 'books'
+    function count(group) {
+      group[format]++
+      if (book.ebook) group.ebook++
+      if (book.audio) group.audio++
+    }
+    count(totals)
+    for (const slug of book._areas || []) count(areas.get(slug))
+    for (const [n] of book._topics || []) count(profiles[n])
+    const copies = book.art ? [book.art, ...book.art.alternate || []] : book.dataset ? [book.dataset] :
+      book.videos || [...book.editions, ...book.recordings]
+    for (const name of new Set(copies.map(v => v.source))) sources.set(name, (sources.get(name) || 0) + 1)
+  }
+  assert.deepEqual(totals, info.formatCounts)
+  assert.deepEqual(Object.fromEntries(sources), info.sourceCounts)
+  assert.deepEqual(profiles, info.profiles.map(p => p.counts))
   for (const area of info.areas) {
+    assert.deepEqual(areas.get(area.slug), area.counts, area.name)
     const results = find({area: area.slug, group:'1'})
     assert.equal(results.total, area.total, area.name)
     for (const type of Object.keys(types)) {

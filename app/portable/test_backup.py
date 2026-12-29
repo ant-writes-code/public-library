@@ -54,10 +54,10 @@ def main():
         try:
             old = "lvthe-fireside-chats-by-franklin-d-roosevelt"
             progress = [{"slug": "moon", "chapter": 2}]
+            names = ("History", "history", "All saves", "x" * 39 + "📚 one", "x" * 39 + "📚 two")
             page = new_profile({
                 "library.saved.v1": [old, "pg5767"],
-                "library.saved.v1.lists": [{"name": name, "ids": [old]}
-                                           for name in ("History", "history", "All saves")],
+                "library.saved.v1.lists": [{"name": name, "ids": [old]} for name in names],
                 "library.collections.v1": {"saved": ["moon"], "recent": progress},
                 "unrelated": "private",
             }, 1280)
@@ -73,14 +73,15 @@ def main():
             assert backup["ids"] == ["pg5767", "collection:moon"]
             assert backup["lists"] == [
                 {"name": "History", "ids": ["pg5767"]}, {"name": "history (2)", "ids": ["pg5767"]},
-                {"name": "All saves (2)", "ids": ["pg5767"]}, {"name": "Empty shelf", "ids": []},
+                {"name": "All saves (2)", "ids": ["pg5767"]}, {"name": "x" * 39, "ids": ["pg5767"]},
+                {"name": "x" * 36 + " (2)", "ids": ["pg5767"]}, {"name": "Empty shelf", "ids": []},
             ]
             assert backup["recent"] == progress
             page.context.close()
 
             key = "library.saved.v2"
             original = {"ids": ["pg1342"], "lists": []}
-            page = new_profile({key: original, "library.catalog.v1.paused": "yes"}, 320)
+            page = new_profile({key: original, "unrelated": "keep me"}, 320)
             expect(page.locator(".saved-item h3")).to_have_text("Pride and Prejudice")
             button("Backup & restore").click()
             fits()
@@ -95,7 +96,7 @@ def main():
                 expect(dialog.get_by_role("alert")).to_be_visible()
                 expect(button("Restore backup")).to_have_count(0)
             choose(backup)
-            expect(dialog).to_contain_text("2 items · 4 lists · 1 collection visited")
+            expect(dialog).to_contain_text("2 items · 6 lists · 1 collection visited")
             fits()
             button("Cancel").click()
             assert page.evaluate("k => JSON.parse(localStorage.getItem(k))", key) == original
@@ -116,7 +117,7 @@ def main():
             button("Restore backup").click()
             expect(dialog).to_have_count(0)
             expect(page.locator(".saved-item h3")).to_have_text(["Fireside Chats", "The Moon before we got there"])
-            assert page.evaluate("localStorage.getItem('library.catalog.v1.paused')") == 'yes'
+            assert page.evaluate("localStorage.getItem('unrelated')") == "keep me"
             page.reload(timeout=60_000)
             picker = page.get_by_label("Saved list", exact=True)
             picker.select_option("Empty shelf")

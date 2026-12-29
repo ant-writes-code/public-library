@@ -1,6 +1,6 @@
 # Artwork discovery
 
-The six collections contribute 16,693 distinct listings. These are selected snapshots. New selections, updated museum records, images and Wikidata links ship with a new build. The weekly book and film feeds leave artwork untouched. Follow the object link for the current museum record.
+The six collections contribute 16,693 distinct listings. These are selected snapshots. New selections, updated museum records, images and Wikidata links ship with a new build. Follow the object link for the current museum record.
 
 | Primary museum | Listings |
 | --- | ---: |

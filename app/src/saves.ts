@@ -31,6 +31,11 @@ function read(name: string) {
   }
 }
 
+// Backups and the list editor allow 40 UTF-16 units. Don't split an emoji at the limit.
+function fitName(name: string, suffix = '') {
+  return name.slice(0, 40 - suffix.length).replace(/[\uD800-\uDBFF]$/, '').trimEnd() + suffix
+}
+
 function restore(): PersonalData {
   const data = read(key)
   const legacy = !Array.isArray(data?.ids)
@@ -46,10 +51,9 @@ function restore(): PersonalData {
   for (const shelf of Array.isArray(raw) ? raw : []) {
     if (typeof shelf?.name !== 'string' || !shelf.name.trim()) continue
     const original = shelf.name.trim()
-    let name = original
+    let name = fitName(original)
     for (let i = 2; nameError(name, []) || names.has(name.toLowerCase()); i++) {
-      const suffix = ' (' + i + ')'
-      name = original.slice(0, 40 - suffix.length).trimEnd() + suffix
+      name = fitName(original, ' (' + i + ')')
     }
     names.add(name.toLowerCase())
     lists.push({name, ids:currentIds(shelf.ids)})
@@ -180,11 +184,6 @@ export function useSavedBooks(ids: string[]) {
   const [books, setBooks] = useState<Map<string, Book>>()
   const [error, setError] = useState(false)
   const [revision, refresh] = useState(0)
-  useEffect(() => {
-    const reload = () => refresh(r => r + 1)
-    window.addEventListener('library-change', reload)
-    return () => window.removeEventListener('library-change', reload)
-  }, [])
   useEffect(() => {
     const controller = new AbortController()
     const {signal} = controller

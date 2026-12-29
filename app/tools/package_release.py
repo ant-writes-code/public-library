@@ -54,6 +54,8 @@ def verify(doc):
           '<meta name="library-edition" content="public">' in doc,
           "Personal build. Use the public source export to prepare releases.")
     check(f'<meta name="library-version" content="{version}">' in doc, "Stale application version")
+    check("connect-src 'none';" in doc.partition("</head>")[0],
+          "Public snapshots must block network connections from scripts")
     check(not (ROOT / "signals/online.json").exists(), "Remove local enrichment from the build environment")
     check(len(doc.encode()) <= 25_000_000, "Review changes to the portable file size budget")
     check(escape(source_notices()) in doc, "Missing or outdated license or privacy text")

@@ -43,7 +43,9 @@ class ReleaseChecks(unittest.TestCase):
                 self.assertIn("Download raw file", text)
         snapshot = REPO / "Library.html"
         with snapshot.open("rb") as f:
-            self.assertIn(b'<meta name="library-edition" content="public">', f.read(1024))
+            head = f.read(1024)
+            self.assertIn(b'<meta name="library-edition" content="public">', head)
+            self.assertIn(b"connect-src 'none';", head)
         self.assertLessEqual(snapshot.stat().st_size, 25_000_000)
 
     def test_embedded_credits(self):

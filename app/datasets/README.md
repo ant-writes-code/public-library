@@ -63,4 +63,4 @@ The optional [Treasury importer](treasury_import.py) checks both file hashes and
 
 [Topic rules](../dataset_catalog.py) combine dates, measures and geography. For example, a Dust Bowl search can surface rainfall on the Great Plains in the 1930s. An unemployment chart starting in 1948 cannot show the Great Depression. Topic matches suggest comparisons. A shared trend alone cannot establish a cause.
 
-The downloaded library contains the selected values and credits. Automatic book and film checks leave these datasets unchanged. The original providers can revise their figures or change their access terms. See the [public snapshot review](PUBLIC.md) for how to verify, update and rebuild a chart.
+The downloaded library contains the selected values and credits. The figures reflect the source edition named on each chart. The original providers can revise their figures or change their access terms. See the [public snapshot review](PUBLIC.md) for how to verify, update and rebuild a chart.

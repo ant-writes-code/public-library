@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import {
   ArchiveRestore, ArrowUpRight, Bookmark, BookOpen, Download, Upload, ChartLine, Check, ChevronDown, CircleMinus, Film, Folder, FolderOpen,
   FolderPlus, Headphones, Inbox, LayoutGrid, LibraryBig, List, ListPlus, Palette, Pencil,
@@ -19,7 +19,7 @@ const quantity = (n: number, label: string) => count(n) + ' ' + label + (n === 1
 
 function Dialog({title, children, close}: {title: string; children: ReactNode; close: () => void}) {
   const ref = useRef<HTMLDialogElement>(null)
-  useEffect(() => {
+  useLayoutEffect(() => {
     const element = ref.current!
     element.showModal()
     element.querySelector<HTMLInputElement>('[data-select-name]')?.select()

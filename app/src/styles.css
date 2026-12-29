@@ -752,36 +752,6 @@ summary {
 footer p {
   margin: 12px 0;
 }
-.updates {
-  margin-top: 18px;
-  border-bottom: 1px solid var(--border);
-}
-.updates > div,
-.updates label {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  color: var(--green);
-  font-weight: 600;
-}
-.updates > div {
-  justify-content: space-between;
-}
-.updates input {
-  accent-color: var(--green);
-  margin: 0;
-}
-.updates button,
-.updates a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  color: var(--green);
-}
-.updates button:disabled {
-  cursor: default;
-  opacity: .55;
-}
 .toast {
   position: fixed;
   bottom: 26px;

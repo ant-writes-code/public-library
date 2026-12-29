@@ -62,7 +62,8 @@ function Plot({data, query, small = false, initial, onChange}: {
     setIndex(i)
     onChange?.(i)
   }
-  const [base, compare] = useState(chart.baseline)
+  // A topic can open decades before the default comparison for this series.
+  const [base, compare] = useState(chart.baseline != null && chart.baseline < index ? chart.baseline : undefined)
   const { x, y, ticks, paths, pad, width, height } = useMemo(() => geometry(chart, small), [chart, small])
   const label = date(labels[index])
   const last = labels.length - 1
@@ -101,7 +102,7 @@ function Plot({data, query, small = false, initial, onChange}: {
       </div>
       {!small && <div className="comparison">
         {base == null ? <button onClick={() => compare(index)}>Compare from {label}</button> :
-          <><span>Change since {date(labels[base])}{series.some(s => s.values[base] <= 0) && ' · absolute for nonpositive baselines'}</span>
+          <><span>{index < base ? 'Compared with' : 'Change since'} {date(labels[base])}{series.some(s => s.values[base] <= 0) && ' · absolute for nonpositive baselines'}</span>
             <button onClick={() => compare(undefined)}>Clear comparison</button></>}
       </div>}
       {!small && <details className="data-table">
@@ -147,7 +148,7 @@ export function DatasetSections({books, render, view = 'grid', totals, showAll}:
   const linkCount = totals ? totals.total - chartCount : links.length
   function heading(label: string, n: number, shown: number, mode: string) {
     return <div className="dataset-heading">
-      <h4>{label}</h4>
+      <h3>{label}</h3>
       {showAll && n > shown && <button className="view" onClick={() => showAll(mode)}>
         View all {count(n)} <ArrowRight size={16}/>
       </button>}

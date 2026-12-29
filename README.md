@@ -9,7 +9,7 @@ I built Library to make it easier to follow a question across books, audiobooks,
 ## Get started
 
 1. Double-click **Library.html** in your Downloads folder to open it in your browser. There’s nothing to install.
-2. Choose **Keep offline**. You can now search a snapshot of the catalog with 114,797 works, even without an internet connection.
+2. Search 114,797 works or open **Collections** to explore a topic. The entire catalog works offline.
 3. When you’re online, follow a work’s link to read, listen, watch or download it from the original website.
 
 ![Library’s home screen with a search box, format choices and illustrated book covers](docs/library.jpg)
@@ -21,7 +21,7 @@ I built Library to make it easier to follow a question across books, audiobooks,
 
 Curious about the real space race? Choose **Datasets** and move the slider on *The space race, year by year* to 1969. You can explore 416 charts offline. **More datasets** links to additional tables online.
 
-Your browser stores your bookmarks and lists. Before moving or replacing the file, use **Saved → Backup & restore**. The [user guide](docs/user-guide.md) covers backups and optional weekly catalog updates.
+**Library.html** is a snapshot. Future releases will include newer listings. Your browser stores your bookmarks and lists, so use **Saved → Backup & restore** before moving or replacing the file. The [user guide](docs/user-guide.md) walks you through the steps.
 
 ## Make your own version
 

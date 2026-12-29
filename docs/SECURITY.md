@@ -8,4 +8,4 @@ Download the HTML from the project repository or a release you trust. HTML can r
 
 ## Maintainers
 
-Treat feeds and backups as untrusted input. Keep rendered text escaped, constrain links and network hosts, bound downloads, validate backup structure before saving, and keep third-party executable scripts out of the portable file. Never include local enrichment, account keys or personal backups in a release. If credentials leak, revoke them immediately, review logs and arrange cleanup of affected history and release assets.
+Treat imported source records and backups as untrusted input. Keep rendered text escaped, constrain links and network hosts, bound downloads, validate backup structure before saving, and keep third-party executable scripts out of the portable file. Never include local enrichment, account keys or personal backups in a release. If credentials leak, revoke them immediately, review logs and arrange cleanup of affected history and release assets.

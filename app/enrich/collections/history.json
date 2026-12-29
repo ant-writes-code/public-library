@@ -290,7 +290,7 @@
       {
         "date": "1929–1933",
         "title": "How long did the crash last?",
-        "intro": "When investors rushed to sell stocks in October 1929, prices plunged. The panic made headlines for days, but prices kept falling for years. Compare the month when shares hit their lowest point with the month when the most people were out of work.",
+        "intro": "When investors rushed to sell stocks in October 1929, prices plunged. The panic made headlines for days, but prices kept falling for years. Compare the month when stock prices hit bottom with the month when the unemployment rate peaked.",
         "items": [
           {
             "id": "board-bank-suspensions",
@@ -884,7 +884,7 @@
           },
           {
             "id": "fred-cpiaucns",
-            "note": "The US consumer price index tracks the cost of a typical household’s purchases. Compare January 1929 with January 1933. What would the same grocery budget buy?",
+            "note": "The US consumer price index tracks the cost of a typical household’s purchases. Compare January 1929 with January 1933. Could the same household budget buy more or less of that basket?",
             "focus": 1933
           }
         ],
@@ -906,7 +906,7 @@
           },
           {
             "id": "owid-553",
-            "note": "Where does the pollution from making imported goods show up? Look up the United States in 1998. A positive number means producing US imports released more carbon dioxide abroad than producing US exports released at home."
+            "note": "Where does the pollution from making imported goods show up? Move the slider to 1998. The positive value means producing US imports released more carbon dioxide abroad than producing US exports released at home."
           }
         ]
       },
@@ -925,7 +925,7 @@
           },
           {
             "id": "fred-unrate",
-            "note": "The unemployment rate measures the share of the labor force out of work and seeking jobs. Compare the timing of the peak in unemployment with the low point in construction.",
+            "note": "Unemployment includes people out of work and looking for a job, as well as those on temporary layoff. Between 2007 and 2010, did the unemployment rate peak before or after housing starts hit their low?",
             "focus": 2009
           }
         ],

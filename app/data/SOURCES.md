@@ -14,18 +14,13 @@ Wistful Books [disabled its scheduled import in April 2026](https://github.com/s
 - `ids` lists 22,003 LibriVox project numbers already checked. The mirror includes unfinished projects, so we require a title, language, positive duration and section count, Internet Archive identifier, LibriVox page slug and matching project RSS link.
 - `extra` contains 682 additional recordings in the same field order as the Wistful Books rows. We keep the original records and skip matching page slugs. A renamed page could still produce a duplicate. The supplemental records have no reader credits, so an empty list and zero reader count mean unknown. We use only bibliographic facts from the mirror, excluding its descriptions and inferred Gutenberg matches.
 
-## Automatic additions in the portable edition
+## Catalog editions
 
-If you opt into weekly updates, opening the file online or reconnecting starts a check. During the check, a background worker checks each source whose last success is at least seven days old. Checks use HTTPS without credentials, request only public metadata and never use a search term or a saved work as a parameter.
+Each **Library.html** includes a fixed set of records. Future releases will include newer listings. The catalog sources can change between releases.
 
-- [Project Gutenberg's weekly CSV mirror](https://github.com/datasets/gutenberg-catalogue/blob/main/.github/workflows/update.yml) supplies the full catalog. Library retains only new titled text IDs.
-- [Wordtrail](https://github.com/rabiul43/wordtrail-data) supplies a weekly LibriVox catalog. Only chunks containing unfamiliar eligible project numbers are needed to verify publication links. Reader filters exclude recordings whose credits are unknown.
-- The [Standard Ebooks organization](https://github.com/standardebooks) supplies the 100 most recently created repositories. Library recognizes ebook repositories by publisher, description and matching edition URL. This gives new editions a title, author and sometimes translator. It can miss releases if more than 100 repositories appear between checks.
-- [Archive Watch](https://github.com/bhwilkoff/Archive-Watch) provides an independent Internet Archive index. Library checks for [selected early films](../video/archive.md) and skips known IDs and matching title, director and year combinations. Documentaries, historical footage, courses and space collections are curated separately. These video additions stay separate from book records.
-
-A check currently reads about 36 MB of catalog data before network compression, plus any LibriVox detail chunks. The worker validates each source separately, skips duplicate identifiers and links, and groups unambiguous author and title matches with existing works. New entries keep the first work ID assigned. The Recently added sort uses import order. A changed link, new title variant or corrected attribution can still leave duplicates. Checks only add records. Deletions, corrections, new covers and fresh popularity scores require a separate snapshot update.
-
-The file itself stays unchanged. Added records and check dates are compressed in browser local storage, separately from the personal shelf. The cache is limited to two million encoded characters to reserve space for the shelf. If browser storage is blocked or full, the app reports this under Catalog information and can still use the additions in memory. Clearing site data can remove both the cache and the shelf.
+- [Project Gutenberg’s CSV mirror](https://github.com/datasets/gutenberg-catalogue/blob/main/.github/workflows/update.yml) and [Wordtrail](https://github.com/rabiul43/wordtrail-data) publish their own snapshots. The entries above identify the editions used here.
+- The [Standard Ebooks organization](https://github.com/standardebooks) publishes source repositories. The [edition notes](../enrich/SOURCES.md) describe the curated selection and cover credits.
+- [Archive Watch](https://github.com/bhwilkoff/Archive-Watch) provides an independent Internet Archive index used for [selected films](../video/archive.md). Video listings stay separate from book records.
 
 ## Updating the bundled snapshots from source
 

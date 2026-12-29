@@ -230,13 +230,13 @@ const indicators = [
   {
     slug: 'climate', name: 'Climate', topic: 'Climate change', year: 1936,
     question: 'Was a hot year in America a hot year everywhere?',
-    note: 'Compare US and global departures from average temperatures with annual readings for the contiguous US. The first two series use different baseline periods. Follow the direction of change over several years.',
+    note: 'Compare the trends over several years. The US chart shows temperatures in °F. The global chart shows degrees Celsius above or below the 1961–1990 average. The linked US table uses the 1951–1980 average.',
     ids: ['owid-959', 'owid-1902', 'noaa-us-tavg'],
   },
   {
-    slug: 'health', name: 'Health', topic: 'Public health', year: 2014,
-    question: 'As public spending rose, did more Americans have health insurance?',
-    note: 'Track public health spending as a share of GDP alongside insurance coverage and life expectancy. Many factors influence how long people live, so a shared trend alone cannot explain the changes.',
+    slug: 'health', name: 'Health', topic: 'Public health', year: 2010,
+    question: 'As more Americans gained health insurance, did life expectancy rise too?',
+    note: 'Compare insurance coverage and life expectancy from 2010 to 2018. Then open the linked table to see what share of US economic output went to government spending on health in 2010.',
     ids: ['owid-478', 'owid-204', 'owid-2855'],
   },
 ]

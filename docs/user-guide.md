@@ -3,7 +3,7 @@
 1. Click **Library.html** in the repository’s file list or [open the file on GitHub](https://github.com/ant-writes-code/public-library/blob/main/Library.html).
 2. Click **Download raw file** (the down arrow in the upper right). You can download the file even if GitHub says it’s too large to preview.
 3. Find **Library.html** in your Downloads folder. Move it to a folder you’ll keep, then double-click it to open it in your browser.
-4. Choose **Keep offline** to use the catalog included in the file. Search for a topic or open **Collections** to browse. The first search can take a few seconds.
+4. Search for a topic or open **Collections** to browse the offline catalog. The first search can take a few seconds.
 
 If you see code in your browser, go back to the GitHub file page and click the down arrow. If the downloaded file opens in a text editor, check that its name ends in `.html` and choose **Open with** to select your browser.
 
@@ -23,7 +23,7 @@ Open **Categories** to browse 12 illustrated subject areas. Each area has handpi
 - **People** lists 146 selected people. Filter by role, or use the main search to find more creators. **Formats** includes shortcuts for solo narrations, video types, art media and interactive charts. **Sources** lists the 39 sources represented in this catalog.
 - **A–Z** combines topics and all 41 original shelves. Search by alternate names or choose **Shelf** for the original categories, including **Reference** and **Other**. **Explore further** in a work’s details links to matching subjects and guides.
 
-The [coverage report](../app/benchmark/categories.md) identifies subjects with few works and potential sources to investigate. A work can appear in several areas. Optional weekly browser checks update memberships and counts for new listings. New editorial topics and curated selections ship with later builds.
+The [coverage report](../app/benchmark/categories.md) identifies subjects with few works and potential sources to investigate. A work can appear in several areas. The counts, topics and curated selections reflect the snapshot in your file.
 
 ## Exploring collections
 
@@ -32,7 +32,7 @@ Open **Collections** to browse 40 illustrated guides. **Discover** has 20 playfu
 - **Highlights** opens with *The Moon before we got there*. Choose the next arrow for *How to live a good life* or keep browsing all six featured guides. Shuffle **Something unexpected** for four more ideas.
 - Each guide introduces the people and ideas behind the works. The notes point out a scene to read, a detail to look for or a comparison to try. Each guide closes with a question or activity that brings the chapters together.
 - Choose **Start here**, jump to a chapter, or select **If you pick just one** for a single recommendation. Select a work for its editions and source links. The illustrated covers set the mood and sometimes depict a different place or period. Select the cover art for its catalog record.
-- **Explore the library** draws additional results from the local catalog, including matching new listings. **Where to next?** suggests related collections. Searching for a covered topic such as the Cold War also links to its guide.
+- **Explore the library** shows related works in the local catalog. **Where to next?** suggests related collections. Searching for a covered topic such as the Cold War also links to its guide.
 - **Save collection** adds a guide to **Saved**. **Continue exploring** resumes at the last chapter in view. **Clear history** clears the record of visits and chapter positions while keeping bookmarks. Library cannot track reading or playback at external sites.
 
 ## Managing saves
@@ -46,17 +46,15 @@ Select the bookmark on any work or **Save collection** on a guide. Choose **Add 
 
 ### Moving to another computer or browser
 
-1. Open **Saved → Backup & restore → Download backup**. Save that JSON file somewhere private. It includes list names, bookmarks and the chapter positions of up to 40 recent collections. It contains no media, cached additions or update settings.
+1. Open **Saved → Backup & restore → Download backup**. Save that JSON file somewhere private. It includes list names, bookmarks and the chapter positions of up to 40 recent collections. It contains no catalog records or media.
 2. Put the new HTML where you plan to keep it. Open it in your preferred browser. If your saves are missing, use **Saved → Backup & restore → Choose backup** and review the counts.
-3. **Restore backup** replaces the saves and collection history in the current browser. Download a separate copy of those first if you want to keep them. A saved work from a newer catalog may need another catalog check to reappear.
+3. **Restore backup** replaces the saves and collection history in the current browser. Download a separate copy of those first if you want to keep them. A saved work can be unavailable if its listing is missing from the snapshot you open.
 
-## Updating the library
+## Getting a newer catalog
 
-Choose **Keep offline** to use the included snapshot, or **Check weekly** for new Gutenberg ebooks, LibriVox recordings, Standard Ebooks releases and selected early films from the Internet Archive. Leaving the question unanswered keeps automatic requests off. Weekly checks can transfer about 36 MB before compression plus extra LibriVox details. The museum and dataset collections and other video collections are snapshots that ship with new builds. The catalog opens immediately. New listings appear as the check finishes and stay in that browser for offline use. No program runs when the file is closed.
+**Library.html** is an offline snapshot. It never checks for new listings. Future releases will include newer records, corrections and changes to the app. **About Library** shows the version you have.
 
-Open **Catalog information** at the bottom of the page to see the last check, browse recent additions, check now or pause weekly checks. If a source fails, the previous listings stay available. Library retries that source on the next online opening after a day.
-
-The checks read public catalog metadata from GitHub. Sources can lag the publishers. Searches, lists and bookmarks stay on your device. The checks add listings without downloading covers, book files, audio, video or code updates. Turning on online art thumbnails separately requests images from museums until you reload the file. The [source notes](../app/data/SOURCES.md) describe coverage and browser storage limits.
+Before you replace the file, [back up your saves](#moving-to-another-computer-or-browser). Download the new **Library.html** from the project page and open it in the same location and browser profile. If your saves are missing, restore your backup.
 
 ## Exploring the catalog
 

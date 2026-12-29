@@ -33,13 +33,13 @@ The index stores work details, versions, searchable fields, topic scores and [su
 
 If you add a filter, update both engines and the shared [TypeScript types](../app/src/data.ts). Test on each side with the same query.
 
-## Charts, updates and personal data
+## Charts, snapshots and personal data
 
 [Chart previews](../app/src/Dataset.tsx) use the same observations for the graph and the values table. An explicit year can set the initial point. Otherwise a topic period or curated focus can guide the selection. The public edition keeps some datasets as provider links with metadata only. In grouped results each engine selects up to three charts and three compact links independently. The dataset overview uses six of each. Separate tabs paginate the full lists. The [review manifest](../app/datasets/PUBLIC.md) covers observations, credits and methods in both the main catalog and cached previews. Check [content permissions](LICENSE-CONTENT.md) before adding previews.
 
-The portable edition checks for new listings on request or weekly after opt-in. [The updater](../app/portable/updates.js) adds eligible Gutenberg, LibriVox, Standard Ebooks and Internet Archive listings. The worker rebuilds the search index and refreshes counts. The browser caches additions separately from the HTML. The local server uses its bundled snapshots.
+The portable file contains the full catalog snapshot for that release. Its worker uses the embedded records for every search. The optional local server uses its own bundled snapshots. Maintainers review new records and [build a new file](releasing.md) to distribute them.
 
-[Saved](../app/src/saves.ts) keeps work IDs, collection bookmarks, lists and chapter positions in browser storage. A [JSON backup](../app/src/backup.ts) contains that personal data and format metadata. Restore validates the file and asks for confirmation before replacing the whole record in one write. It leaves catalog additions and update preferences alone.
+[Saved](../app/src/saves.ts) keeps work IDs, collection bookmarks, lists and chapter positions in browser storage. A [JSON backup](../app/src/backup.ts) contains that personal data and format metadata. Restore validates the file and asks for confirmation before replacing the whole record in one write. The catalog in the file stays unchanged.
 
 ## Evaluating a change
 
