@@ -9,7 +9,8 @@ The application includes catalog records, selected illustrations and chart excer
 | Material | Credit and handling |
 | --- | --- |
 | Books | Project Gutenberg dedicates its catalog metadata to the public domain. The datasets CSV mirror uses PDDL. Project Gutenberg is a registered trademark. Recording credits come from LibriVox via Wistful Books and Wordtrail. See [catalog sources](../app/data/SOURCES.md). |
-| Editions and covers | Standard Ebooks contributors publish their contributions under CC0. We selected editions and resized cover previews. Underlying artwork can have separate rights. See [edition provenance](../app/enrich/SOURCES.md). Six featured illustrations and the home landscape were generated for Library. |
+| Editions and covers | Standard Ebooks contributors publish their contributions under CC0. We selected editions and resized cover previews. Underlying artwork can have separate rights. See [edition provenance](../app/enrich/SOURCES.md). |
+| Generated illustrations | Six featured book covers, the home landscape and the repository’s social preview were generated for Library. See [illustration permissions](LICENSE-CONTENT.md#generated-illustrations) for the specific files and permitted uses. The chart in the social preview is decorative. |
 | Popularity and identifiers | Gutenberg download counts, Open Library identifiers, Wikidata and Wikipedia links have separate [source notes](../app/signals/README.md). Release builds omit the optional local article enrichment. |
 | Video | [Video selections](../app/video/README.md) reference the Internet Archive, Prelinger Archives, Library of Congress, MIT OpenCourseWare, Open Yale Courses, NASA and Wikimedia Commons. Catalog links confer no rights to reproduce recordings. The video illustrations are drawn locally. |
 | Museum records | The Met, National Gallery of Art, Art Institute of Chicago, Cleveland Museum of Art, Smithsonian American Art Museum and Museum of Modern Art provide metadata. Wikidata contributes CC0 identifiers and subjects. See [museum sources](../app/museums/README.md) for each export. |
@@ -30,4 +31,18 @@ Library adapts excerpts into charts with units, dates and source links. Some com
 
 React, React DOM and Scheduler use MIT. DM Sans and Source Serif 4 use the SIL Open Font License. Lucide and its Feather-derived icons carry ISC and MIT notices. See [the bundled license texts](THIRD_PARTY_NOTICES.txt).
 
-For a credit correction, send the work title, provider link, proposed credit and supporting source through the project’s issue tracker. For sensitive matters follow [SECURITY.md](SECURITY.md).
+## Credit corrections
+
+For routine corrections, [report the entry](https://github.com/ant-writes-code/public-library/issues/new?template=correction.yml) with the work title, provider link, proposed credit and a public source.
+
+## Sensitive copyright or credit concerns
+
+Keep personal details, correspondence and evidence out of public issues. You can contact the maintainer through GitHub without posting an email address.
+
+1. [Request a private rights contact](https://github.com/ant-writes-code/public-library/issues/new?title=Request%20for%20a%20private%20rights%20contact) with just that title and an empty description. Your GitHub username and the request will be public.
+2. The maintainer can invite your GitHub account to a separate, empty private repository for this report. Verify the invitation is from `ant-writes-code` and that the repository is marked **Private** before sharing details.
+3. Open an issue in that private repository with the work’s title, provider link, your concern and the change you’re requesting. Share only what’s necessary.
+
+If you prefer to keep the request itself private, you can instead create a new, empty private repository for this report, invite only `ant-writes-code` by username and wait for acceptance before opening the issue there. Use a dedicated repository because collaborators on personal repositories receive write access.
+
+For software vulnerabilities, follow the [security reporting guide](SECURITY.md).

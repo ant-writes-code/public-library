@@ -1,5 +1,7 @@
 # Security and responsible reporting
 
+This page covers software vulnerabilities. For [sensitive copyright or credit concerns](ATTRIBUTION.md#sensitive-copyright-or-credit-concerns), use the separate rights contact process.
+
 Use [GitHub private vulnerability reporting](https://github.com/ant-writes-code/public-library/security/advisories/new) if it is available. Otherwise ask for a private reporting channel through a public issue with only the subject “Request for a private security contact”. Do not post details, personal backups, credentials or proof-of-concept files in a public issue. Include the affected version from About Library, browser and operating system in the private report.
 
 Reports are triaged on a best-effort basis for the latest release and current release candidate. There is no automatic software update. Replace older copies to receive fixes. Back up your saves first.

@@ -12,7 +12,9 @@ Search [existing issues](https://github.com/ant-writes-code/public-library/issue
 | An edition, credit, chart value or explanation looks wrong | [Suggest a correction](https://github.com/ant-writes-code/public-library/issues/new?template=correction.yml). Point to the entry and share the best source you have. |
 | Something breaks or a search misses a work | [Report a bug](https://github.com/ant-writes-code/public-library/issues/new?template=bug.yml). Give the steps, expected result and what happened. |
 
-Issues, pull requests and attachments may be public. Use invented list names and sample searches. Crop out browser tabs, account information and file paths. Keep personal backups, local databases, keys and raw logs private. Read [Privacy](PRIVACY.md) for what Library stores. Follow the [security reporting guide](SECURITY.md) for vulnerabilities and the [code of conduct](CODE_OF_CONDUCT.md) for community concerns.
+Issues, pull requests and attachments may be public. Use invented list names and sample searches. Crop out browser tabs, account information and file paths. Keep personal backups, local databases, keys and raw logs private. Read [Privacy](PRIVACY.md) for what Library stores.
+
+For sensitive matters, follow the instructions for [copyright or credit concerns](ATTRIBUTION.md#sensitive-copyright-or-credit-concerns), [software vulnerabilities](SECURITY.md) or [community concerns](CODE_OF_CONDUCT.md#reporting-a-concern).
 
 ## Propose a collection
 

@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Share public references and describe the problem in your own words. Omit personal information, private correspondence, account links and backups. For sensitive concerns, follow the [private reporting instructions](https://github.com/ant-writes-code/public-library/blob/main/docs/SECURITY.md).
+        **This report may be public.** Share public references only. Omit personal information, private correspondence, account links and backups. For sensitive copyright or credit concerns, use the [private rights contact instructions](https://github.com/ant-writes-code/public-library/blob/main/docs/ATTRIBUTION.md#sensitive-copyright-or-credit-concerns).
   - type: textarea
     id: location
     attributes:

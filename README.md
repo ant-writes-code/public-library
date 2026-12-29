@@ -1,5 +1,7 @@
 # Library
 
+**114,797 works. 40 curated collections. 416 interactive charts. One HTML file.**
+
 **[Open Library.html on GitHub](https://github.com/ant-writes-code/public-library/blob/main/Library.html)** and click the **↓ Download raw file** button in the upper right. That’s the only file you need (about 24 MB). You can download it even if GitHub says it’s too large to preview.
 
 I’ve always been fascinated by how much people have made freely available on sites like [Project Gutenberg](https://www.gutenberg.org/) and [LibriVox](https://librivox.org/). But I often got stuck at the search box. What do you type when you don’t know what you’re looking for yet?
@@ -9,7 +11,7 @@ I built Library to make it easier to follow a question across books, audiobooks,
 ## Get started
 
 1. Double-click **Library.html** in your Downloads folder to open it in your browser. There’s nothing to install.
-2. Search 114,797 works or open **Collections** to explore a topic. The entire catalog works offline.
+2. Search for a topic or open **Collections** to browse. The entire catalog works offline.
 3. When you’re online, follow a work’s link to read, listen, watch or download it from the original website.
 
 ![Library’s home screen with a search box, format choices and illustrated book covers](docs/library.jpg)
@@ -19,9 +21,19 @@ I built Library to make it easier to follow a question across books, audiobooks,
 - **Follow a question.** Search **Great Depression**. Compare countries in the chart *Who recovered first? GDP per person*. Then watch a documentary about the Dust Bowl. What did the chart leave out?
 - **Find a surprise.** Open **Collections → The Moon before we got there**. How did moviegoers see a lunar landing in 1902? Start with Jules Verne’s giant cannon, then see how filmmaker Georges Méliès imagined the trip.
 
-Curious about the real space race? Choose **Datasets** and move the slider on *The space race, year by year* to 1969. You can explore 416 charts offline. **More datasets** links to additional tables online.
+Curious about the real space race? Choose **Datasets** and move the slider on *The space race, year by year* to 1969. The charts work offline. **More datasets** links to additional tables online.
 
 **Library.html** is a snapshot. Future releases will include newer listings. Your browser stores your bookmarks and lists, so use **Saved → Backup & restore** before moving or replacing the file. The [user guide](docs/user-guide.md) walks you through the steps.
+
+## Help improve Library
+
+You don’t need to be a programmer to contribute.
+
+- [Suggest a collection](https://github.com/ant-writes-code/public-library/issues/new?template=collection.yml)
+- [Report a factual error or broken link](https://github.com/ant-writes-code/public-library/issues/new?template=correction.yml)
+- [Report a bug or disappointing search result](https://github.com/ant-writes-code/public-library/issues/new?template=bug.yml)
+
+Treat these reports as public. For [sensitive copyright or credit concerns](docs/ATTRIBUTION.md#sensitive-copyright-or-credit-concerns) or [security vulnerabilities](docs/SECURITY.md), follow the separate reporting instructions.
 
 ## Make your own version
 
@@ -60,6 +72,6 @@ Double-click **app/dist/Library.html** and open the Moon collection to see your 
 
 </details>
 
-[Suggest a collection](docs/CONTRIBUTING.md) · [Sources and credits](docs/ATTRIBUTION.md) · [Privacy](docs/PRIVACY.md) · [Security](docs/SECURITY.md) · [What changed](docs/CHANGELOG.md)
+[Contributing](docs/CONTRIBUTING.md) · [Sources and credits](docs/ATTRIBUTION.md) · [Privacy](docs/PRIVACY.md) · [Security](docs/SECURITY.md) · [What changed](docs/CHANGELOG.md)
 
-Original code uses [MIT](LICENSE) and original writing uses [CC BY 4.0](docs/LICENSE-CONTENT.md). Third-party works, images, data and [software](docs/THIRD_PARTY_NOTICES.txt) have their own terms.
+Original code uses [MIT](LICENSE) and original writing uses [CC BY 4.0](docs/LICENSE-CONTENT.md). See the [illustration permissions](docs/LICENSE-CONTENT.md#generated-illustrations) for forks and modified builds. Third-party works, images, data and [software](docs/THIRD_PARTY_NOTICES.txt) have their own terms.

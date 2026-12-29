@@ -15,6 +15,14 @@ The top-level snapshot is a standalone copy. It can stay fixed while development
 
 Check earlier commits as well as the latest snapshot. Older versions can still contain withdrawn provider exports, including the previous bulk FRED listings. A new commit that removes a file leaves the earlier copies accessible. Where history includes material that should remain private, publish a clean source export in a fresh repository and keep the original history private.
 
+## First public launch
+
+Changing the repository’s visibility is a separate decision. Review the history and Actions logs before making it public. Once it is public, follow this checklist before sharing the link.
+
+- [ ] Upload [social-preview.jpg](social-preview.jpg) under **Settings → General → Social preview → Edit → Upload an image**. GitHub requires a public repository for the first upload.
+- [ ] Prepare and publish the first versioned **GitHub Release** using the [release checks](#review-the-release). Verify the HTML, ZIP and checksums while signed out.
+- [ ] Publish the **GitHub Pages** download page from that same release tag. Check the download buttons while signed out and add the page URL to the repository’s About section.
+
 ## Test a clean checkout
 
 Use Python 3.12 with SQLite FTS5 and JSON support and Node.js 24 with npm to match CI. Install Playwright in a Python virtual environment if needed. Run these commands from the `app/` folder.

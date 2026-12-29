@@ -22,4 +22,4 @@ To remove local data, clear storage for this file or site in your browser. Remov
 
 The catalog is a fixed snapshot. Library never contacts a server to check for new listings. To get newer listings, download **Library.html** from a future release.
 
-Please leave personal backups, paths, account details and identifying screenshots out of issues. Use the [security reporting guide](SECURITY.md) for sensitive reports.
+Please leave personal backups, paths, account details and identifying screenshots out of public issues. Use the separate instructions for [sensitive copyright or credit concerns](ATTRIBUTION.md#sensitive-copyright-or-credit-concerns) and [software vulnerabilities](SECURITY.md).
