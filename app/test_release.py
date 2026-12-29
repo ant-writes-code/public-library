@@ -6,6 +6,18 @@ from server import REPO, ROOT, source_notices
 
 
 class ReleaseChecks(unittest.TestCase):
+    def test_packed_bytes(self):
+        from tools.packing import pack_bytes, unpack_bytes
+        # A full range of byte values and every possible final bit count.
+        for n in range(13):
+            data = bytes(range(256)) + b'\xff' * n
+            text = pack_bytes(data)
+            self.assertNotRegex(text, r'["<\\\s]')
+            self.assertEqual(data, unpack_bytes(text))
+        for invalid in ['<', '!', '~~', '!!~', '!\\']:
+            with self.assertRaises(ValueError):
+                unpack_bytes(invalid)
+
     def test_cached_previews_require_review(self):
         from tools.package_release import verify_cached_charts
         from dataset_catalog import chart_digest
@@ -52,7 +64,7 @@ class ReleaseChecks(unittest.TestCase):
         notices = source_notices()
         for name in ("MIT License", "CC BY 4.0", "Privacy in Library", "Project Gutenberg", "LibriVox",
                      "Maddison Project Database 2023", "NOAA", "Wikidata", "Standard Ebooks", "world-atlas",
-                     "Source Serif", "DM Sans", "React", "Lucide"):
+                     "Source Serif", "DM Sans", "React", "Lucide", "fzstd", "Arjun Barrett"):
             self.assertTrue(name.lower() in notices.lower(), name)
 
     def test_public_profile(self):

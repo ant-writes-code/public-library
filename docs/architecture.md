@@ -29,7 +29,11 @@ The index stores work details, versions, searchable fields, topic scores and [su
 ## One interface, two search engines
 
 - **Local server.** [`server.py`](../app/server.py) serves the compiled UI and reads SQLite. `/api/info` supplies navigation, counts and collections. `find` applies topic matches, FTS5 text search, filters and ordering.
-- **Portable file.** [`build_portable.py`](../app/build_portable.py) embeds compressed JSON Lines, topic scores, assets, the compiled app and precomputed home shelves. [The bridge](../app/portable/bridge.js) serves those shelves while [the worker](../app/portable/worker.js) decompresses records. [`makeSearch`](../app/portable/search.js) builds its text index on the first keyword query. Tokenization and suggestions can differ slightly from SQLite.
+- **Portable file.** [`build_portable.py`](../app/build_portable.py) embeds Zstandard-compressed JSON Lines, topic scores, assets, the compiled app and precomputed home shelves. [The bridge](../app/portable/bridge.js) serves those shelves while [the worker](../app/portable/worker.js) decompresses records. [`makeSearch`](../app/portable/search.js) builds its text index on the first keyword query. Tokenization and suggestions can differ slightly from SQLite.
+
+The builder uses [Node’s Zstandard codec](../app/tools/zstd.mjs) and bundles the fzstd decoder in the worker. The worker decodes one block at a time, carrying incomplete UTF-8 characters and lines across block boundaries. Readers need no network connection or extra software.
+
+The [packer](../app/tools/packing.py) stores 13 bits per pair of printable characters in the catalog and the WebP previews. Its alphabet excludes double quotes, backslashes and the less-than sign so the text can safely appear inside inline JSON. The [decoder](../app/portable/unpack.js) restores the original bytes. The bridge builds each image URL on first use and caches it. The home landscape stays in the embedded stylesheet.
 
 If you add a filter, update both engines and the shared [TypeScript types](../app/src/data.ts). Test on each side with the same query.
 

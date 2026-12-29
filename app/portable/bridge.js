@@ -6,7 +6,31 @@ window.portableLibrary = (() => {
     element.remove()
     return value
   }
-  const {logo,covers,cache,rules} = JSON.parse(take('library-assets'))
+  const {logo,covers: images,cache,rules} = JSON.parse(take('library-assets'))
+  // Expand just the requested preview, then cache its original data URL.
+  const covers = Object.create(null)
+  for (const id of Object.keys(images)) {
+    Object.defineProperty(covers, id, {
+      enumerable: true, configurable: true,
+      get() {
+        const bytes = unpackBytes(images[id])
+        let encoded
+        if (bytes.toBase64) {
+          encoded = bytes.toBase64()
+        } else {
+          let raw = ''
+          for (let i = 0; i < bytes.length; i += 16384) {
+            raw += String.fromCharCode(...bytes.subarray(i, i + 16384))
+          }
+          encoded = btoa(raw)
+        }
+        const value = 'data:image/webp;base64,' + encoded
+        Object.defineProperty(covers, id, {value, enumerable: true})
+        delete images[id]
+        return value
+      }
+    })
+  }
   let worker
   let ready
   let failed

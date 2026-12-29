@@ -29,9 +29,10 @@ h1 { font-size: clamp(50px,5.3vw,80px); line-height: 1.02; }
 .demo { margin-top: 18px; font-size: 15px; max-width: 410px; }
 .tour, .faq { display: grid; grid-template-columns: 36fr 56fr; gap: 8%; padding-block: clamp(58px,7vw,110px); }
 .tour { align-items: center; }
-.choices { display: inline-flex; border-bottom: 1px solid #d5d8ce; margin: 22px 0; gap: 24px; }
+.choices { display: inline-flex; border-bottom: 1px solid #d5d8ce; margin-bottom: 18px; gap: 24px; }
 button { cursor: pointer; border: 0; padding: 8px 0; background: none; font: 650 17px DM, sans-serif; color: #53645a; border-bottom: 3px solid transparent; }
 button[aria-pressed=true], button:hover { color: #194d41; border-bottom-color: currentColor; }
+.topic { margin-top: 28px; }
 .topic h3 { font-size: 27px; letter-spacing: -.03em; }
 .topic p, .faq p:not(.eyebrow) { margin: 14px 0; }
 .shots img { width: 100%; height: auto; display: block; border: 1px solid #e3dfd4; border-radius: 12px; box-shadow: 0 15px 30px #5145261c; }

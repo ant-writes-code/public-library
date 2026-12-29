@@ -44,6 +44,7 @@ def build(repository=None, demo=False):
     values = {
         "repo": link, "assets": assets, "version": version,
         "works": f"{info['total']:,}", "charts": f"{info['chartTotal']:,}",
+        "sources": f"{len(info['sourceCounts']):,}", "collections": f"{len(info['collections']):,}",
         "size": f"{len(contents)/1e6:.1f}",
         "zip": f"{(release / 'Library.zip').stat().st_size/1e6:.1f}",
         "demo": '<p class="demo"><a href="Library.html">Try it in your browser ↗</a> · Saves here stay separate from your downloaded file.</p>' if demo else "",

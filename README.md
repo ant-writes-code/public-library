@@ -6,7 +6,7 @@ This is my attempt at bringing together dispersed, free knowledge sources into o
 
 ## How to access it
 
-**[Open Library.html on GitHub](https://github.com/ant-writes-code/public-library/blob/main/Library.html)** and click the **↓ Download raw file** button in the upper right. That’s the only file you need (about 24 MB). You can download it even if GitHub says it’s too large to preview.
+**[Open Library.html on GitHub](https://github.com/ant-writes-code/public-library/blob/main/Library.html)** and click the **↓ Download raw file** button in the upper right. That’s the only file you need (about 17 MB). You can download it even if GitHub says it’s too large to preview.
 
 ## Get started
 
@@ -18,12 +18,10 @@ This is my attempt at bringing together dispersed, free knowledge sources into o
 
 ## Two ways to explore
 
-- **Follow a question.** Search **Great Depression**. Compare countries in the chart *Who recovered first? GDP per person*. Then watch a documentary about the Dust Bowl. What did the chart leave out?
-- **Find a surprise.** Open **Collections → The Moon before we got there**. How did moviegoers see a lunar landing in 1902? Start with Jules Verne’s giant cannon, then see how filmmaker Georges Méliès imagined the trip.
+- **Look for something specific.** Search specific works, authors, artists, or topics. These can range from a time period to a historical event to a philosophical movement and more.
+- **Discover something new.** Open **Collections** to find curated collections of works around specific events, notable movements, or just fun pairings like Adventures At Sea.
 
-Curious about the real space race? Choose **Datasets** and move the slider on *The space race, year by year* to 1969. The charts work offline. **More datasets** links to additional tables online.
-
-**Library.html** is a snapshot. Future releases will include newer listings. Your browser stores your bookmarks and lists, so use **Saved → Backup & restore** before moving or replacing the file. The [user guide](docs/user-guide.md) walks you through the steps.
+**Library.html** is a snapshot of works available in our source set at the time of the latest release. Future releases will include newer listings. Your browser stores your bookmarks and lists, so use **Saved → Backup & restore** before moving or replacing the file. The [user guide](docs/user-guide.md) walks you through the steps.
 
 ## Help improve Library
 
@@ -54,7 +52,7 @@ git clone https://github.com/ant-writes-code/public-library.git
 <details>
 <summary>Try an edit and build your own HTML file</summary>
 
-Install [Node.js](https://nodejs.org/) 22.12 or newer and [Python](https://www.python.org/downloads/) 3.10 or newer. Make sure `python3` runs Python in your terminal.
+Install [Node.js](https://nodejs.org/) 24 LTS and [Python](https://www.python.org/downloads/) 3.10 or newer. Make sure `python3` runs Python in your terminal.
 
 For a first experiment, open [shelves.json](app/enrich/collections/shelves.json) in a text editor. Find “Book a seat in a cannonball” and change the chapter title, keeping the quotation marks. Save the file.
 

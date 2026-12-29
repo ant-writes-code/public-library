@@ -16,12 +16,16 @@ function take(id) {
   return html.slice(start, html.indexOf('</script>', start))
 }
 const { rules, cache } = JSON.parse(take('library-assets'))
-const books = gunzipSync(Buffer.from(take('library-books'), 'base64')).toString()
-  .trim().split('\n').map(line => JSON.parse(line))
+// Exercise the actual offline decoder while retaining the original gzip benchmark.
+const worker = Function('self', take('library-worker') +
+  '\nreturn {makeSearch, readBooks: typeof readBooks === "function" && readBooks}')({})
+const books = html.includes('<script id="library-books" type="application/zstd">')
+  ? worker.readBooks(take('library-books'))
+  : gunzipSync(Buffer.from(take('library-books'), 'base64')).toString()
+    .trim().split('\n').map(line => JSON.parse(line))
 assert.equal(books.length, cache['/api/info'].total)
 const byId = new Map(books.map(b => [b.id, b]))
-const makeSearch = Function('self', take('library-worker') + '\nreturn makeSearch')({})
-const find = makeSearch(books, rules.discovery)
+const find = worker.makeSearch(books, rules.discovery)
 const types = {books: 6, video: 4, dataset: 3, art: 4}
 // Independently check the totals printed on the snapshot's shelves and source directory.
 const info = cache['/api/info']

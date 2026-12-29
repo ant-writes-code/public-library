@@ -34,7 +34,7 @@ If you want to develop the idea, pick one work for someone with only five minute
 
 ## Working from source
 
-Use Python 3.10 or later with SQLite FTS5 and JSON support, Node.js 22.12 or later and npm. Open the `app/` folder in your terminal. Run these commands there to install dependencies and start the local server.
+Use Python 3.10 or later with SQLite FTS5 and JSON support, Node.js 24 LTS and npm. Open the `app/` folder in your terminal. Run these commands there to install dependencies and start the local server.
 
 ```sh
 npm ci

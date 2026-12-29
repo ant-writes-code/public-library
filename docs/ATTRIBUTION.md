@@ -29,7 +29,7 @@ Library adapts excerpts into charts with units, dates and source links. Some com
 
 ## Software and fonts
 
-React, React DOM and Scheduler use MIT. DM Sans and Source Serif 4 use the SIL Open Font License. Lucide and its Feather-derived icons carry ISC and MIT notices. See [the bundled license texts](THIRD_PARTY_NOTICES.txt).
+React, React DOM, Scheduler and the fzstd decoder use MIT. DM Sans and Source Serif 4 use the SIL Open Font License. Lucide and its Feather-derived icons carry ISC and MIT notices. See [the bundled license texts](THIRD_PARTY_NOTICES.txt).
 
 ## Credit corrections
 

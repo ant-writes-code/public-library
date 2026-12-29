@@ -1,8 +1,6 @@
 """Verify and package a public build. Never upload files or modify Git."""
 import argparse
-from base64 import b64decode
 from collections import Counter
-import gzip
 from hashlib import sha256
 from html import escape
 import json
@@ -14,6 +12,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from server import REPO, source_notices
+from tools.packing import unpack_bytes, zstd
 import dataset_catalog
 
 # Review changes to provider destinations alongside the relevant source notes.
@@ -65,7 +64,7 @@ def verify(doc):
     reviewed = dataset_catalog.reviewed_charts()
     chart_ids = set()
     links = 0
-    for raw in gzip.decompress(b64decode(script(doc, "books"))).splitlines():
+    for raw in zstd("decompress", unpack_bytes(script(doc, "books"))).splitlines():
         book = json.loads(raw)
         ident = book["id"]
         check(ident not in ids and not book.get('revision') and not book.get('summary'),
@@ -94,6 +93,13 @@ def verify(doc):
     check(info["chartTotal"] == sum(charts.values()), "Wrong chart count in navigation")
     check(len(images) == 393, "Review the source and terms for new covers")
     check(images == set(assets["covers"]), "Unexpected embedded images")
+    size = 0
+    for ident, packed in assets["covers"].items():
+        data = unpack_bytes(packed)
+        check(data[:4] == b"RIFF" and data[8:12] == b"WEBP" and
+              int.from_bytes(data[4:8], "little") + 8 == len(data), f"Invalid preview for {ident}")
+        size += len(data)
+    check(size == info["coverBytes"], "Incorrect size for bundled previews")
     check(len(ids) == info["total"], "Catalog size mismatch")
     verify_cached_charts(assets["cache"], reviewed)
     print(f'Checked {version}, {len(ids):,} works, {links:,} provider links, {sum(charts.values())} chart previews and {len(images)} covers.')

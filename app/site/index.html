@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Search {{works}} works in one offline catalog. Explore books, recordings, film, art and data through 40 guided collections.">
+  <meta name="description" content="Search one free catalog of books, audiobooks, films, datasets and art from {{sources}} sources. Discover unexpected connections in {{collections}} curated collections.">
   <meta name="referrer" content="no-referrer">
-  <title>Library · A world of works in one file</title>
+  <title>Library · Search and discover free books, audiobooks, films, datasets and art</title>
   <link rel="icon" href="book.svg">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -17,9 +17,9 @@
   <main id="main">
     <section class="hero" aria-labelledby="intro">
       <div class="page">
-        <p class="eyebrow">Free &amp; open source</p>
-        <h1 id="intro">A library you can<br>carry in one file.</h1>
-        <p class="lede">Search {{works}} works offline, from classic novels and audiobooks to films, datasets and art. Open the original source when you’re ready to dive in.</p>
+        <p class="eyebrow">A free, open-source catalog</p>
+        <h1 id="intro">Many sources.<br>One library.</h1>
+        <p class="lede">Search {{works}} books, audiobooks, films, datasets and works of art. Or browse a curated collection to find something you’d never think to search for. Each listing links to the original site.</p>
         <div class="actions">
           <a class="primary" href="{{assets}}Library.html" download>
             <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
@@ -27,48 +27,53 @@
           </a>
           <a href="{{assets}}Library.zip" download>Get the ZIP <span>({{zip}} MB)</span></a>
         </div>
-        <p class="version">v{{version}} · {{size}} MB · Double-click to open on your computer.</p>
+        <p class="version">v{{version}} · {{size}} MB · Double-click to open the offline catalog.</p>
         {{demo}}
       </div>
     </section>
     <section id="tour" class="page tour" aria-labelledby="look">
       <div>
         <p class="eyebrow">Inside the library</p>
-        <h2 id="look">Where to start</h2>
+        <h2 id="look">Two ways to explore</h2>
+        <div class="topic">
+          <h3>Look for something specific</h3>
+          <p>Search by title, author, artist or topic. Try <strong>Jane Austen</strong> to compare editions and narrators, or <strong>Impressionism</strong> to see paintings from different museums.</p>
+        </div>
+        <div class="topic">
+          <h3>Discover something new</h3>
+          <p>Open <strong>Collections</strong> for {{collections}} curated guides to historical events, artistic movements and unexpected pairings. In <em>Adventures at sea</em>, look for the boats in Hokusai’s <em>Great Wave</em>, then join the hunt for the white whale in <em>Moby-Dick</em>.</p>
+        </div>
+      </div>
+      <div class="shots">
         <div class="choices" role="group" aria-label="Choose a screenshot" hidden>
           <button aria-pressed="true" aria-controls="home">Home</button>
           <button aria-pressed="false" aria-controls="moon">Collections</button>
         </div>
-        <div class="topic" id="home">
-          <h3>Follow a question across formats</h3>
-          <p>Search <strong>Great Depression</strong>. Compare a chart of economic recovery with a film about the Dust Bowl. Which parts of the story does each leave out?</p>
-          <p>Try <strong>Impressionism</strong> to visit paintings from different museums. Search <strong>Jane Austen</strong> to compare editions and narrators.</p>
-        </div>
-        <div class="topic" id="moon">
-          <h3>The Moon before we got there</h3>
-          <p>Movie audiences saw a lunar landing in 1902. How close did the storytellers come? Start with Jules Verne’s plan to launch a crew from a giant cannon.</p>
-          <p>Explore this story or choose from 39 other guides. Bookmark a work as you go and pick up your guide at the last chapter you visited.</p>
-        </div>
-      </div>
-      <div class="shots">
-        <a data-for="home" href="library.jpg"><img width="1344" height="900" src="library.jpg" alt="Enlarge Library Home showing search, five formats and illustrated book covers"></a>
-        <a data-for="moon" href="collection.jpg"><img width="1344" height="900" src="collection.jpg" alt="Enlarge the Moon guide, with its introduction, painting and first chapter"></a>
+        <a id="home" href="library.jpg"><img width="1344" height="900" src="library.jpg" alt="Enlarge Library Home showing search, five formats and illustrated book covers"></a>
+        <a id="moon" href="collection.jpg"><img width="1344" height="900" src="collection.jpg" alt="Enlarge the collection The Moon before we got there, with its introduction, painting and first chapter"></a>
       </div>
     </section>
     <section id="faq" aria-labelledby="questions">
       <div class="page faq">
         <div><p class="eyebrow">Before you begin</p><h2 id="questions">Common questions</h2><a href="{{repo}}/blob/main/docs/user-guide.md">Read the user guide ↗</a></div>
         <div>
-          <details open><summary>How do I open it?</summary>
-            <p>Save Library.html in a folder you’ll keep and double-click it. Use a current desktop browser with JavaScript enabled. If downloading takes a long time, use the smaller ZIP and extract the HTML. No installation or account required.</p></details>
+          <details open><summary>What sources are included?</summary>
+            <p>Library links to public-domain works and other material you can explore for free. You’ll find ebooks from Project Gutenberg and Standard Ebooks, audiobooks from LibriVox and films from the Internet Archive. You can also explore art from The Met and data from the World Bank.</p>
+            <p>Browse all {{sources}} sources under <strong>Categories → Sources</strong> or see <a href="{{repo}}/blob/main/docs/ATTRIBUTION.md">sources and credits</a>.</p></details>
+          <details><summary>How do I read, listen or watch?</summary>
+            <p>The download contains the catalog and selected previews. Open a work and follow its link to the provider’s website. For example, open <em>Pride and Prejudice</em>, choose <strong>Audiobooks</strong> and select <strong>LibriVox</strong> beside a recording. You can listen to it or download it there.</p>
+            <p>Some providers require a free account. Availability and reuse rights vary by work and country. Check the provider’s terms before sharing or republishing a work.</p></details>
+          <details><summary>How do I open Library.html?</summary>
+            <p>Save <strong>Library.html</strong> in a folder you’ll keep. If you downloaded the ZIP, extract the HTML file first. Double-click <strong>Library.html</strong> to open it in your desktop browser. You don’t need to install anything or create a Library account.</p></details>
           <details><summary>What works offline?</summary>
-            <p>Search, guided collections, saves, {{charts}} interactive charts and selected thumbnails work offline. To read a book, listen, watch or get the complete dataset, follow its link to the provider. Availability and rights vary by work and country.</p></details>
-          <details><summary>Does it contact anyone?</summary>
-            <p>The downloaded file has no analytics and never checks for new listings. If you enable online art thumbnails, your browser requests images from museums. Opening a link connects you to the destination site. <a href="{{repo}}/blob/main/docs/PRIVACY.md">Privacy details</a></p></details>
-          <details><summary>How do I get newer listings and keep my saves?</summary>
-            <p>Each file is an offline snapshot. Future releases will include newer listings. Back up your bookmarks, lists and guide progress in <strong>Saved → Backup &amp; restore</strong>. Replace the file in the same location, open it with the same browser profile and restore your backup if needed.</p></details>
-          <details><summary>Can I suggest a collection?</summary>
-            <p>Yes. Share the question you’d like someone to explore and one work to start with. The <a href="{{repo}}/blob/main/docs/CONTRIBUTING.md">contributing guide</a> includes a sample pitch. No coding required.</p></details>
+            <p>You can search the entire catalog, browse collections, save works and explore {{charts}} interactive charts offline. The file also includes selected book covers and art previews. You’ll need an internet connection to open the original works and full datasets on provider websites.</p></details>
+          <details><summary>How do I get updates and keep my saves?</summary>
+            <p>Each file is a snapshot of the catalog at the time of release. To get new listings, download <strong>Library.html</strong> from the <a href="{{repo}}/releases/latest">latest release</a>. Your copy won’t update automatically.</p>
+            <p>Before moving or replacing your file, use <strong>Saved → Backup &amp; restore → Download backup</strong> to keep your bookmarks, lists and collection progress. Open the new file in the same location and browser profile. If your saves are missing, <a href="{{repo}}/blob/main/docs/user-guide.md#moving-to-another-computer-or-browser">restore your backup</a>.</p></details>
+          <details><summary>What happens to my searches and saves?</summary>
+            <p>The downloaded file runs searches locally and has no analytics. Your browser stores your saves and may keep searches in its history. Following a link connects you to the destination site. If you turn on online art previews, your browser requests images from museums. <a href="{{repo}}/blob/main/docs/PRIVACY.md">Privacy details</a></p></details>
+          <details><summary>Can I suggest a collection or report a broken link?</summary>
+            <p>Yes. <a href="{{repo}}/issues/new?template=collection.yml">Suggest a collection</a> with a question and one work to start with, or <a href="{{repo}}/issues/new?template=correction.yml">report a broken link</a> with the title and source. These reports are public on GitHub. Leave out personal details.</p></details>
         </div>
       </div>
     </section>

@@ -6,7 +6,6 @@ function show(selected) {
     const id = button.getAttribute('aria-controls')
     button.setAttribute('aria-pressed', String(button === selected))
     document.getElementById(id).hidden = button !== selected
-    document.querySelector('[data-for="' + id + '"]').hidden = button !== selected
   }
 }
 

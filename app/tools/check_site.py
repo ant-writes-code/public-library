@@ -39,12 +39,24 @@ def run(site, shots, host):
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
             if shots and width in (1440, 390):
                 page.screenshot(path=shots / f"site-{width}.jpg", full_page=True, quality=90)
-        page.get_by_role("button", name="Collections").press("Enter")
-        expect(page.locator("#moon")).to_be_visible()
-        expect(page.locator('[data-for=moon] img')).to_be_visible()
-        expect(page.locator("#home")).to_be_hidden()
-        page.get_by_text("What works offline?", exact=True).press("Space")
-        expect(page.locator("details[open]")).to_have_count(2)
+        topics = page.locator("#tour").get_by_role("heading", level=3)
+        expect(topics).to_have_count(2)
+        for choice, image, other in (("Collections", "moon", "home"), ("Home", "home", "moon")):
+            button = page.get_by_role("button", name=choice)
+            button.press("Enter")
+            expect(button).to_have_attribute("aria-pressed", "true")
+            expect(page.locator(f"#{image} img")).to_be_visible()
+            expect(page.locator(f"#{other}")).to_be_hidden()
+            expect(topics).to_have_count(2)
+        expect(page.locator("#faq details[open] summary")).to_have_text("What sources are included?")
+        for item in page.locator("#faq details").all():
+            question = item.locator("summary")
+            answer = item.locator("p").first
+            if not item.evaluate("el => el.open"):
+                question.press("Space")
+            expect(answer).to_be_visible()
+            question.press("Space")
+            expect(answer).to_be_hidden()
         for link in page.locator("a[href]").all():
             dest = link.get_attribute("href")
             if dest.startswith("#"):

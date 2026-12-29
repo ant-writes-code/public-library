@@ -3,7 +3,6 @@
 import argparse
 from base64 import b64encode
 from contextlib import closing
-import gzip
 import html
 import io
 import json
@@ -15,6 +14,7 @@ import art_catalog
 import discovery
 from indexer import ROOT, prepare, json_file
 from server import DIST, connect, find, info, source_notices
+from tools.packing import pack_bytes, zstd
 
 SCRIPTS = ROOT / "portable"
 
@@ -31,22 +31,22 @@ def data_uri(path):
 def pack(db):
     # Avoid repeating the search index, SQL schema or a database runtime.
     # JSON Lines allows streaming decompression and parsing in the browser.
-    buffer = io.BytesIO()
     covers = {}
     hits = {}
     for n, work, score, reason in db.execute("SELECT * FROM topic_hits ORDER BY topic,work"):
         hits.setdefault(work, []).append((n, score, reason))
-    with gzip.GzipFile(fileobj=buffer, mode="wb", compresslevel=6, mtime=0) as out:
+    with io.BytesIO() as out:
         for row in db.execute("SELECT rowid,details,downloads,cover,pick FROM works ORDER BY rowid"):
             work = json.loads(row["details"])
             if row["rowid"] in hits:
                 work["_topics"] = hits[row["rowid"]]
             if row["cover"]:
-                covers[work["id"]] = data_uri(ROOT / row["cover"])
+                covers[work["id"]] = pack_bytes((ROOT / row["cover"]).read_bytes())
             work.update(downloads=row["downloads"], pick=row["pick"], cover=bool(row["cover"]),
                         ebook=len(work["editions"]), audio=len(work["recordings"]))
             out.write(json.dumps(work, ensure_ascii=False, separators=(",", ":")).encode("utf8"))
             out.write(b"\n")
+        books = pack_bytes(zstd("compress", out.getvalue()))
     # Let the home screen render before the background worker finishes indexing.
     cache = {"/api/info": info(db)}
     for query in ("picks=1", "format=audio&sort=audio&skipPicks=1", "format=video&sort=featured", "format=dataset&sort=featured&preview=1",
@@ -54,7 +54,7 @@ def pack(db):
         cache["/api/books?" + query] = find(db, dict(parse_qsl(query)))
     rules = dict(discovery=discovery.client_rules(db))
     assets = dict(cache=cache, covers=covers, logo=data_uri(DIST / "book.svg"), rules=rules)
-    return b64encode(buffer.getvalue()).decode("ascii"), assets
+    return books, assets
 
 
 def script(code):
@@ -69,7 +69,10 @@ def export(destination):
     css_path, = (DIST / "assets").glob("*.css")
     js_path, = (DIST / "assets").glob("*.js")
     css = re.sub(r'url\(/([^)]+)\)', lambda m: 'url(' + data_uri(DIST / m[1]) + ')', read(css_path))
-    worker = "\n".join(read(SCRIPTS / name) for name in ("search.js", "worker.js"))
+    decoder = read(ROOT / "node_modules/fzstd/umd/index.js")
+    unpack = read(SCRIPTS / "unpack.js")
+    worker = "\n".join((decoder, unpack, read(SCRIPTS / "search.js"), read(SCRIPTS / "worker.js")))
+    bridge = unpack + "\n" + read(SCRIPTS / "bridge.js")
     notices = source_notices()
     if not (ROOT / "datasets/PUBLIC.md").is_file():
         raise ValueError("Missing public dataset review notes")
@@ -96,10 +99,10 @@ def export(destination):
 <noscript>Enable JavaScript in your browser to use Library.</noscript>
 </main></div>
 <template id="notices"><pre>{html.escape(notices)}</pre></template>
-<script id="library-books" type="application/octet-stream">{books}</script>
+<script id="library-books" type="application/zstd">{books}</script>
 <script id="library-assets" type="application/json">{metadata}</script>
 <script id="library-worker" type="text/plain">{script(worker)}</script>
-<script>{script(read(SCRIPTS / 'bridge.js'))}</script>
+<script>{script(bridge)}</script>
 <script type="module">{script(read(js_path))}</script>
 </body>
 </html>"""

@@ -1,33 +1,21 @@
-// The standalone page supplies the same records as the Python server, in gzip JSON Lines.
-function unpack(payload) {
-  let bytes
-  if (Uint8Array.fromBase64) {
-    bytes = Uint8Array.fromBase64(payload)
-  } else {
-    const raw = atob(payload)
-    bytes = new Uint8Array(raw.length)
-    for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i)
-  }
-  return new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))
-}
-
-async function readBooks(payload) {
-  const stream = unpack(payload).pipeThrough(new TextDecoderStream()).getReader()
+// fzstd emits blocks synchronously in this worker. Decode UTF-8 and JSON
+// Lines incrementally, since a block can end inside a character or a record.
+function readBooks(payload) {
   const books = []
+  const utf8 = new TextDecoder('utf-8', {fatal: true})
   let rest = ''
-  while (true) {
-    const {done, value} = await stream.read()
-    if (done) break
-    const lines = (rest + value).split('\n')
+  const decoder = new self.fzstd.Decompress((chunk, final) => {
+    const lines = (rest + utf8.decode(chunk, {stream: !final})).split('\n')
     rest = lines.pop()
     for (const line of lines) books.push(JSON.parse(line))
-  }
-  if (rest) books.push(JSON.parse(rest))
+  })
+  decoder.push(unpackBytes(payload), true)
+  if (rest) throw Error('Truncated catalog record')
   return books
 }
 
 async function start({payload, total, discovery}) {
-  const books = await readBooks(payload)
+  const books = readBooks(payload)
   if (books.length !== total) throw Error('Incomplete book catalog')
   const byId = new Map(books.map(book => [book.id, book]))
   const find = makeSearch(books, discovery)

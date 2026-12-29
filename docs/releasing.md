@@ -40,8 +40,10 @@ python3 tools/scan_history.py
 npm ci
 npm test
 python3 -m pip install playwright
-python3 -m playwright install chromium
+python3 -m playwright install chromium firefox webkit
 npm run test:browser -- --file
+python3 portable/test_browser.py dist/Library.html --engine firefox
+python3 portable/test_browser.py dist/Library.html --engine webkit
 npm run release
 npm run site
 python3 tools/check_site.py
@@ -49,7 +51,7 @@ python3 tools/check_site.py
 
 - The history scan checks common credential patterns and reports the number of non-GitHub commit addresses. Check filenames, commit messages, screenshots and workflow logs for personal information separately.
 - `npm test` tests the index, validation and JavaScript search, compiles the UI and rebuilds the HTML. It runs the [685-query benchmark](../app/benchmark/README.md). Review changed first cards and subject counts. Check local links and verify a sample at each provider when network access permits. Tests validate link construction and local destinations. They cannot establish live availability.
-- The browser suites exercise both narrow and wide layouts. If your browser blocks local file navigation, `npm run test:browser` serves the exact HTML bytes from an in-memory route for the smoke test. Other suites already use the HTML in memory. Also try a real download, extraction and double-click on a supported desktop before publishing.
+- The full browser suite runs in Chromium. The additional Firefox and WebKit checks cover all bundled previews, search, provider links, saves and narrow layouts. If your browser blocks local file navigation, `npm run test:browser` serves the exact HTML bytes from an in-memory route for the smoke test. For the individual engine checks, use the same fallback by adding `--in-memory`. Other suites already use the HTML in memory. Also try a real download, extraction and double-click on a supported desktop before publishing.
 - `npm run release` verifies the profile, size, version, work IDs, chart sources, image references and embedded notices. It writes **Library.html**, **Library.zip** and **SHA256SUMS** under `release/`. The ZIP must contain exactly the tested HTML. On Linux, run `(cd release && sha256sum -c SHA256SUMS)`. On macOS use `shasum -a 256 -c SHA256SUMS` in that directory.
 - `npm run site` builds a local preview under `dist/site/` with matching downloads. Open `index.html` there. The check starts a temporary loopback server, tests the tour and downloads, and compares every byte. Start from a clean build to regenerate the page. Never publish the whole `dist/` folder.
 

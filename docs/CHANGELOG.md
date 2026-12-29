@@ -1,27 +1,17 @@
-# Library 1.0.1
+# Library 1.0.2
 
-**Download Library.html** and double-click it to open Library in a desktop browser. If you prefer a smaller download, extract the same file from **Library.zip**. You only need one of these downloads.
+**[Download Library.html](https://github.com/ant-writes-code/public-library/releases/download/v1.0.2/Library.html)** (17.0 MB) and double-click it to open Library in a desktop browser. For a smaller download, [get the ZIP](https://github.com/ant-writes-code/public-library/releases/download/v1.0.2/Library.zip) (13.1 MB) and extract the same HTML file. You only need one download.
 
 ## What changed
 
-- Library now checks book and video links before displaying them. The YouTube label appears only for links to YouTube.
-- The optional local development server now serves a fixed set of files and content types. Restart it after rebuilding the interface.
-- The [README](https://github.com/ant-writes-code/public-library#how-to-access-it) explains why I built Library and how to download it.
+- **A 29% smaller file.** The offline catalog now uses Zstandard compression. All 393 bundled images keep their original quality. Everything needed to open the file is included.
+- **Two ways to explore.** The [README](https://github.com/ant-writes-code/public-library#two-ways-to-explore) and [download page](https://ant-writes-code.github.io/public-library/) show how to find a particular work or discover something unexpected in a collection.
+- **New answers to common questions.** The download page explains which sources are included, what works offline and how to open the original works on provider websites.
 
-The catalog is unchanged from [1.0.0](https://github.com/ant-writes-code/public-library/releases/tag/v1.0.0). To get these fixes, download the new file. Existing copies stay offline and do not update themselves.
-
-## Explore
-
-- Search 114,797 works, compare editions and narrators, or explore 12 subject areas and 40 guided collections. Try **Great Depression**, **Impressionism** or **The Moon before we got there**.
-- Explore 416 interactive charts offline and 2,399 compact links under **More datasets**. Open **Data credits** for the source, calculations and reuse notes.
-- Skip to the main content with the keyboard. Read chart values in a labeled table or move through dates with the arrow keys.
+The catalog is unchanged from [v1.0.1](https://github.com/ant-writes-code/public-library/releases/tag/v1.0.1). You can still search 114,797 works, browse 12 subject areas and 40 curated collections, and explore 416 interactive charts offline.
 
 ## Keeping your saves
 
-- Back up saves before moving files or switching browsers. Use **Saved → Backup & restore** in a version that supports it. If coming from an older version, keep the old file somewhere safe and open the replacement at the original path in the same browser profile.
-- **Library.html** is an offline snapshot. Future releases will include newer listings. Keep the old file until you’ve checked that your saved works are available in the new edition.
-- See **About Library** for the edition, version, privacy information and offline credits.
+Before moving or replacing your file, open **Saved → Backup & restore → Download backup** in your current copy. Open the new file in the same location and browser profile. If your bookmarks, lists or collection progress are missing, [restore your backup](https://github.com/ant-writes-code/public-library/blob/main/docs/user-guide.md#moving-to-another-computer-or-browser).
 
-If you used an earlier personal copy, the new catalog retires 591 bulk listings from FRED. Older saves for retired series can still open the original series by ID. Check the dates and definitions on replacement charts before comparing them with an earlier version.
-
-Search rankings, duplicate matches and coverage are imperfect. Some links may change. For the catalog methodology and known gaps, see the user guide and benchmark in the repository.
+Your existing copy stays offline and won’t update automatically.

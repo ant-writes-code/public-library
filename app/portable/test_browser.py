@@ -7,9 +7,32 @@ import shutil
 from urllib.parse import urlsplit
 
 
+def check_thumbnails(page):
+    """Exercise every offline image, including those outside the visible shelves."""
+    return page.evaluate("""async () => {
+        const library = window.portableLibrary
+        const expected = (await library.query('/api/info')).covers
+        const ids = Object.keys(library.covers)
+        if (!ids.length || ids.length !== expected) throw Error('Unexpected offline image count')
+        for (const id of ids) {
+            const image = new Image()
+            image.src = library.covers[id]
+            try {
+                await image.decode()
+            } catch {
+                throw Error('Could not decode offline image ' + id)
+            }
+            if (!image.naturalWidth || !image.naturalHeight) throw Error('Empty image ' + id)
+        }
+        return ids.length
+    }""")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("html", type=Path, help="path to the generated Library.html")
+    parser.add_argument("--engine", choices=("chromium", "firefox", "webkit"), default="chromium",
+                        help="Browser engine to test (install with python3 -m playwright install ENGINE)")
     parser.add_argument("--chromium", default=shutil.which("chromium"), help="Chromium executable")
     parser.add_argument("--in-memory", action="store_true",
                         help="Test only the embedded HTML when browser policy blocks file URLs")
@@ -18,7 +41,8 @@ def main():
 
     target = args.html.resolve(strict=True).as_uri()
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(executable_path=args.chromium)
+        engine = getattr(playwright, args.engine)
+        browser = engine.launch(executable_path=args.chromium if args.engine == "chromium" else None)
         context = browser.new_context(
             offline=True, service_workers="block", viewport={"width": 1280, "height": 860}
         )
@@ -68,6 +92,7 @@ def main():
             # Verify decoded pixels rather than just checking that image elements exist.
             page.wait_for_function("""() => Array.from(document.querySelectorAll('.cover img'))
                 .filter(img => img.complete && img.naturalWidth > 0).length >= 3""")
+            images = check_thumbnails(page)
             if page.evaluate("navigator.onLine"):
                 raise AssertionError("Test must run offline")
 
@@ -130,7 +155,8 @@ def main():
             expect(page.locator("dialog .version").first).to_contain_text("Karen Savage")
             if errors or unexpected:
                 raise AssertionError(f"Page errors: {errors}. Unexpected requests: {unexpected}")
-            print(target, "passed offline cover, search, edition, link, save, reload, filter and mobile checks.")
+            print(args.engine, browser.version, "passed", images, "offline images, search, edition, link,"
+                  " save, reload, filter and mobile checks.")
         finally:
             if errors or unexpected:
                 print("Page errors:", errors, "Unexpected requests:", unexpected)
