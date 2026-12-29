@@ -1,0 +1,377 @@
+[
+  {
+    "name": "George Washington",
+    "aliases": ["Washington", "G Washington"],
+    "years": [1789, 1797],
+    "strict": true,
+    "phrases": ["Washington, George, 1732-1799", "Life of George Washington", "Washington’s Farewell Address"],
+    "related": ["American Revolution", "United States Constitution", "Alexander Hamilton", "John Adams"],
+    "feature": ["pg11314", "pg12540", "pg5010", "lvstate-of-the-union-addresses-by-united-states-presidents-1790-1816-by-various"]
+  },
+  {
+    "name": "John Adams",
+    "aliases": ["John Adams Sr", "John Adams Senior"],
+    "years": [1797, 1801],
+    "strict": true,
+    "phrases": ["Adams, John, 1735-1826", "Letters of John Adams", "Wife of John Adams"],
+    "related": ["Abigail Adams", "American Revolution", "George Washington", "Thomas Jefferson"],
+    "feature": ["pg5011", "pg10894", "pg34123", "lvstate-of-the-union-addresses-by-united-states-presidents-1790-1816-by-various"]
+  },
+  {
+    "name": "Thomas Jefferson",
+    "aliases": ["Jefferson"],
+    "years": [1801, 1809],
+    "strict": true,
+    "phrases": ["Jefferson, Thomas, 1743-1826", "Writings of Thomas Jefferson", "Papers of Thomas Jefferson"],
+    "related": ["Declaration of Independence", "Louisiana Purchase", "John Adams", "James Madison"],
+    "feature": ["pg10893", "pg33011", "pg5012", "pg1", "pg16781"]
+  },
+  {
+    "name": "James Madison",
+    "aliases": ["Madison", "James Madison Jr"],
+    "years": [1809, 1817],
+    "phrases": ["Madison, James, 1751-1836"],
+    "related": ["The Federalist Papers", "United States Constitution", "Thomas Jefferson", "James Monroe"],
+    "feature": ["pg28992", "pg5013", "pg10895", "pg57259", "pg18"]
+  },
+  {
+    "name": "James Monroe",
+    "aliases": ["Monroe"],
+    "years": [1817, 1825],
+    "phrases": ["Monroe, James, 1758-1831"],
+    "related": ["Monroe Doctrine", "Missouri Compromise", "James Madison", "John Quincy Adams"],
+    "feature": ["pg5014", "pg10919", "lvstate-of-the-union-addresses-by-united-states-presidents-1817-1828-by-various"]
+  },
+  {
+    "name": "John Quincy Adams",
+    "aliases": ["John Q Adams", "J Q Adams", "JQA", "Quincy Adams"],
+    "years": [1825, 1829],
+    "strict": true,
+    "phrases": ["Adams, John Quincy, 1767-1848", "Life of John Quincy Adams", "Letters of John Quincy Adams"],
+    "related": ["Monroe Doctrine", "John Adams", "James Monroe", "Andrew Jackson"],
+    "feature": ["pg5015", "pg18196", "lvjohn-quincy-adams-by-john-t-morse", "pg10879", "pg20256"]
+  },
+  {
+    "name": "Andrew Jackson",
+    "aliases": ["Jackson", "Old Hickory"],
+    "years": [1829, 1837],
+    "strict": true,
+    "phrases": ["Jackson, Andrew, 1767-1845", "Reign of Andrew Jackson"],
+    "related": ["Political parties", "John Quincy Adams", "Martin Van Buren", "Slavery"],
+    "feature": ["pg13009", "pg5016", "pg10858", "pg11202", "lvstate-of-the-union-addresses-1829-1836-by-andrew-jackson"]
+  },
+  {
+    "name": "Martin Van Buren",
+    "aliases": ["Van Buren", "VanBuren", "Martin VanBuren"],
+    "years": [1837, 1841],
+    "phrases": ["Van Buren, Martin, 1782-1862"],
+    "related": ["Political parties", "Andrew Jackson", "William Henry Harrison"],
+    "feature": ["pg5017", "pg41634", "pg11034", "pg35932", "lvstate-of-the-union-addresses-by-united-states-presidents-1837-1844-by-various"]
+  },
+  {
+    "name": "William Henry Harrison",
+    "aliases": ["William Harrison", "William H Harrison", "W H Harrison", "WHH"],
+    "years": [1841, 1841],
+    "strict": true,
+    "phrases": ["Harrison, William Henry, 1773-1841"],
+    "related": ["Martin Van Buren", "John Tyler", "U.S. Presidential Inaugural Addresses"],
+    "feature": ["pg10815"]
+  },
+  {
+    "name": "John Tyler",
+    "aliases": ["Tyler"],
+    "years": [1841, 1845],
+    "phrases": ["Tyler, John, 1790-1862"],
+    "related": ["William Henry Harrison", "James K. Polk", "Slavery"],
+    "feature": ["pg5018", "pg12464", "lvstate-of-the-union-addresses-by-united-states-presidents-1837-1844-by-various"]
+  },
+  {
+    "name": "James K. Polk",
+    "aliases": ["James Polk", "Polk", "James Knox Polk"],
+    "years": [1845, 1849],
+    "phrases": ["James Knox Polk", "Polk, James K. (James Knox), 1795-1849"],
+    "related": ["Mexico", "Zachary Taylor", "California Gold Rush", "John Tyler"],
+    "feature": ["pg5019", "pg12463", "lvstate-of-the-union-addresses-by-united-states-presidents-1845-1848-by-various"]
+  },
+  {
+    "name": "Zachary Taylor",
+    "aliases": ["Taylor"],
+    "years": [1849, 1850],
+    "phrases": ["Taylor, Zachary, 1784-1850"],
+    "related": ["California Gold Rush", "James K. Polk", "Millard Fillmore", "Slavery"],
+    "feature": ["pg5020", "pg10951", "pg22681", "lvstate-of-the-union-addresses-by-united-states-presidents-1849-1856-by-various"]
+  },
+  {
+    "name": "Millard Fillmore",
+    "aliases": ["Fillmore"],
+    "years": [1850, 1853],
+    "phrases": ["Fillmore, Millard, 1800-1874"],
+    "related": ["Fugitive Slave Law", "Zachary Taylor", "Franklin Pierce"],
+    "feature": ["pg5021", "pg10951", "lvstate-of-the-union-addresses-by-united-states-presidents-1849-1856-by-various"]
+  },
+  {
+    "name": "Franklin Pierce",
+    "aliases": ["Pierce"],
+    "years": [1853, 1857],
+    "phrases": ["Pierce, Franklin, 1804-1869"],
+    "related": ["Slavery", "Millard Fillmore", "James Buchanan"],
+    "feature": ["pg5022", "pg11125", "lvstate-of-the-union-addresses-by-united-states-presidents-1849-1856-by-various"]
+  },
+  {
+    "name": "James Buchanan",
+    "aliases": ["Buchanan", "James Buchanan Jr"],
+    "years": [1857, 1861],
+    "strict": true,
+    "phrases": ["Buchanan, James, 1791-1868", "Life of James Buchanan"],
+    "related": ["Slavery", "Civil War", "Franklin Pierce", "Abraham Lincoln"],
+    "feature": ["pg5023", "pg11021", "pg53186", "pg54503", "lvstate-of-the-union-addresses-by-united-states-presidents-1857-1860-by-various"]
+  },
+  {
+    "name": "Abraham Lincoln",
+    "aliases": ["Lincoln", "Abe Lincoln", "Honest Abe", "A Lincoln"],
+    "years": [1861, 1865],
+    "phrases": ["Lincoln, Abraham, 1809-1865", "Abe Lincoln"],
+    "related": ["Civil War", "Emancipation Proclamation", "Gettysburg Address", "Frederick Douglass", "Andrew Johnson"],
+    "feature": ["pg4", "pg22082", "pg8", "pg42526", "ia-abraham-lincoln_1930"]
+  },
+  {
+    "name": "Andrew Johnson",
+    "aliases": ["Andrew Johnson of Tennessee"],
+    "years": [1865, 1869],
+    "phrases": ["Johnson, Andrew, 1808-1875"],
+    "related": ["Civil War", "Impeachment of Andrew Johnson", "Abraham Lincoln", "Ulysses S. Grant"],
+    "feature": ["pg2442", "pg35668", "pg5025", "pg12755", "lvstate-of-the-union-addresses-by-united-states-presidents-1861-1868-by-various"]
+  },
+  {
+    "name": "Ulysses S. Grant",
+    "aliases": ["Grant", "Ulysses Grant", "U S Grant", "US Grant", "Ulysses Simpson Grant", "Hiram Ulysses Grant"],
+    "years": [1869, 1877],
+    "phrases": ["Grant, Ulysses S. (Ulysses Simpson), 1822-1885", "U. S. Grant"],
+    "related": ["Civil War", "Civil Rights", "Andrew Johnson", "Rutherford B. Hayes"],
+    "feature": ["pg13012", "pg5026", "pg4367", "pg28386", "lvstate-of-the-union-addresses-by-united-states-presidents-1869-1876-by-ulysses-s-grant"]
+  },
+  {
+    "name": "Rutherford B. Hayes",
+    "aliases": ["Hayes", "Rutherford Hayes", "Rutherford Birchard Hayes"],
+    "years": [1877, 1881],
+    "phrases": ["Rutherford Birchard Hayes", "Hayes, Rutherford Birchard, 1822-1893"],
+    "related": ["Civil Rights", "Railroads", "Ulysses S. Grant", "James A. Garfield"],
+    "feature": ["pg22037", "pg5027", "pg13021", "lvstate-of-the-union-addresses-by-united-states-presidents-1877-1884"]
+  },
+  {
+    "name": "James A. Garfield",
+    "aliases": ["Garfield", "James Garfield", "James Abram Garfield"],
+    "years": [1881, 1881],
+    "phrases": ["James Abram Garfield", "Garfield, James A. (James Abram), 1831-1881"],
+    "related": ["Rutherford B. Hayes", "Chester A. Arthur", "Gilded Age"],
+    "feature": ["pg59075", "pg12318", "pg34217", "pg14964"]
+  },
+  {
+    "name": "Chester A. Arthur",
+    "aliases": ["Arthur", "Chester Arthur", "Chester Alan Arthur"],
+    "years": [1881, 1885],
+    "phrases": ["Chester Alan Arthur", "Arthur, Chester Alan, 1829-1886"],
+    "related": ["James A. Garfield", "Grover Cleveland", "Immigration"],
+    "feature": ["pg5028", "pg12754", "lvstate-of-the-union-addresses-by-united-states-presidents-1877-1884"]
+  },
+  {
+    "name": "Grover Cleveland",
+    "aliases": ["Cleveland", "Stephen Grover Cleveland"],
+    "years": [1885, 1897],
+    "terms": [[1885, 1889], [1893, 1897]],
+    "strict": true,
+    "phrases": ["Cleveland, Grover, 1837-1908", "The Cleveland Era"],
+    "related": ["Gilded Age", "Benjamin Harrison", "William McKinley", "Free Trade"],
+    "feature": ["pg56060", "pg3041", "pg5029", "pg15863", "pg14137"]
+  },
+  {
+    "name": "Benjamin Harrison",
+    "aliases": ["Ben Harrison"],
+    "years": [1889, 1893],
+    "phrases": ["Harrison, Benjamin, 1833-1901"],
+    "related": ["Grover Cleveland", "Gilded Age", "Free Trade", "Immigration"],
+    "feature": ["pg44682", "pg5030", "pg13617", "lvstate-of-the-union-addresses-by-united-states-presidents-1889-1892-by-benjamin-harrison"]
+  },
+  {
+    "name": "William McKinley",
+    "aliases": ["McKinley", "William McKinley Jr", "William Mc Kinley", "Mc Kinley"],
+    "years": [1897, 1901],
+    "phrases": ["McKinley, William, 1843-1901", "President McKinley"],
+    "related": ["Spanish-American War", "Cuba", "Philippines", "Theodore Roosevelt"],
+    "feature": ["pg13893", "pg5031", "pg58740", "pg73807", "lvstate-of-the-union-addresses-by-united-states-presidents-1897-1900-by-william-mckinley"]
+  },
+  {
+    "name": "Theodore Roosevelt",
+    "aliases": ["Teddy Roosevelt", "Theo Roosevelt", "TR", "T R", "T Roosevelt"],
+    "years": [1901, 1909],
+    "phrases": ["Roosevelt, Theodore, 1858-1919", "Teddy Roosevelt"],
+    "exclude": ["Theodore Roosevelt Dam", "Average Americans"],
+    "related": ["Panama Canal", "Spanish-American War", "William McKinley", "William Howard Taft"],
+    "feature": ["pg3335", "pg5032", "pg13891", "loc-mp76000258", "loc-mp76000116"]
+  },
+  {
+    "name": "William Howard Taft",
+    "aliases": ["Taft", "William H Taft", "William Taft", "W H Taft"],
+    "years": [1909, 1913],
+    "phrases": ["William H. Taft", "Taft, William H. (William Howard), 1857-1930"],
+    "related": ["Supreme Court", "Theodore Roosevelt", "Woodrow Wilson", "Panama Canal"],
+    "feature": ["pg5033", "pg20066", "pg19812", "lvstate-of-the-union-addresses-by-united-states-presidents-1909-1912-by-william-howard-taft"]
+  },
+  {
+    "name": "Woodrow Wilson",
+    "aliases": ["Wilson", "Thomas Woodrow Wilson"],
+    "years": [1913, 1921],
+    "strict": true,
+    "phrases": ["Wilson, Woodrow, 1856-1924", "President Wilson"],
+    "related": ["World War I", "League of Nations", "Treaty of Versailles", "Warren G. Harding"],
+    "feature": ["pg17427", "pg29850", "pg5034", "pg6870", "pg21877"]
+  },
+  {
+    "name": "Warren G. Harding",
+    "aliases": ["Harding", "Warren Harding", "Warren Gamaliel Harding"],
+    "years": [1921, 1923],
+    "phrases": ["Harding, Warren G. (Warren Gamaliel), 1865-1923"],
+    "related": ["Prohibition", "Woodrow Wilson", "Calvin Coolidge", "Marie Curie"],
+    "feature": ["pg5035", "pg60980", "lvstate-of-the-union-addresses-by-united-states-presidents-1913-1922-by-woodrow-wilson"]
+  },
+  {
+    "name": "Calvin Coolidge",
+    "aliases": ["Coolidge", "Silent Cal", "John Calvin Coolidge"],
+    "years": [1923, 1929],
+    "strict": true,
+    "phrases": ["Coolidge, Calvin, 1872-1933", "Autobiography of Calvin Coolidge", "Life of Calvin Coolidge", "President Coolidge"],
+    "related": ["Prohibition", "Warren G. Harding", "Herbert Hoover", "Great Depression"],
+    "feature": ["pg76649", "pg5036", "loc-mp76000092", "lvthe-life-of-calvin-coolidge-by-horace-green", "pg68840"]
+  },
+  {
+    "name": "Herbert Hoover",
+    "aliases": ["Hoover", "Herbert Clark Hoover"],
+    "years": [1929, 1933],
+    "strict": true,
+    "phrases": ["Hoover, Herbert, 1874-1964", "Herbert Hoover The Man and His Work"],
+    "related": ["Great Depression", "Unemployment", "Calvin Coolidge", "Franklin D. Roosevelt"],
+    "feature": ["pg5037", "pg29489", "lvstate-of-the-union-addresses-by-united-states-presidents-1923-1932-by-calvin-coolidge"]
+  },
+  {
+    "name": "Franklin D. Roosevelt",
+    "aliases": ["FDR", "F D R", "Franklin Roosevelt", "Franklin Delano Roosevelt", "F D Roosevelt", "FD Roosevelt"],
+    "years": [1933, 1945],
+    "phrases": ["Franklin Delano Roosevelt", "Roosevelt, Franklin D. (Franklin Delano), 1882-1945", "FDR", "Roosevelt To Run For 4th Term", "Roosevelt Warns Axis", "Roosevelt Warns Of Danger To U.S.", "Roosevelt Landslide", "Roosevelt Urges National Unity"],
+    "exclude": ["Mrs. FDR"],
+    "related": ["Great Depression", "New Deal", "Fireside Chats", "World War II", "Harry S. Truman"],
+    "feature": ["pg104", "pg5767", "pg5038", "ia-gov.fdr.257", "ia-1933-03-05_Extra_Special_Roosevelt_Inaugurated"]
+  },
+  {
+    "name": "Harry S. Truman",
+    "aliases": ["Truman", "Harry Truman"],
+    "years": [1945, 1953],
+    "phrases": ["Pres. Truman", "Truman, Harry S., 1884-1972"],
+    "related": ["World War II", "Cold War", "Korean War", "Atomic Bomb", "Dwight D. Eisenhower"],
+    "feature": ["pg5039", "ia-1945-04-19_Truman_Faces_New_Job_With_Confidence", "ia-1945-07-19_Pres_Truman_En_Route_to_Conference", "ia-1946-10-14_Truman_Lifts_Meat_Price_Controls", "lvstate-of-the-union-addresses-by-united-states-presidents-1946-1953-by-harry-s-truman"]
+  },
+  {
+    "name": "Dwight D. Eisenhower",
+    "aliases": ["Eisenhower", "Dwight Eisenhower", "Dwight David Eisenhower", "Ike", "Ike Eisenhower"],
+    "years": [1953, 1961],
+    "phrases": ["Dwight David Eisenhower", "Eisenhower, Dwight D.", "Ike and Khrushchev", "Ike at U.N."],
+    "related": ["Cold War", "Korean War", "Space Race", "World War II", "John F. Kennedy"],
+    "feature": ["pg5040", "ia-1956-11-08_Landslide_for_Eisenhower", "ia-1960-09-22_ike_at_un", "pg16142", "lvstate-of-the-union-addresses-1953-1963"]
+  },
+  {
+    "name": "John F. Kennedy",
+    "aliases": ["Kennedy", "JFK", "J F K", "John Kennedy", "John Fitzgerald Kennedy", "Jack Kennedy", "J F Kennedy"],
+    "years": [1961, 1963],
+    "phrases": ["John Fitzgerald Kennedy", "Kennedy, John F. (John Fitzgerald), 1917-1963", "Kennedy Inspects Nuclear Bases", "Kennedy Inspects Missile Center", "Kennedy on Telstar", "Kennedy-Gromyko", "President Orders Cuban Blockade"],
+    "related": ["Cold War", "Space Race", "Peace Corps", "Civil Rights", "Lyndon B. Johnson"],
+    "feature": ["pg3", "pg5041", "pg58031", "ia-1961-01-23_Inauguration", "ia-1961-03-13_Peace_Corps"]
+  },
+  {
+    "name": "Lyndon B. Johnson",
+    "aliases": ["LBJ", "L B J", "Lyndon Johnson", "Lyndon Baines Johnson", "L B Johnson", "LB Johnson"],
+    "years": [1963, 1969],
+    "phrases": ["Lyndon Baines Johnson", "Johnson, Lyndon B.", "LBJ"],
+    "related": ["Vietnam War", "Civil Rights", "Space Race", "John F. Kennedy", "Richard Nixon"],
+    "feature": ["pg5042", "ia-1965-05-13_Johnson_On_Vietnam", "lvstate-of-the-union-addresses-by-united-states-presidents-1964-1969-by-lyndon-b-johnson", "ia-1965-08-30_LBJ_Hears_Graham", "ia-1964-03-02_2000-MPH_Jet"]
+  },
+  {
+    "name": "Richard Nixon",
+    "aliases": ["Nixon", "Richard M Nixon", "Richard Milhous Nixon", "Dick Nixon", "Richard Milhouse Nixon"],
+    "years": [1969, 1974],
+    "phrases": ["Richard M. Nixon", "Richard Milhous Nixon", "Richard Milhouse Nixon", "President Nixon", "Watergate Report"],
+    "related": ["Watergate", "Vietnam War", "Apollo 11", "China", "Gerald Ford"],
+    "feature": ["pg5043", "lvwatergate-report-volume-1-by-us-senate", "nasa-328e8ae6166669ce", "lvstate-of-the-union-addresses-1970-1974-by-richard-milhouse-nixon"]
+  },
+  {
+    "name": "Gerald Ford",
+    "aliases": ["Ford", "Gerald R Ford", "Gerald Rudolph Ford", "Gerald Rudolph Ford Jr", "Jerry Ford"],
+    "years": [1974, 1977],
+    "phrases": ["Gerald R. Ford", "Gerald Rudolph Ford"],
+    "related": ["Watergate", "Vietnam War", "Inflation", "Richard Nixon", "Jimmy Carter"],
+    "feature": ["pg5044", "lvstate-of-the-union-addresses-by-united-states-presidents-1975-1977-by-gerald-ford"]
+  },
+  {
+    "name": "Jimmy Carter",
+    "aliases": ["Carter", "James Carter", "James E Carter", "James Earl Carter", "James Earl Carter Jr"],
+    "years": [1977, 1981],
+    "phrases": ["James Earl Carter"],
+    "related": ["Iran", "Inflation", "Cold War", "Gerald Ford", "Ronald Reagan"],
+    "feature": ["pg5045", "lvstate-of-the-union-addresses-by-united-states-presidents-1978-1981-by-jimmy-carter"]
+  },
+  {
+    "name": "Ronald Reagan",
+    "aliases": ["Reagan", "Ronald Wilson Reagan", "Ronald W Reagan"],
+    "years": [1981, 1989],
+    "phrases": ["Ronald Wilson Reagan"],
+    "related": ["Cold War", "Space Shuttle", "Federal spending", "Jimmy Carter", "George H. W. Bush"],
+    "feature": ["pg5046"]
+  },
+  {
+    "name": "George H. W. Bush",
+    "aliases": ["George Bush", "George HW Bush", "George Herbert Walker Bush", "George H Bush", "George Bush Sr", "George Bush Senior", "Bush Sr", "Bush Senior", "Bush 41", "GHWB", "G H W Bush", "HW Bush", "H W Bush", "George Bush 41"],
+    "years": [1989, 1993],
+    "phrases": ["George Herbert Walker Bush"],
+    "related": ["Cold War", "Iraq", "Free Trade", "Ronald Reagan", "Bill Clinton"],
+    "feature": ["pg5047"]
+  },
+  {
+    "name": "Bill Clinton",
+    "aliases": ["Clinton", "William Clinton", "William J Clinton", "William Jefferson Clinton"],
+    "years": [1993, 2001],
+    "phrases": ["William Jefferson Clinton", "William J. Clinton"],
+    "related": ["Free Trade", "Internet", "Federal spending", "George H. W. Bush", "George W. Bush"],
+    "feature": ["pg10510", "pg5048"]
+  },
+  {
+    "name": "George W. Bush",
+    "aliases": ["George Walker Bush", "George Bush Jr", "George Bush Junior", "Bush Jr", "Bush Junior", "Bush 43", "GWB", "G W Bush", "GW Bush", "W Bush", "George Bush 43", "Dubya"],
+    "years": [2001, 2009],
+    "phrases": ["George Walker Bush"],
+    "related": ["9/11 Commission Report", "Afghanistan", "Iraq", "Great Recession", "Barack Obama"],
+    "feature": ["pg5049", "pg925"]
+  },
+  {
+    "name": "Barack Obama",
+    "aliases": ["Obama", "Barack H Obama", "Barack Hussein Obama", "Barack Hussein Obama II"],
+    "years": [2009, 2017],
+    "phrases": ["Barack Hussein Obama"],
+    "related": ["Great Recession", "Unemployment", "Afghanistan", "George W. Bush", "Donald Trump", "Joe Biden"],
+    "feature": ["pg50950", "pg28001"]
+  },
+  {
+    "name": "Donald Trump",
+    "aliases": ["Trump", "Donald J Trump", "Donald John Trump", "DJT", "D J T"],
+    "years": [2017, 2029],
+    "terms": [[2017, 2021], [2025, 2029]],
+    "phrases": ["Donald J. Trump", "Donald John Trump"],
+    "related": ["COVID-19", "Immigration", "China", "Federal spending", "Joe Biden"],
+    "feature": ["pg57953"]
+  },
+  {
+    "name": "Joe Biden",
+    "aliases": ["Biden", "Joseph Biden", "Joseph R Biden", "Joe R Biden", "Joseph Robinette Biden", "Joseph Robinette Biden Jr", "Joseph R Biden Jr"],
+    "years": [2021, 2025],
+    "phrases": ["Joseph R. Biden", "Joseph Robinette Biden", "President Biden"],
+    "related": ["COVID-19", "Inflation", "Ukraine", "James Webb Space Telescope", "Donald Trump"],
+    "feature": ["nasa-68404bc5bce48c1a"]
+  }
+]

@@ -1,0 +1,1001 @@
+[
+  {
+    "slug": "impressionism",
+    "title": "Impressionism",
+    "mode": "Learn",
+    "subject": "Art",
+    "style": "exhibition",
+    "time": "evening",
+    "hero": "nga-61379",
+    "description": "How do you paint a gust of wind? Follow the Impressionists from a breezy hillside to the busy streets of Paris.",
+    "intro": "In 1874, a group of artists in Paris held their own exhibition. One critic poked fun at their loose brushwork by calling them Impressionists. The name stuck. See how those dabs of paint could capture a moment as brief as a turn of the head.",
+    "query": "Impressionism",
+    "next": [
+      "japanese-prints",
+      "post-impressionism",
+      "looking"
+    ],
+    "pick": "nga-61379",
+    "chapters": [
+      {
+        "title": "Catch a gust",
+        "intro": "Wind is invisible. To show it crossing a hillside, the French painter Claude Monet needed a few things that would move in the breeze. He found two models close to home.",
+        "prompt": "Cover Camille and Jean with your hand. What clues to the weather can you still find?",
+        "items": [
+          {
+            "id": "nga-61379",
+            "note": "Monet paints his wife Camille and their son Jean from low on the hill. Follow the sweep of her veil to the tips of the grass. Both seem to lift at once."
+          },
+          {
+            "id": "nga-52156",
+            "note": "Eugène Boudin encouraged the young Monet to paint outdoors. On this beach the holidaymakers occupy a narrow strip of sand, leaving most of the picture to the shifting clouds."
+          }
+        ]
+      },
+      {
+        "title": "Walk the new Paris",
+        "intro": "In Paris, the view could change just as quickly when a stranger crossed your path. New boulevards and railway stations gave painters fresh places to watch people come and go.",
+        "prompt": "On the bridge, at the crossing or beside the railway, where do you feel closest to the people passing by?",
+        "items": [
+          {
+            "id": "nga-52202",
+            "note": "From high above a bridge over the Seine, Renoir turns tiny marks into people. Find the long shadow attached to each figure and the crowd begins to take shape."
+          },
+          {
+            "id": "aic-20684",
+            "note": "Caillebotte brings you down to street level. A couple walks toward you under an umbrella. At the right edge another pedestrian is so close that only part of him fits."
+          },
+          {
+            "id": "nga-43624",
+            "note": "A girl peers through the railings at a cloud of steam. Manet hides the train, leaving you to piece together what has caught her attention."
+          }
+        ]
+      },
+      {
+        "title": "Follow a glance indoors",
+        "intro": "A glance through a railing lasts only a moment. What happens when the painter can stay and watch? Look at the people waiting their turn in a dance studio or relaxing at home. Then join a crowd judging a new painting.",
+        "items": [
+          {
+            "id": "met-438817",
+            "note": "The teacher stands with his stick, watching a dancer. Look around the edges of Degas’s class for the girls waiting their turn. What do they do with their hands?"
+          },
+          {
+            "id": "nga-61368",
+            "note": "Mary Cassatt gives a little girl and a dog the run of a room full of armchairs. Compare the child’s sprawling limbs with the neat curl of the sleeping dog."
+          },
+          {
+            "id": "nga-46660",
+            "note": "Berthe Morisot paints a woman standing by a table. Short, pale strokes carry the light from the window across her apron and onto the objects around her."
+          },
+          {
+            "id": "pg15900",
+            "note": "How did audiences greet such paintings? In Émile Zola’s novel, a young painter shows his work at an exhibition for pictures rejected by the official jury. Listen to the crowd’s laughter."
+          }
+        ]
+      },
+      {
+        "title": "Let the horizon go",
+        "intro": "Monet kept exploring how things change long after the group’s last exhibition in 1886. He painted the same stacks of wheat at different hours, then spent years studying the pond in his own garden.",
+        "prompt": "Return to Camille’s parasol. Which few marks would you show a friend to explain how paint can suggest a passing moment?",
+        "items": [
+          {
+            "id": "aic-64818",
+            "note": "These two stacks stood in the same field on a summer day. Compare the warm glow along their edges with the cool streaks of color in the shadows on the ground."
+          },
+          {
+            "id": "aic-16568",
+            "note": "The pond fills the picture. A lily pad shows where the surface lies, but between the pads you can look deep into the reflected sky. Where could you stand?"
+          },
+          {
+            "id": "pg14056",
+            "note": "Camille Mauclair wrote about the Impressionists while Monet was still painting. Find his account of Monet’s use of light and compare it with one patch of shadow in the wheat field."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "good-life",
+    "title": "How to live a good life",
+    "mode": "Discover",
+    "subject": "Practical",
+    "style": "tour",
+    "time": "weekend",
+    "hero": "nga-1147",
+    "description": "What makes a day well spent? Try a Roman emperor’s morning routine and decide who gets your last free hour.",
+    "intro": "Suppose tomorrow brings a difficult conversation, a full day’s work and one free evening. How would you like to feel by bedtime? Philosophers have argued for centuries about what makes life good. Give them your schedule and see where their advice leads.",
+    "query": "Happiness",
+    "next": [
+      "stoicism",
+      "ethics",
+      "philosophy"
+    ],
+    "pick": "pg2680",
+    "chapters": [
+      {
+        "title": "Before breakfast",
+        "intro": "First comes the conversation you’ve been dreading. A Roman emperor and a student of the Chinese teacher Confucius offer two ways to prepare for a difficult encounter, beginning with your own behavior.",
+        "prompt": "If neither of you changed your mind, what could still make the conversation go well?",
+        "items": [
+          {
+            "id": "pg2680",
+            "note": "Marcus Aurelius wrote reminders to himself while ruling the Roman Empire. At the start of Book II he expects to meet some thoroughly unpleasant people. Why does he still plan to cooperate?"
+          },
+          {
+            "id": "pg3330",
+            "note": "In Book I, a pupil of Confucius reviews his conduct each day. One question concerns his reliability as a friend. Think of a promise the person you’re meeting might remember."
+          }
+        ]
+      },
+      {
+        "title": "Account for the hours",
+        "intro": "Now you’re off to work. Think of something you bought recently and estimate how many hours it took to earn the money. How much say did you have in that trade?",
+        "prompt": "Which hour of your week would you protect even if it earned you nothing?",
+        "items": [
+          {
+            "id": "pg205",
+            "note": "In the chapter “Economy,” Henry David Thoreau itemizes the cost of building a cabin beside Walden Pond. His real interest is how much of his life a home should cost."
+          },
+          {
+            "id": "lvon-the-shortness-of-life-by-lucius-annaeus-seneca",
+            "note": "The Roman writer Seneca wonders why people guard their property so fiercely yet give away their time so freely. Listen for a demand on his busy neighbors that sounds familiar."
+          },
+          {
+            "id": "owid-2825",
+            "note": "Compare two estimates of the average US factory workweek in 1919 and 1957. What would a shorter week mean to someone paid by the hour?"
+          }
+        ]
+      },
+      {
+        "title": "Leave room for another person",
+        "intro": "Your free evening has arrived. A friend calls just as you’re settling down to a favorite pastime. Two philosophers offer reasons to value both the person on the phone and the activity you had planned.",
+        "items": [
+          {
+            "id": "pg8438",
+            "note": "In Book VIII the Greek philosopher Aristotle asks what holds friends together. Do you enjoy each other’s company, help each other out or admire each other’s character? One friendship might do all three."
+          },
+          {
+            "id": "pg77894",
+            "note": "In the chapter on “Zest,” Bertrand Russell compares a lively interest in the world to a healthy appetite. What part of your favorite pastime still makes you eager to begin?"
+          }
+        ]
+      },
+      {
+        "title": "Set a deadline",
+        "intro": "Before bed, imagine that a year from now one small part of this day will be gone for good. Perhaps a friend will move away. What does the prospect of losing that ordinary hour tell you?",
+        "prompt": "Plan one change to tomorrow morning, your workday or your evening. At bedtime, what would tell you the day was better for it?",
+        "items": [
+          {
+            "id": "course-yale-phil-176",
+            "note": "In his Yale lectures on why death can be bad for us, Shelly Kagan considers the experiences we miss out on. Try his reasoning on the hour you imagined losing."
+          },
+          {
+            "id": "met-435809",
+            "note": "Harvesting grain is hard work. Under the tree in Pieter Bruegel’s painting, some workers eat together while one stretches out for a nap. Whose place would you take?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "renaissance",
+    "title": "The Renaissance",
+    "mode": "Learn",
+    "subject": "Art",
+    "style": "exhibition",
+    "time": "evening",
+    "hero": "nga-50724",
+    "description": "How did Renaissance painters make a flat panel look like a window? Investigate a missing pair of hands and a remarkably convincing fly.",
+    "intro": "During the Renaissance, artists across Europe studied how people and objects look from different angles and distances. In these paintings from the 1400s and 1500s, watch a face come forward, a room recede and a tiny mirror reveal a whole street behind you.",
+    "query": "Renaissance",
+    "next": [
+      "baroque",
+      "looking",
+      "skepticism"
+    ],
+    "pick": "nga-50724",
+    "chapters": [
+      {
+        "title": "Meet her gaze",
+        "intro": "A portrait can put you within arm’s reach of someone who lived five hundred years ago. Meet two women painted in the regions we now call Belgium and Italy. How close does each let you get?",
+        "prompt": "Which details tell you something about the woman herself, and which might be the artist’s way of introducing her?",
+        "items": [
+          {
+            "id": "nga-51",
+            "note": "A thin white veil frames this woman’s face. The painter, Rogier van der Weyden, repeats the angle of her lowered eyes in the fingers folded near the bottom of the picture."
+          },
+          {
+            "id": "nga-50724",
+            "note": "Leonardo da Vinci paints Ginevra looking out at us. The Italian word for the spiky juniper behind her is ginepro, a play on her name. The panel lost its lower section, possibly including her hands."
+          },
+          {
+            "id": "nga-50725",
+            "note": "Leonardo painted both sides of Ginevra’s portrait. On the back, juniper appears again inside a wreath. The Latin motto says that beauty adorns virtue, offering a clue to how she was meant to be remembered."
+          }
+        ]
+      },
+      {
+        "title": "An angel needs a room",
+        "intro": "Creating space behind a face is one challenge. Fitting an angel into a building is another. Both artists paint the Annunciation, the moment in the Christian story when the angel Gabriel tells Mary she will give birth to Jesus.",
+        "items": [
+          {
+            "id": "nga-46",
+            "note": "Jan van Eyck sets the meeting inside a church. Compare Mary with the columns beside her. If she stood up, how much room would the building leave her?"
+          },
+          {
+            "id": "met-459016",
+            "note": "In Botticelli’s scene, a column separates the kneeling angel from Mary. Follow the edges of the floor toward the garden to see how far the room seems to extend."
+          },
+          {
+            "id": "pg46915",
+            "note": "Artists call the methods they use to suggest depth “perspective.” In Leonardo’s collected notes, find his advice about distant colors and try it on the pale landscape behind Ginevra."
+          }
+        ]
+      },
+      {
+        "title": "Cross the frame",
+        "intro": "You’ve looked into the distance. Now look down at the nearest edge of a painting. Working in the city of Bruges, Petrus Christus found ways to make the space inside his pictures overlap with yours.",
+        "items": [
+          {
+            "id": "met-459052",
+            "note": "On the shop counter, a little curved mirror reflects two figures in the street outside. For an instant you can see the world on your side of the counter."
+          },
+          {
+            "id": "met-435896",
+            "note": "A fly has landed on the ledge beneath this monk’s portrait. Look closely at its shadow. Does the insect seem to share the monk’s room or yours?"
+          }
+        ]
+      },
+      {
+        "title": "Make room for a crowd",
+        "intro": "Step back far enough to take in several people at once. Raphael and Pieter Bruegel face a new problem. With so much happening at different distances, how can they guide your eye through the scene?",
+        "prompt": "Choose a worker in the distance. Which trick from the portraits, the church or the shop makes you believe you could walk over to meet them?",
+        "items": [
+          {
+            "id": "nga-26",
+            "note": "The round frame encloses Mary, the infant Jesus and the young John the Baptist. Follow all three gazes to the small cross between the children and see how the group holds together."
+          },
+          {
+            "id": "met-435809",
+            "note": "In Bruegel’s harvest scene you can almost join the workers eating under the tree. From there, follow the paths between the fields until the people are barely specks."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "baroque",
+    "title": "The Baroque",
+    "mode": "Learn",
+    "subject": "Art",
+    "style": "exhibition",
+    "time": "evening",
+    "hero": "met-435844",
+    "description": "What gives a painting suspense? Watch Baroque artists bring you close enough to hear a lute being tuned or spot a theft.",
+    "intro": "Imagine pausing a play just before something happens. Many European artists around 1600 and through the seventeenth century gave their paintings that sense of drama. In this tour of Baroque art, a hand, a beam of light or even a patch of thick paint can keep you waiting.",
+    "query": "Baroque",
+    "next": [
+      "renaissance",
+      "romanticism",
+      "looking"
+    ],
+    "pick": "met-435844",
+    "chapters": [
+      {
+        "title": "Just before the first note",
+        "intro": "A lute is a stringed instrument with a rounded back. To tune it, a player turns small pegs and listens carefully. Two painters bring you close enough to share that moment of concentration.",
+        "prompt": "What sound would you expect to hear in the next five seconds of each scene?",
+        "items": [
+          {
+            "id": "met-435844",
+            "note": "Caravaggio crowds the musicians so close that you can almost reach the sheet music. The winged figure with grapes is Cupid, the god of love. What kind of song might follow?"
+          },
+          {
+            "id": "nga-46434",
+            "note": "Orazio Gentileschi turns the player away from us. Her head tilts toward the strings while her hand reaches for the pegs. Try holding that pose for a moment."
+          }
+        ]
+      },
+      {
+        "title": "A disaster in progress",
+        "intro": "The musicians kept us waiting for a sound. The painter Peter Paul Rubens makes us wait to see who survives. One of his heroes is falling through the sky. The other hardly moves.",
+        "items": [
+          {
+            "id": "nga-71349",
+            "note": "In Greek myth, Phaeton borrows his father’s chariot to drive the sun across the sky and loses control. Try tracing a single rein through the tangle of horses."
+          },
+          {
+            "id": "nga-50298",
+            "note": "In this Bible story, Daniel is thrown to the lions for praying to God. His clasped hands and upturned face lead your eye away from the open jaws at his feet."
+          }
+        ]
+      },
+      {
+        "title": "Watch the wrong hand",
+        "intro": "While Rubens fills a scene with danger, the French painter Georges de La Tour lets you miss it altogether. Watch how he steers your attention, first with a crowd of hands and then with a single light.",
+        "prompt": "Where did you look first in the fortune-teller’s crowd? Would you have noticed someone reaching for your pocket?",
+        "items": [
+          {
+            "id": "met-436838",
+            "note": "A fortune-teller holds a young man’s attention while other hands reach for his valuables. Follow his gaze first, then look down at his belt to see what he’s missing."
+          },
+          {
+            "id": "nga-54386",
+            "note": "Mary Magdalene, a follower of Jesus, sits in thought. A skull blocks the candle flame from view. The mirror catches the shape of the skull. What might she be contemplating?"
+          }
+        ]
+      },
+      {
+        "title": "Hold still",
+        "intro": "In the Dutch Republic, Vermeer and Rembrandt could hold a viewer’s attention with an almost motionless figure. Follow the light from one woman’s fingertips to the creases of a painter’s face.",
+        "items": [
+          {
+            "id": "nga-1236",
+            "note": "A woman waits for the empty pans of a scale to settle. Behind her hangs a picture of Christ judging human souls. What kinds of weighing might Vermeer have in mind?"
+          },
+          {
+            "id": "nga-79",
+            "note": "Rembrandt paints himself turning toward us. Light catches the thick ridges of paint on his forehead while his coat nearly disappears into the shadows. How long do you hold his gaze?"
+          },
+          {
+            "id": "met-437397",
+            "note": "A year later Rembrandt faces us again, this time in a broad black cap. Compare the angle of his shoulders in the two portraits before you decide how his mood has changed."
+          },
+          {
+            "id": "pg19602",
+            "note": "The art writer Estelle Hurll describes a self-portrait by Rembrandt. Find one detail she uses to read his expression. Could the same detail suggest a different feeling to you?"
+          }
+        ],
+        "prompt": "Choose one painting and imagine its next five seconds. Which gesture or patch of light gave you the strongest hint about what might happen?"
+      }
+    ]
+  },
+  {
+    "slug": "romanticism",
+    "title": "Romanticism",
+    "mode": "Learn",
+    "subject": "Art",
+    "style": "tour",
+    "time": "evening",
+    "hero": "met-10497",
+    "description": "Would you stand at the very edge of Niagara Falls? Discover why Romantic painters and poets took such pleasure in frightening us.",
+    "intro": "Around 1800, writers and artists across Europe and America began exploring the power of imagination and intense feeling. We call this movement Romanticism. Follow a storm from the safety of a hilltop to the brink of a waterfall, then see what happens when imagination takes over completely.",
+    "query": "Romanticism",
+    "next": [
+      "adventures-at-sea",
+      "impressionism",
+      "fears"
+    ],
+    "pick": "nga-166436",
+    "chapters": [
+      {
+        "title": "Above the storm",
+        "intro": "From the top of a mountain in Massachusetts, you can watch a thunderstorm move away over the Connecticut River. The painter Thomas Cole gives you two very different places to imagine yourself once the rain stops.",
+        "prompt": "If you could take home only half of Cole’s landscape, which would it be? Would you want to live there?",
+        "items": [
+          {
+            "id": "met-10497",
+            "note": "Find the tiny figure of Cole beside his umbrella near the bottom of the picture. Broken trees surround him. Across the river, neat fields follow the curve of the bank."
+          },
+          {
+            "id": "nga-1147",
+            "note": "John Constable painted an English country estate under a towering sky. The cows, fences and people by the lake offer clues to the work that went into making this view look peaceful."
+          }
+        ]
+      },
+      {
+        "title": "How near is too near?",
+        "intro": "Move closer to danger and you may feel a peculiar mix of fear and delight. Writers called this overwhelming experience “the sublime.” Water gave artists plenty of ways to test how much a viewer could take.",
+        "items": [
+          {
+            "id": "aic-4796",
+            "note": "Fish sellers and buyers haggle from boats as a wave lifts them. Keep an eye on the smallest boat in Turner’s scene. How level would the horizon look from there?"
+          },
+          {
+            "id": "nga-166436",
+            "note": "Frederic Edwin Church places you in the rushing water just above Niagara Falls. Find the broken branch in the current. How much time does it have before the drop?"
+          },
+          {
+            "id": "pg151",
+            "note": "In Coleridge’s poem an old sailor stops a wedding guest to tell a story. When the wind dies, his ship sits motionless on the open sea. How can still water feel so threatening?"
+          }
+        ]
+      },
+      {
+        "title": "A scene too big for the page",
+        "intro": "A sailor’s voice can make you feel the danger of a voyage without a single picture. In Walter Scott’s adventure novel, a young woman named Rebecca does the same for a wounded knight while a battle rages outside.",
+        "items": [
+          {
+            "id": "lvivanhoe-by-sir-walter-scott",
+            "note": "Find the attack on Torquilstone Castle. Unable to see the fighting from his bed, Ivanhoe begs Rebecca to describe it. Listen for the moments when her fear breaks into the account."
+          },
+          {
+            "id": "met-438814",
+            "note": "Now Rebecca herself is in danger. Delacroix paints the moment men carry her away on horseback. Follow the steep line from the horse’s legs toward the burning castle behind them."
+          }
+        ]
+      },
+      {
+        "title": "Invent a world",
+        "intro": "By now a few words or brushstrokes can make a place feel real. How far can artists stretch that trust? A poet and a painter take familiar rivers and mountains into landscapes that defy ordinary rules.",
+        "prompt": "Which felt more convincing, standing at the edge of Niagara or seeing boats sail across a cup? Pick one detail that put you there.",
+        "items": [
+          {
+            "id": "lvkubla-khan-by-samuel-taylor-coleridge",
+            "note": "A ruler orders a palace built in a place called Xanadu. Close your eyes and follow Coleridge’s river through gardens and caverns. Where does the landscape slip beyond your reach?"
+          },
+          {
+            "id": "met-10499",
+            "note": "Thomas Cole, the painter on the Massachusetts ridge, sets a gigantic cup among the hills. Look along its rim for buildings and across the water inside for tiny boats."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "post-impressionism",
+    "title": "Post-Impressionism",
+    "mode": "Learn",
+    "subject": "Art",
+    "style": "exhibition",
+    "time": "evening",
+    "hero": "aic-28560",
+    "description": "Van Gogh wanted to paint rest. Seurat wanted tiny dots of color to mix in your eye. How did their experiments turn out?",
+    "intro": "The Impressionists explored how light changes what we see. In the late 1800s, painters took those experiments in strikingly different directions, using color to express a feeling, build a shape or create a pattern. The critic Roger Fry later grouped them under the name Post-Impressionists.",
+    "query": "Post-Impressionism",
+    "next": [
+      "impressionism",
+      "japanese-prints",
+      "looking"
+    ],
+    "pick": "aic-27992",
+    "chapters": [
+      {
+        "title": "A room for rest",
+        "intro": "Vincent van Gogh hoped a painting of his bedroom in the south of France would make people feel rested. Before you imagine sleeping there, see how the colors and angles of the room affect you.",
+        "prompt": "What would you change first to make this room more restful? Would you move the furniture or repaint the walls?",
+        "items": [
+          {
+            "id": "aic-28560",
+            "note": "The yellow bed stands out against blue walls. Trace a floorboard toward the back of the room, then follow the frames above the bed. Do the lines meet where you expect?"
+          },
+          {
+            "id": "lvthe-letters-of-a-post-impressionist-by-vincent-van-gogh",
+            "note": "Van Gogh often described his paintings to his brother Theo in letters. Listen for a passage where he names colors and try to picture the room or landscape he has in mind."
+          }
+        ]
+      },
+      {
+        "title": "A dot in the daylight",
+        "intro": "Where Van Gogh used broad areas of color in his bedroom, Georges Seurat placed tiny touches of different colors side by side. He wanted the colors to blend in your eyes from a distance. Try it for yourself.",
+        "items": [
+          {
+            "id": "aic-27992",
+            "note": "On a Sunday afternoon beside the Seine, a woman walks a monkey on a leash. Zoom in on the grass around the monkey. How many colors went into that patch of green?"
+          },
+          {
+            "id": "met-437654",
+            "note": "Seurat uses the same little touches under the gaslights outside a circus. Look for the rows of hats and heads at the bottom. Where does the audience end and the show begin?"
+          },
+          {
+            "id": "aic-80607",
+            "note": "Van Gogh tried the technique in Paris. At the edge of his beard, small strokes of red and green sit close enough to make the skin seem to glow."
+          },
+          {
+            "id": "nga-106382",
+            "note": "In this later self-portrait Van Gogh stretches the little marks into longer strokes. Watch them change direction as they travel from the blue background into his jacket."
+          }
+        ]
+      },
+      {
+        "title": "A table big enough for a landscape",
+        "intro": "Stand far enough from a Seurat and the dots seem to merge. Paul Cézanne lets you see the separate patches of paint that hold his scenes together, whether he’s painting a coast or a plate of fruit.",
+        "prompt": "If you were about to eat one of those apples, which object on the table would you steady first?",
+        "items": [
+          {
+            "id": "aic-16487",
+            "note": "Begin with the orange rooftops, then move to the blue bay and the hills beyond it. Cézanne builds a sense of distance with a few broad bands of color."
+          },
+          {
+            "id": "aic-111436",
+            "note": "A white cloth hides part of the tabletop. Follow the edge in from both sides and see where the lines would meet. Even the bottle seems to lean."
+          }
+        ]
+      },
+      {
+        "title": "A surface full of patterns",
+        "intro": "Cézanne’s uneven table makes you aware of the flat canvas underneath. Two more painters use that flatness to their advantage, weaving people into the patterns of a crowded room and a tropical landscape.",
+        "items": [
+          {
+            "id": "nga-61388",
+            "note": "Édouard Vuillard paints a red-and-white dress among flowers of similar colors. Find the woman’s hand near the bottom and trace her sleeve to see where the stripes give way to petals."
+          },
+          {
+            "id": "met-438821",
+            "note": "Paul Gauguin imagined Mary and Jesus in Tahiti, then a French colony. The bright patterned cloth draws you toward them. Their halos place a Christian story in this island setting."
+          },
+          {
+            "id": "pg13395",
+            "note": "In his opening essay, the critic Clive Bell gives Cézanne a leading role in the story of modern painting. Where would you fit Van Gogh’s bedroom into that story?"
+          }
+        ],
+        "prompt": "Choose a patch of color from the bedroom, riverbank or fruit bowl. What does it do for the picture that a pencil outline would lose?"
+      }
+    ]
+  },
+  {
+    "slug": "japanese-prints",
+    "title": "Japanese woodblock prints",
+    "mode": "Learn",
+    "subject": "Art",
+    "style": "tour",
+    "time": "evening",
+    "hero": "aic-111442",
+    "description": "How did Japanese printmakers put a gust of wind on paper? Follow a flying hat, a sudden shower and a cat with a view.",
+    "intro": "In nineteenth-century Japan, making a color print took a team. An artist drew the design, a carver cut it into wooden blocks and a printer pressed paper against the inked blocks. Open the museum images to see how they made a mountain, a storm and a city come alive.",
+    "query": "Japanese prints",
+    "next": [
+      "impressionism",
+      "adventures-at-sea",
+      "looking"
+    ],
+    "pick": "met-36491",
+    "chapters": [
+      {
+        "title": "A mountain that changes size",
+        "intro": "The Japanese artist Katsushika Hokusai designed a series of prints showing Mount Fuji from different places. In one view the mountain almost disappears. In the next you can barely fit it on the page.",
+        "prompt": "Imagine swapping the sizes of the wave and the mountain in the first print. How would the trip feel to a rower?",
+        "items": [
+          {
+            "id": "met-36491",
+            "note": "Boats packed with rowers sit beneath a wave off the coast of Japan. Look through the curve of the wave to find Mount Fuji. Its snowy peak echoes the foam much closer to us."
+          },
+          {
+            "id": "met-36490",
+            "note": "This time the red slope of the mountain fills most of Hokusai’s print. Follow the last streaks of snow down from the peak to see how few lines give the mountain its shape."
+          }
+        ]
+      },
+      {
+        "title": "Print the weather",
+        "intro": "Hokusai could change the weather without moving the mountain. His printers could brush more pigment onto one end of a wooden block to make the sky darken gradually across a sheet of paper.",
+        "items": [
+          {
+            "id": "met-36492",
+            "note": "Hokusai uses almost the same outline of Mount Fuji as in the previous print. Here a flash of lightning cuts across the dark lower slope while the summit rises into clear air."
+          },
+          {
+            "id": "met-36493",
+            "note": "At Ejiri, travelers bend against a gust of wind. Follow the loose papers as they scatter across the sky. Behind them, a thin line draws the still outline of Mount Fuji."
+          },
+          {
+            "id": "pg20195",
+            "note": "This illustrated manual shows how printers lined up each new color on the same sheet. Look for the little cuts called registration marks, where the printer fits the edges of the paper."
+          }
+        ]
+      },
+      {
+        "title": "Three windows on Edo",
+        "intro": "The artist Utagawa Hiroshige took the idea of many views of one place to Edo, the city now called Tokyo. He gives you a different place to stand in each print, including one usually reserved for a cat.",
+        "prompt": "What could you see from the cat’s window that you would miss if you were down in the procession?",
+        "items": [
+          {
+            "id": "aic-11060",
+            "note": "Pedestrians hurry across a bridge in a downpour. Zoom in to see the fine slanting lines of rain. Imagine the care it took to carve those lines into wood."
+          },
+          {
+            "id": "aic-26577",
+            "note": "A plum tree looms so close that its trunk cuts across the whole view. Look between the branches for the tiny visitors admiring the blossoms from farther away."
+          },
+          {
+            "id": "aic-13192",
+            "note": "From an upstairs window a cat overlooks the rice fields. A procession of festivalgoers passes in the distance. How much of the day’s excitement reaches this quiet room?"
+          }
+        ]
+      },
+      {
+        "title": "Across an ocean",
+        "intro": "In 1890 the American painter Mary Cassatt saw an exhibition of Japanese prints in Paris. Compare one earlier Japanese print with her painting of a child’s bath. Both bring us within touching distance of a small daily task.",
+        "items": [
+          {
+            "id": "cma-1930-216",
+            "note": "In Kitagawa Utamaro’s print, cleaning combs warrants a close look. Follow the fingers at work. Which lines and patterns help you separate the hands from the objects they hold?"
+          },
+          {
+            "id": "aic-111442",
+            "note": "Cassatt looks down into a basin as a woman bathes a child’s feet. The stripes on the woman’s dress curve around them, drawing your eye toward the water."
+          }
+        ],
+        "prompt": "Choose a view of your own neighborhood to turn into a print. What would you put close to the viewer, and what would you leave in the distance?"
+      }
+    ]
+  },
+  {
+    "slug": "looking",
+    "title": "How to look at a painting",
+    "mode": "Discover",
+    "subject": "Practical",
+    "style": "comparison",
+    "time": "short",
+    "hero": "aic-20684",
+    "description": "Where do your eyes go first in a painting? Try three quick experiments with a rainy street, a boat and a patch of grass.",
+    "intro": "Start with the first thing you notice, even if it’s just an umbrella. Give each picture a few seconds before reading its note. Then try three ways of looking. Follow a line, imagine where you’re standing and move closer.",
+    "query": "Painting",
+    "next": [
+      "impressionism",
+      "japanese-prints",
+      "renaissance"
+    ],
+    "pick": "aic-20684",
+    "chapters": [
+      {
+        "title": "Draw an invisible line",
+        "intro": "Trace a path through the picture with your finger. Edges of buildings, outstretched arms and even patches of light can guide your eye from one place to another.",
+        "prompt": "Did your finger end up on the first thing you noticed or take you somewhere new?",
+        "items": [
+          {
+            "id": "aic-20684",
+            "note": "In Gustave Caillebotte’s rainy Paris street, find the green lamppost. Follow the rows of cobblestones away from its base. How far can you go before a passerby blocks your path?"
+          },
+          {
+            "id": "met-437881",
+            "note": "One of the woman’s hands rests on a window, the other on a pitcher. Trace the line her arms make between them. Then follow the brightest patches of light through the room."
+          }
+        ]
+      },
+      {
+        "title": "Choose a seat",
+        "intro": "Now give yourself a place inside the picture. Each painter has put you in a small boat. Use what you can see of the other passengers to work out where you might be sitting.",
+        "prompt": "Which boat would you feel more comfortable in? Point to the detail that helped you decide.",
+        "items": [
+          {
+            "id": "met-436947",
+            "note": "The man in the straw hat looks your way. Édouard Manet fills most of the space behind him with water. How much of the shore could you see from your seat?"
+          },
+          {
+            "id": "nga-46569",
+            "note": "Mary Cassatt puts the boatman’s broad back between you and a child. Cover his outstretched arm with your hand. Does the boat suddenly feel more spacious?"
+          }
+        ]
+      },
+      {
+        "title": "Change the distance",
+        "intro": "So far you’ve moved around inside a painting. Now change how far you are from it. Open the two paintings on their museum sites, zoom in until the grass fills your screen, then slowly pull back.",
+        "prompt": "Go back to the rainy street. Where are you standing, which line leads you away and what do you see up close that you missed the first time?",
+        "items": [
+          {
+            "id": "nga-61379",
+            "note": "On the slope beneath the woman’s parasol, Claude Monet leaves streaks of yellow, blue and green. At what distance do those marks start to look like grass bending in a breeze?"
+          },
+          {
+            "id": "aic-27992",
+            "note": "Beside Georges Seurat’s river, the grass is made of tiny touches of color. Move from a sunny patch into the shade and see which colors disappear first as you pull back."
+          },
+          {
+            "id": "pg30325",
+            "note": "For a pencil-and-paper experiment, try the shading exercises in John Ruskin’s first letter to beginners. Step away from your drawing until separate pencil marks blend into a single shadow."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "stoicism",
+    "title": "Stoicism",
+    "mode": "Learn",
+    "subject": "Philosophy",
+    "style": "tour",
+    "time": "evening",
+    "hero": "nga-1193",
+    "description": "A stranger splashes you at a crowded bath. What happens next? Three ancient Stoics offer ways to handle everyday frustrations.",
+    "intro": "Stoicism began in ancient Greece with a practical question. How can you live well when so much is beyond your control? Meet a teacher, a letter writer and an emperor who practiced this philosophy in the Roman world, starting with the trouble other people can cause.",
+    "query": "Epictetus",
+    "next": [
+      "good-life",
+      "ethics",
+      "skepticism"
+    ],
+    "pick": "pg45109",
+    "chapters": [
+      {
+        "title": "A trip to the baths",
+        "intro": "You want a quiet wash at a Roman public bath. Someone shoves you, water goes flying and a thief eyes your clothes. The teacher Epictetus suggests deciding before you leave home what else you want from the trip.",
+        "prompt": "Imagine a stranger shoves you on a crowded train. What would you want to have decided before stepping aboard?",
+        "items": [
+          {
+            "id": "pg45109",
+            "note": "This short handbook opens with a distinction between what we can choose and what lies beyond our power. In section 4, Epictetus applies it to keeping your temper at the baths."
+          },
+          {
+            "id": "pg10661",
+            "note": "In the first of these talks, a threatening ruler tests the limits of a person’s freedom. Listen for what Epictetus thinks a prisoner can still decide about how to respond."
+          }
+        ]
+      },
+      {
+        "title": "What does a friend owe you?",
+        "intro": "A stranger’s behavior may be out of your hands. What about a friend who asks for a favor? The Roman writer Seneca turns the question around and asks what you can choose to give.",
+        "items": [
+          {
+            "id": "lvmoral-letters-vol-i-by-lucius-annaeus-seneca",
+            "note": "In Letter III, a man asks a friend to deliver a letter he wouldn’t trust him to read. Listen for when Seneca thinks you should decide whether to trust someone."
+          },
+          {
+            "id": "pg3794",
+            "note": "Is a favor still generous if the giver complains about it in public? In Book I, Seneca asks how much of a gift’s value lies in the intention behind it."
+          },
+          {
+            "id": "lvon-the-shortness-of-life-by-lucius-annaeus-seneca",
+            "note": "Giving someone an hour of your day costs you a little of your life. Seneca describes busy people who reach old age wondering how much time they ever had to themselves."
+          }
+        ],
+        "prompt": "Think of a favor you agreed to reluctantly. What could you have chosen differently, even if your answer was still yes?"
+      },
+      {
+        "title": "Advice meant for one reader",
+        "intro": "Even the Roman emperor Marcus Aurelius had trouble getting out of bed. His private notes show how often he needed a reminder about what he could control. Two later writers explain where those ideas came from.",
+        "prompt": "Choose one annoyance you expect tomorrow. Write yourself a morning reminder that names what you can decide and what you’ll have to leave to someone else.",
+        "items": [
+          {
+            "id": "pg2680",
+            "note": "At the start of Book II Marcus prepares to meet difficult people. At the start of Book V he would rather stay under the covers. What reason does he give himself for getting up?"
+          },
+          {
+            "id": "pg7514",
+            "note": "The Stoics called things like health and wealth “indifferent.” In this short guide, St. George Stock explains how you can prefer good health while believing that illness makes you no less honest or kind."
+          },
+          {
+            "id": "pg64488",
+            "note": "Edward Arnold traces the ideas Roman Stoics inherited from Greece. Look for Zeno, who taught in a painted porch in Athens. The Greek word for porch, stoa, gave the school its name."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ethics",
+    "title": "Ethics",
+    "mode": "Learn",
+    "subject": "Philosophy",
+    "style": "comparison",
+    "time": "weekend",
+    "hero": "nga-1236",
+    "description": "A friend needs help. Getting the money means making a promise you know you’ll break. What should you do?",
+    "intro": "A lender will give you the money your friend needs if you promise to pay it back on Friday. You know you can’t. Ethics asks how we decide what’s right. Consider the promise, its consequences and the kind of person you want to become before you answer.",
+    "query": "Ethics",
+    "next": [
+      "political-thought",
+      "good-life",
+      "russian-classics"
+    ],
+    "pick": "nga-1236",
+    "chapters": [
+      {
+        "title": "Pause before the verdict",
+        "intro": "Helping a friend and being honest with a lender both sound like good things. Before you choose between them, take a moment to see what goes into a judgment, and how hard it is to explain one.",
+        "prompt": "Retell the loan request from the lender’s point of view. Which fact matters most now?",
+        "items": [
+          {
+            "id": "nga-1236",
+            "note": "A woman holds a scale above a table scattered with valuables. The pans are empty. Behind her, a painting shows Christ judging human souls. What might she be weighing in her mind?"
+          },
+          {
+            "id": "pg1642",
+            "note": "In this conversation written by Plato, a man named Euthyphro thinks prosecuting his father is a sacred duty. Socrates asks him what makes an action holy. How would you explain what makes an action honest?"
+          }
+        ]
+      },
+      {
+        "title": "Can a promise survive an exception?",
+        "intro": "Suppose you decide that helping a friend justifies a lie this once. Immanuel Kant asks whether everyone could follow that rule. John Stuart Mill asks what harm or good the lie might do.",
+        "items": [
+          {
+            "id": "pg5682",
+            "note": "Kant imagines borrowing money with a false promise. If everyone knew borrowers made promises whenever it suited them, would the words “I promise” still get anyone a loan?"
+          },
+          {
+            "id": "pg11224",
+            "note": "In Chapter II, Mill considers when a lie might prevent serious harm. He also asks what happens when people lose trust in one another’s word. Whose welfare belongs in your calculation?"
+          },
+          {
+            "id": "pg786",
+            "note": "A schoolgirl in Dickens’s novel knows horses well but struggles to define one in class. Her predicament suggests a question for the borrower. Which parts of your friend’s need would be hard to measure?"
+          }
+        ]
+      },
+      {
+        "title": "The sort of person you become",
+        "intro": "Now imagine this is the tenth time you’ve had to make a difficult promise. The next three writers ask how repeated choices form habits and why the people around us care about those habits.",
+        "prompt": "What could you practice on an ordinary day that would make this Friday’s choice easier?",
+        "items": [
+          {
+            "id": "pg8438",
+            "note": "In Book II, Aristotle compares learning to act well with learning a craft. Builders learn by building. What small acts could give a borrower practice at being trustworthy?"
+          },
+          {
+            "id": "pg3330",
+            "note": "In Book I, a follower of the Chinese teacher Confucius connects keeping your word with making the right promises in the first place. Could you offer the lender a different commitment?"
+          },
+          {
+            "id": "pg4320",
+            "note": "David Hume asks why we admire qualities that benefit other people. Think of someone you trust with money. How much of your admiration comes from what their reliability lets others do?"
+          }
+        ]
+      },
+      {
+        "title": "Make your decision",
+        "intro": "You’ve considered a rule, the likely effects of breaking it and the person you might become. Before you give the lender an answer, change one detail. What if you could get the loan just by staying silent?",
+        "prompt": "Give your answer to the lender and then to your friend. Which reason for your decision would you be willing to give them both?",
+        "items": [
+          {
+            "id": "course-yale-phil-181",
+            "note": "In her Yale lectures on moral dilemmas, Tamar Gendler changes small details of a story to test our judgments. Try explaining why a direct lie might feel different from letting someone assume you can pay."
+          },
+          {
+            "id": "pg47001",
+            "note": "In Book III, the Roman writer Cicero describes a grain merchant arriving in a hungry city. He knows more ships are coming. How much must he tell buyers before setting his price?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "political-thought",
+    "title": "Political thought",
+    "mode": "Learn",
+    "subject": "Philosophy",
+    "style": "comparison",
+    "time": "weekend",
+    "hero": "met-436105",
+    "description": "An Athenian prisoner has a chance to escape a death sentence. When does a city deserve its citizens’ obedience?",
+    "intro": "In 399 BCE a jury in Athens sentenced the philosopher Socrates to death. His friends offered to get him out of prison. Start with his reasons for staying, then ask what governments owe us in exchange for obedience, and when citizens should be free to disagree.",
+    "query": "Political philosophy",
+    "next": [
+      "revolution",
+      "ethics",
+      "skepticism"
+    ],
+    "pick": "pg1657",
+    "chapters": [
+      {
+        "title": "The open door",
+        "intro": "Socrates had spent years questioning his fellow citizens about their beliefs. Convicted of corrupting the young and offending the city’s gods, he faced a final question of his own. Would escaping an unjust verdict be wrong?",
+        "prompt": "Would living in a city for years count as agreeing to its laws if you had nowhere else to go?",
+        "items": [
+          {
+            "id": "met-436105",
+            "note": "The French artist Jacques-Louis David imagined the execution more than two thousand years later. Compare the prisoner’s raised finger with the hand offering the cup of poison. Who seems to be in command?"
+          },
+          {
+            "id": "pg1657",
+            "note": "In Plato’s dialogue, Socrates imagines the laws of Athens speaking to him. They claim that by choosing to live in the city he made them a promise. What did he agree to?"
+          },
+          {
+            "id": "course-yale-plsc-114",
+            "note": "In his Yale lectures on Socrates, Steven Smith asks what it means to be a good citizen. Listen for a reason why questioning your neighbors might count as serving your city."
+          }
+        ]
+      },
+      {
+        "title": "When fear makes the rules",
+        "intro": "The laws of Athens expect a great deal of Socrates. What would life be like without anyone to enforce a law? Two writers explore how fear can bring people under a ruler’s authority and keep them there.",
+        "items": [
+          {
+            "id": "pg3207",
+            "note": "In Chapter XIII, Thomas Hobbes imagines neighbors with no common authority to protect them. Why might a peaceful person strike first? Chapter XVII sets out his plan to make cooperation safer."
+          },
+          {
+            "id": "pg1232",
+            "note": "Niccolò Machiavelli advises a ruler who wants to keep power. In Chapter XVII he explains why being feared may be safer than being loved, and why being hated is dangerous."
+          }
+        ]
+      },
+      {
+        "title": "Terms of membership",
+        "intro": "Safety might explain why people obey. Does it give anyone the right to rule? Imagine a government based on an agreement among equals, often called a social contract. Who gets a say in its terms?",
+        "prompt": "Who would have the most trouble making their voice heard in the society you’ve imagined?",
+        "items": [
+          {
+            "id": "pg7370",
+            "note": "In Chapter VIII, John Locke distinguishes a spoken agreement from the consent we imply by using a country’s roads. How long should the obligations of a passing traveler last?"
+          },
+          {
+            "id": "pg46333",
+            "note": "In Book I of The Social Contract, Jean-Jacques Rousseau asks how citizens can obey laws and still be free. His “general will” concerns what citizens want for their shared good."
+          },
+          {
+            "id": "pg3420",
+            "note": "Mary Wollstonecraft addresses a French statesman proposing a system of education. If girls grow up trained to depend on men, she asks, how can women take part as independent citizens?"
+          }
+        ]
+      },
+      {
+        "title": "Reserve a place for dissent",
+        "intro": "Return to Athens with one more problem for your proposed government. A citizen publicly challenges beliefs that almost everyone holds dear. What could the community gain from letting that person keep speaking?",
+        "items": [
+          {
+            "id": "pg34901",
+            "note": "Chapter II offers John Stuart Mill’s surprising defense of even a mistaken opinion. Having to answer a critic can help us understand why we believe something true."
+          },
+          {
+            "id": "course-yale-plsc-118",
+            "note": "In his Yale lectures on the social contract, Ian Shapiro considers how an agreement might justify political power. Think of a law that you’d hesitate to put in the hands of a majority."
+          }
+        ],
+        "prompt": "Write one rule for your city that protects people who question its leaders. Would it have protected Socrates, and would you still want it if he were wrong?"
+      }
+    ]
+  },
+  {
+    "slug": "skepticism",
+    "title": "Skepticism",
+    "mode": "Learn",
+    "subject": "Philosophy",
+    "style": "tour",
+    "time": "evening",
+    "hero": "nga-41",
+    "description": "Can you trust what you see? Start with a changing tabletop, step into someone else’s dream and finish over breakfast.",
+    "intro": "Skepticism is the practice of asking what reasons we have for our beliefs. Start with the color of a familiar object. Then ask how you know you’re awake and why you expect tomorrow to be much like today.",
+    "query": "Skepticism",
+    "next": [
+      "thinking",
+      "stoicism",
+      "looking"
+    ],
+    "pick": "pg5827",
+    "chapters": [
+      {
+        "title": "An unreliable table",
+        "intro": "Put a shiny object on a table and walk around it. A bright patch appears, then vanishes. If someone standing opposite you describes a different color, which of you sees the object as it really is?",
+        "prompt": "Describe the object to someone across the room. Which parts of your description could you both agree on?",
+        "items": [
+          {
+            "id": "pg5827",
+            "note": "In the first chapter, Bertrand Russell asks what color his writing table is. Even two careful observers see different shades of brown. How could they decide which shade belongs to the wood itself?"
+          },
+          {
+            "id": "nga-41",
+            "note": "The painter Titian shows Venus, the Roman goddess of love, both directly and in a mirror. Compare the two views of her face. Which details can you see from only one angle?"
+          },
+          {
+            "id": "pg17556",
+            "note": "The ancient Greek skeptic Sextus Empiricus collected reasons to postpone a judgment. In Mary Mills Patrick’s account, look for examples where an object changes appearance as the observer moves."
+          }
+        ]
+      },
+      {
+        "title": "Someone else’s dream",
+        "intro": "Changing seats may settle a disagreement about a tabletop. But what if the whole room, including the person across from you, is part of a dream? A philosopher and a storyteller take that possibility seriously.",
+        "items": [
+          {
+            "id": "pg70091",
+            "note": "In his first meditation, René Descartes remembers dreams that felt just like waking life. In the second he asks what the very act of doubting tells him about his own existence."
+          },
+          {
+            "id": "pg12",
+            "note": "In Chapter IV the twins tell Alice she exists only in the sleeping Red King’s dream. She offers her tears as evidence that she’s real. Could a character in a dream cry?"
+          }
+        ]
+      },
+      {
+        "title": "Breakfast tomorrow",
+        "intro": "Let’s grant that you’re awake. You reach for bread because it has nourished you before. How do you know it will do so again? Even a perfect memory tells you only what happened in the past.",
+        "prompt": "Pick one thing you expect to happen tomorrow. What evidence would make you reconsider, and what will you do today while you’re still unsure?",
+        "items": [
+          {
+            "id": "pg9662",
+            "note": "David Hume uses bread to ask how we learn from experience. Section IV raises the puzzle of predicting the future. Section V explains how habit lets us get on with breakfast."
+          },
+          {
+            "id": "pg52821",
+            "note": "In the preface, Immanuel Kant credits Hume with shaking his confidence. Seeing one event follow another many times still leaves a puzzle. What makes us say the first caused the second?"
+          },
+          {
+            "id": "pg77155",
+            "note": "George Santayana calls our instinctive trust in a world beyond our thoughts “animal faith.” As you read the opening chapters, think of the beliefs you act on simply by reaching for a plate."
+          }
+        ]
+      }
+    ]
+  }
+]

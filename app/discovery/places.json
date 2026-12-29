@@ -1,0 +1,301 @@
+{
+  "Afghanistan": [],
+  "Albania": [],
+  "Algeria": [],
+  "Andorra": [],
+  "Angola": [],
+  "Antigua and Barbuda": [],
+  "Argentina": [],
+  "Armenia": [],
+  "Australia": [],
+  "Austria": [],
+  "Azerbaijan": [],
+  "Bahamas": [],
+  "Bahrain": [],
+  "Bangladesh": [],
+  "Barbados": [],
+  "Belarus": [],
+  "Belgium": [],
+  "Belize": [],
+  "Benin": [],
+  "Bhutan": [],
+  "Bolivia": [
+    "Bolivia (Plurinational State of)"
+  ],
+  "Bosnia and Herzegovina": [],
+  "Botswana": [],
+  "Brazil": [],
+  "Brunei": [],
+  "Bulgaria": [],
+  "Burkina Faso": [],
+  "Burundi": [],
+  "Cambodia": [],
+  "Cameroon": [],
+  "Canada": [],
+  "Cape Verde": [
+    "Cabo Verde"
+  ],
+  "Central African Republic": [],
+  "Chad": [],
+  "Chile": [],
+  "China": [],
+  "Colombia": [],
+  "Comoros": [],
+  "Congo": [],
+  "Costa Rica": [],
+  "Croatia": [],
+  "Cuba": [],
+  "Cyprus": [],
+  "Czechia": [
+    "Czech Republic"
+  ],
+  "Côte d’Ivoire": [
+    "Ivory Coast"
+  ],
+  "Democratic Republic of the Congo": [
+    "D.R. of the Congo",
+    "DR Congo",
+    "DRC",
+    "Congo (Democratic Republic)",
+    "Congo Kinshasa",
+    "Zaire"
+  ],
+  "Denmark": [],
+  "Djibouti": [],
+  "Dominica": [],
+  "Dominican Republic": [],
+  "East Germany": [
+    "Germany (East)"
+  ],
+  "Ecuador": [],
+  "Egypt": [],
+  "El Salvador": [],
+  "England": [],
+  "Equatorial Guinea": [],
+  "Eritrea": [],
+  "Estonia": [],
+  "Eswatini": [
+    "Swaziland"
+  ],
+  "Ethiopia": [],
+  "Fiji": [],
+  "Finland": [],
+  "France": [],
+  "Gabon": [],
+  "Gambia": [],
+  "Georgia": [
+    "Georgia country",
+    "Republic of Georgia"
+  ],
+  "Germany": [],
+  "Ghana": [],
+  "Greece": [],
+  "Grenada": [],
+  "Guatemala": [],
+  "Guinea": [],
+  "Guinea-Bissau": [],
+  "Guyana": [],
+  "Haiti": [],
+  "Honduras": [],
+  "Hong Kong": [
+    "China, Hong Kong SAR"
+  ],
+  "Hungary": [],
+  "Iceland": [],
+  "India": [],
+  "Indonesia": [],
+  "Iran": [
+    "Iran (Islamic Republic of)"
+  ],
+  "Iraq": [],
+  "Ireland": [],
+  "Israel": [],
+  "Italy": [],
+  "Jamaica": [],
+  "Japan": [],
+  "Jordan": [],
+  "Kazakhstan": [],
+  "Kenya": [],
+  "Kiribati": [],
+  "Korea": [],
+  "Kosovo": [],
+  "Kuwait": [],
+  "Kyrgyzstan": [],
+  "Laos": [
+    "Lao People's DR"
+  ],
+  "Latvia": [],
+  "Lebanon": [],
+  "Lesotho": [],
+  "Liberia": [],
+  "Libya": [],
+  "Liechtenstein": [],
+  "Lithuania": [],
+  "Luxembourg": [],
+  "Madagascar": [],
+  "Malawi": [],
+  "Malaysia": [],
+  "Maldives": [],
+  "Mali": [],
+  "Malta": [],
+  "Marshall Islands": [],
+  "Mauritania": [],
+  "Mauritius": [],
+  "Mexico": [],
+  "Micronesia": [],
+  "Moldova": [
+    "Republic of Moldova"
+  ],
+  "Monaco": [],
+  "Mongolia": [],
+  "Montenegro": [],
+  "Morocco": [],
+  "Mozambique": [],
+  "Myanmar": [
+    "Burma"
+  ],
+  "Namibia": [],
+  "Nauru": [],
+  "Nepal": [],
+  "Netherlands": [
+    "Holland"
+  ],
+  "New Zealand": [],
+  "Nicaragua": [],
+  "Niger": [],
+  "Nigeria": [],
+  "North Korea": [
+    "D.P.R. of Korea",
+    "Democratic People's Republic of Korea"
+  ],
+  "North Macedonia": [
+    "TFYR of Macedonia"
+  ],
+  "Northern Ireland": [],
+  "Norway": [],
+  "Oman": [],
+  "Pakistan": [],
+  "Palau": [],
+  "Palestine": [
+    "State of Palestine"
+  ],
+  "Panama": [],
+  "Papua New Guinea": [],
+  "Paraguay": [],
+  "Persia": [],
+  "Peru": [],
+  "Philippines": [],
+  "Poland": [],
+  "Portugal": [],
+  "Puerto Rico": [],
+  "Qatar": [],
+  "Republic of the Congo": [
+    "Congo (Republic)",
+    "Congo Brazzaville"
+  ],
+  "Romania": [],
+  "Russia": [
+    "Russian Federation"
+  ],
+  "Rwanda": [],
+  "Saint Kitts and Nevis": [],
+  "Saint Lucia": [],
+  "Saint Vincent and the Grenadines": [],
+  "Samoa": [],
+  "San Marino": [],
+  "Saudi Arabia": [],
+  "Scotland": [],
+  "Senegal": [],
+  "Serbia": [],
+  "Seychelles": [],
+  "Sierra Leone": [],
+  "Singapore": [],
+  "Slovakia": [],
+  "Slovenia": [],
+  "Solomon Islands": [],
+  "Somalia": [],
+  "South Africa": [],
+  "South Korea": [
+    "Republic of Korea",
+    "Korea Republic of"
+  ],
+  "South Sudan": [],
+  "Soviet Union": [
+    "USSR",
+    "Former USSR",
+    "Soviet Russia"
+  ],
+  "Spain": [],
+  "Sri Lanka": [
+    "Ceylon"
+  ],
+  "Sudan": [
+    "Sudan (Former)"
+  ],
+  "Suriname": [],
+  "Sweden": [],
+  "Switzerland": [],
+  "Syria": [
+    "Syrian Arab Republic"
+  ],
+  "São Tomé and Príncipe": [],
+  "Taiwan": [
+    "Taiwan, Province of China"
+  ],
+  "Tajikistan": [],
+  "Tanzania": [
+    "U.R. of Tanzania: Mainland"
+  ],
+  "Thailand": [],
+  "Timor-Leste": [
+    "East Timor"
+  ],
+  "Togo": [],
+  "Tonga": [],
+  "Trinidad and Tobago": [],
+  "Tunisia": [],
+  "Turkey": [
+    "Türkiye"
+  ],
+  "Turkmenistan": [],
+  "Tuvalu": [],
+  "Uganda": [],
+  "Ukraine": [],
+  "United Arab Emirates": [
+    "UAE"
+  ],
+  "United Kingdom": [
+    "Britain",
+    "Great Britain",
+    "UK",
+    "U.K."
+  ],
+  "United States": [
+    "USA",
+    "US",
+    "U.S.",
+    "U.S.A.",
+    "America",
+    "United States of America"
+  ],
+  "Uruguay": [],
+  "Uzbekistan": [],
+  "Vanuatu": [],
+  "Vatican City": [],
+  "Venezuela": [
+    "Venezuela (Bolivarian Republic of)"
+  ],
+  "Vietnam": [
+    "Viet Nam"
+  ],
+  "Wales": [],
+  "West Germany": [
+    "Germany (West)"
+  ],
+  "Yemen": [],
+  "Yugoslavia": [
+    "Former Yugoslavia"
+  ],
+  "Zambia": [],
+  "Zimbabwe": []
+}

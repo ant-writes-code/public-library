@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search {{works}} works in one offline catalog. Explore books, recordings, film, art and data through 40 guided collections.">
+  <meta name="referrer" content="no-referrer">
+  <title>Library · A world of works in one file</title>
+  <link rel="icon" href="book.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the main content</a>
+  <header class="page"><a class="brand" href="./index.html"><img src="book.svg" alt="" width="43" height="38">Library</a>
+    <nav aria-label="Main"><a href="#tour">Take a tour</a><a href="#faq">FAQ</a><a href="{{repo}}">GitHub ↗</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro">
+      <div class="page">
+        <p class="eyebrow">Free &amp; open source</p>
+        <h1 id="intro">A library you can<br>carry in one file.</h1>
+        <p class="lede">Search {{works}} works offline, from classic novels and audiobooks to films, datasets and art. Open the original source when you’re ready to dive in.</p>
+        <div class="actions">
+          <a class="primary" href="{{assets}}Library.html" download>
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            Download Library.html
+          </a>
+          <a href="{{assets}}Library.zip" download>Get the ZIP <span>({{zip}} MB)</span></a>
+        </div>
+        <p class="version">v{{version}} · {{size}} MB · Double-click to open on your computer.</p>
+        {{demo}}
+      </div>
+    </section>
+    <section id="tour" class="page tour" aria-labelledby="look">
+      <div>
+        <p class="eyebrow">Inside the library</p>
+        <h2 id="look">Where to start</h2>
+        <div class="choices" role="group" aria-label="Choose a screenshot" hidden>
+          <button aria-pressed="true" aria-controls="home">Home</button>
+          <button aria-pressed="false" aria-controls="moon">Collections</button>
+        </div>
+        <div class="topic" id="home">
+          <h3>Follow a question across formats</h3>
+          <p>Search <strong>Great Depression</strong>. Compare a chart of economic recovery with a film about the Dust Bowl. Which parts of the story does each leave out?</p>
+          <p>Try <strong>Impressionism</strong> to visit paintings from different museums. Search <strong>Jane Austen</strong> to compare editions and narrators.</p>
+        </div>
+        <div class="topic" id="moon">
+          <h3>The Moon before we got there</h3>
+          <p>Movie audiences saw a lunar landing in 1902. How close did the storytellers come? Start with Jules Verne’s plan to launch a crew from a giant cannon.</p>
+          <p>Explore this story or choose from 39 other guides. Bookmark a work as you go and pick up your guide at the last chapter you visited.</p>
+        </div>
+      </div>
+      <div class="shots">
+        <a data-for="home" href="library.jpg"><img width="1344" height="900" src="library.jpg" alt="Enlarge Library Home showing search, five formats and illustrated book covers"></a>
+        <a data-for="moon" href="collection.jpg"><img width="1344" height="900" src="collection.jpg" alt="Enlarge the Moon guide, with its introduction, painting and first chapter"></a>
+      </div>
+    </section>
+    <section id="faq" aria-labelledby="questions">
+      <div class="page faq">
+        <div><p class="eyebrow">Before you begin</p><h2 id="questions">Common questions</h2><a href="{{repo}}/blob/main/docs/user-guide.md">Read the user guide ↗</a></div>
+        <div>
+          <details open><summary>How do I open it?</summary>
+            <p>Save Library.html in a folder you’ll keep and double-click it. Use a current desktop browser with JavaScript enabled. If downloading takes a long time, use the smaller ZIP and extract the HTML. No installation or account required.</p></details>
+          <details><summary>What works offline?</summary>
+            <p>Search, guided collections, saves, {{charts}} interactive charts and selected thumbnails work offline. To read a book, listen, watch or get the complete dataset, follow its link to the provider. Availability and rights vary by work and country.</p></details>
+          <details><summary>Does it contact anyone?</summary>
+            <p>The downloaded catalog has no analytics. Choose <strong>Keep offline</strong> or opt into weekly checks for new listings on GitHub. Museum thumbnails are a separate choice. Opening a provider’s website connects you to that provider. <a href="{{repo}}/blob/main/docs/PRIVACY.md">Privacy details</a></p></details>
+          <details><summary>How do I update without losing saves?</summary>
+            <p>Back up your bookmarks, lists and guide progress in <strong>Saved → Backup &amp; restore</strong>. Get a new release and replace the file in the same location. Open it with the same browser profile and restore from your backup if needed. Weekly checks only add catalog listings.</p></details>
+          <details><summary>Can I suggest a collection?</summary>
+            <p>Yes. Share the question you’d like someone to explore and one work to start with. The <a href="{{repo}}/blob/main/docs/CONTRIBUTING.md">contributing guide</a> includes a sample pitch. No coding required.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page">
+    <span>Library · v{{version}}</span>
+    <a href="{{assets}}SHA256SUMS" download>Checksums</a>
+    <a href="{{repo}}/releases">Releases</a>
+    <a href="{{repo}}/blob/main/docs/ATTRIBUTION.md">Sources &amp; credits</a>
+    <a href="THIRD_PARTY_NOTICES.txt">Software licenses</a>
+  </footer>
+  <script src="tour.js"></script>
+</body>
+</html>

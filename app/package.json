@@ -1,0 +1,33 @@
+{
+  "name": "library-discovery",
+  "version": "1.0.0-rc.1",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.12" },
+  "type": "module",
+  "scripts": {
+    "test:browser": "python3 tools/browser_checks.py dist/Library.html",
+    "site": "python3 tools/build_site.py",
+    "release": "python3 tools/package_release.py",
+    "snapshot": "npm run portable && npm run release -- --snapshot",
+    "build": "tsc --noEmit && vite build",
+    "dev": "npm run build && python3 server.py",
+    "start": "python3 server.py",
+    "test:search": "npm run portable && node benchmark/run.mjs dist/Library.html",
+    "test": "python3 -m unittest discover && node --test portable/*.test.js && npm run test:search",
+    "portable": "npm run build && python3 build_portable.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource-variable/source-serif-4": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

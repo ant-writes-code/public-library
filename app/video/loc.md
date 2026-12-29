@@ -1,0 +1,22 @@
+# Library of Congress films
+
+The selection includes **44 works from 1897–1957**. There are 16 examples of historical footage, 16 documentaries and 12 other films. Five works also have an Internet Archive or Prelinger Archives viewing option. The 49 links and associated metadata take about 32 KB of uncompressed JSON. No media is bundled.
+
+Search for **The Great Depression** to compare three perspectives. [A Better America](https://www.loc.gov/item/2001642615/) and [A Better New York](https://www.loc.gov/item/2001642607/) are 1937 films about public works. They address different geographic audiences and have separate records. Pare Lorentz’s [The River](https://www.loc.gov/item/2007640253/) (1938) follows the impact of land use on the Mississippi basin. Its [second copy](https://archive.org/details/79074TheRiver_201601) shares the same work entry.
+
+## Provenance and rights
+
+- 18 titles come from [Library of Congress Citizen DJ metadata](https://github.com/LibraryOfCongress/citizen-dj/blob/216bda2dc80b4ec53b3d279d67923eea020dcce7/data/metadata/loc-national-screening-room.json), credited to the Library of Congress, Motion Picture, Broadcasting, and Recorded Sound Division. The [curator’s rights statement](https://github.com/LibraryOfCongress/citizen-dj/blob/216bda2dc80b4ec53b3d279d67923eea020dcce7/_collections/loc-national-screening-room.md) identifies this particular selection of U.S. government films as public domain. The wider National Screening Room also contains copyrighted films.
+- 16 additional works use item URLs and catalog dates in a [third-party copy of a National Screening Room results page](https://github.com/jtmlis/loc.gov_marc21_offline/blob/b38021d26d781d4300c3f8f2e19ed68449f843a1/collections/national-screening-room/index.html). The snapshot reported 380 results in 2020. The live collection size was not verified.
+- 10 silent films use [catalog metadata preserved by Historical Street View](https://github.com/benjaminbreen/historicalstreetview/tree/26057e6a0bd5c19376cb087097b681f93a1aa18a/pilot/production/meta). Catalog years can differ from filming dates. Projection speeds and transfers vary, so these records omit playback times.
+- The [Archive Watch metadata index](https://github.com/bhwilkoff/Archive-Watch/blob/24ef384b7d96ddde04e3b1fb3608394b6c777f87/catalog-index.json) supplies additional copies of *The River*, *The Memphis Belle*, *A Trip Down Market Street Before the Fire*, *For Health and Happiness* and *The Atom Comes to Town*. We reviewed title, date and other identifying details such as subject, studio or creator. The [Prelinger metadata snapshot](https://github.com/yardenac/prelinger/blob/656c15bccd586ddc2276b9fc9bcbe06279a84ebb/all.json) marks the Cornell nutrition film as public domain. Durations for those copies are approximate to the minute. Transfers, edits and rights can differ. Check each provider’s item page before reuse.
+
+The display credits identify a filmmaker, studio or sponsoring institution where known. Library of Congress is the fallback holding institution. Descriptions, topical keywords, categories and featured positions are editorial. Some titles retain historical terminology. No comparable item viewing counts were available in the Library of Congress records.
+
+## Reproduction and expansion
+
+Run `python3 video/loc_import.py` from `app/` to reproduce `loc.json` from commit-pinned public metadata. The importer checks the selected records and does not download films. This is a curated snapshot. New selections require a rebuild.
+
+To expand the selection, start with the [collection JSON endpoint](https://www.loc.gov/collections/national-screening-room/?fo=json&c=25&sp=1) and follow pagination. See the [Library of Congress API tutorial](https://github.com/LibraryOfCongress/data-exploration/blob/087065cd1e89bad45c06095933850bb96c3e77b3/loc.gov%20JSON%20API/LOC.gov%20JSON%20API.ipynb). Inspect individual responses such as [The River](https://www.loc.gov/item/2007640253/?fo=json) for contributor roles, subjects, online availability, playable resources and rights advisories. Deduplicate by item ID first. Review dates, credits and cuts before linking recordings across providers. Retain the catalog landing URL for discovery.
+
+This build tested the GitHub metadata imports. The workspace blocked direct requests to loc.gov, so live playback, API response shape, request limits and browser cross-origin access remain unverified.

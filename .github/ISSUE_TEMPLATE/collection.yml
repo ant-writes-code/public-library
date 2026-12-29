@@ -1,0 +1,31 @@
+name: Suggest a collection
+description: Pitch a new guide or a connection between works. A question and one starting point are enough.
+title: "[Collection] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No code or finished draft needed. Imagine introducing the subject to someone for the first time. The [contributing guide](https://github.com/ant-writes-code/public-library/blob/main/docs/CONTRIBUTING.md) includes a short pitch.
+
+        Use your own words and link to public sources. Keep personal lists, backups and private links out of this public conversation.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would draw someone into this collection?
+      description: A question, an unexpected connection or a topic you want to understand makes a good starting point.
+      placeholder: How can an artist show us something invisible, like the wind?
+    validations:
+      required: true
+  - type: textarea
+    id: start
+    attributes:
+      label: Where should a reader start?
+      description: Name one work and something to notice in it. A creator or provider link helps us find the right version.
+      placeholder: Look at John La Farge’s Peonies Blown in the Wind. Which way do you think the air is moving?
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: What might come next?
+      description: Suggest another work, a comparison across formats or a short activity. Tell us why it follows the first stop.

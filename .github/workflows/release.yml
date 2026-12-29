@@ -1,0 +1,58 @@
+name: Draft a release
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Require a tagged public source snapshot
+        run: |
+          test -f datasets/PUBLIC.md
+          test "$GITHUB_REF" = "refs/tags/v$(node -p 'require("./package.json").version')"
+          python3 tools/scan_history.py
+      - run: npm ci && npm test
+      - run: python3 -m pip install playwright && python3 -m playwright install --with-deps chromium
+      - run: npm run test:browser -- --file && npm run release
+      - run: npm run site && python3 tools/check_site.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidate
+          path: |
+            app/release/Library.html
+            app/release/Library.zip
+            app/release/SHA256SUMS
+            docs/CHANGELOG.md
+          if-no-files-found: error
+  draft:
+    needs: build
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: candidate
+      - name: Attach the tested files to a draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd app/release && sha256sum -c SHA256SUMS)
+          flags=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --draft "${flags[@]}" --title "Library $GITHUB_REF_NAME" --notes-file docs/CHANGELOG.md app/release/Library.html app/release/Library.zip app/release/SHA256SUMS

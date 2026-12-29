@@ -1,0 +1,3062 @@
+{
+  "1342": {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "description": "A Regency-era novel of manners in which five women try to adjust to their new neighbor, an eligible gentleman.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "1342.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+      "language": "English",
+      "label": "Edited by R. W. Chapman, Alex Cabal",
+      "based_on": [
+        "42671"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+    "year": 1813
+  },
+  "84": {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "description": "A tragic scientist creates a monster in his laboratory.",
+    "categories": [
+      "Horror",
+      "Classics"
+    ],
+    "cover": "84.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/mary-shelley/frankenstein",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "42324"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Frankenstein",
+    "year": 1818
+  },
+  "174": {
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "description": "A Victorian dandy turns to a life of debauchery after a magical portrait stops him from aging.",
+    "categories": [
+      "Horror",
+      "Classics"
+    ],
+    "cover": "174.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "174"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray",
+    "year": 1890
+  },
+  "2701": {
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "description": "Captain Ahab, having lost his leg to the white whale Moby Dick, travels the world on a quest for vengeance.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "2701.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/herman-melville/moby-dick",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2701"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Moby-Dick",
+    "year": 1851
+  },
+  "64317": {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "The decadent and mysterious Jay Gatsby pursues the American Dream in Jazz Age New York.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "64317.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Gatsby",
+    "year": 1925
+  },
+  "35": {
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "description": "A mysterious inventor travels to a land far off in time.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "35.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "35"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Time_Machine",
+    "year": 1895
+  },
+  "11": {
+    "title": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "description": "A young girl follows a white rabbit into a strange land of poetry, humor, and whimsy.",
+    "categories": [
+      "Fantasy",
+      "Classics"
+    ],
+    "cover": "11.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "11"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland",
+    "year": 1865
+  },
+  "345": {
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "description": "An ancient undead monster terrorizes Victorian London.",
+    "categories": [
+      "Horror",
+      "Classics"
+    ],
+    "cover": "345.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/bram-stoker/dracula",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "345"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Dracula",
+    "year": 1897
+  },
+  "1260": {
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "description": "A woman is hired by the mysterious master of Thornfield Hall as a governess for his young ward.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "1260.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1260"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Jane_Eyre",
+    "year": 1847
+  },
+  "2554": {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "description": "Inflated by his own ambition, an ex-student murders a pawnbroker, then faces the inevitable consequences.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "2554.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment/constance-garnett",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Constance Garnett",
+      "based_on": [
+        "2554"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+    "year": 1866
+  },
+  "514": {
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "description": "Four young sisters grow to adulthood in a northeastern town during the American Civil War.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "514.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/louisa-may-alcott/little-women",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "37106"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Little_Women",
+    "year": 1868
+  },
+  "1661": {
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "description": "The world’s first consulting detective investigates a variety of intriguing cases in the first Holmes short story collection.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "1661.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1661"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Adventures_of_Sherlock_Holmes",
+    "year": 1892
+  },
+  "768": {
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "description": "An adopted child ends up tearing apart families in a quest for power and revenge.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "768.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/emily-bronte/wuthering-heights",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "768"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Wuthering_Heights",
+    "year": 1847
+  },
+  "1400": {
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "description": "An orphan boy living in Victorian England begins his life in extreme poverty and goes on to experience good fortune, love, rejection, wealth, and social challenges as he grows into adulthood.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "1400.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/great-expectations",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1400"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Great_Expectations",
+    "year": 1861
+  },
+  "98": {
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "description": "A family is reunited, added to, and then threatened to be torn apart by events arising from the French Revolution.",
+    "categories": [
+      "History",
+      "Classics"
+    ],
+    "cover": "98.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/a-tale-of-two-cities",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "98"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities",
+    "year": 1859
+  },
+  "46": {
+    "title": "A Christmas Carol",
+    "author": "Charles Dickens",
+    "description": "A miserly moneylender is visited by four ghosts who help him see how to honor Christmas in his heart all year round.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "46.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "24022"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Christmas_Carol",
+    "year": 1843
+  },
+  "730": {
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "description": "A poor boy, born and raised in a workhouse in Victorian England, falls into the control of a gang of heartless criminals.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "730.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/oliver-twist",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "730"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Oliver_Twist",
+    "year": 1838
+  },
+  "766": {
+    "title": "David Copperfield",
+    "author": "Charles Dickens",
+    "description": "The semi-autobiographical tale of a young boy who rises up to become a successful novelist.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "766.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/david-copperfield",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "766"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/David_Copperfield",
+    "year": 1850
+  },
+  "1023": {
+    "title": "Bleak House",
+    "author": "Charles Dickens",
+    "description": "A young woman of uncertain parentage is taken in by a kindly guardian, while her fate and that of two other young people hinge on the outcome of an interminable legal case.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "1023.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charles-dickens/bleak-house",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1023"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Bleak_House",
+    "year": 1853
+  },
+  "161": {
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "description": "Two sisters take long journeys to love in early nineteenth-century England.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "161.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jane-austen/sense-and-sensibility",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "161"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Sense_and_Sensibility",
+    "year": 1811
+  },
+  "158": {
+    "title": "Emma",
+    "author": "Jane Austen",
+    "description": "A wealthy young woman decides to take on the role of patroness and matchmaker to a young protégé, with considerably less than successful results.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "158.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jane-austen/emma",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "158"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Emma_(novel)",
+    "year": 1815
+  },
+  "105": {
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "description": "A young woman meets again with a lover whose marriage proposal she had been persuaded to reject several years ago.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "105.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jane-austen/persuasion",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "105"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Persuasion_(novel)",
+    "year": 1817
+  },
+  "121": {
+    "title": "Northanger Abbey",
+    "author": "Jane Austen",
+    "description": "A young girl with an overactive imagination comes of age.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "121.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jane-austen/northanger-abbey",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "121"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Northanger_Abbey",
+    "year": 1817
+  },
+  "141": {
+    "title": "Mansfield Park",
+    "author": "Jane Austen",
+    "description": "A young girl is sent to live with her wealthy relatives at a country estate, where she must navigate adolescence and young adulthood.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "141.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jane-austen/mansfield-park",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "141"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Mansfield_Park",
+    "year": 1814
+  },
+  "36": {
+    "title": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "description": "The first-person narrative of the Martian invasion of 19th-century Earth.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "36.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "36"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds",
+    "year": 1898
+  },
+  "5230": {
+    "title": "The Invisible Man",
+    "author": "H. G. Wells",
+    "description": "A scientist named Griffin creates a serum to render himself invisible and subsequently descends into madness.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "5230.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-invisible-man",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "5230"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Invisible_Man",
+    "year": 1897
+  },
+  "159": {
+    "title": "The Island of Doctor Moreau",
+    "author": "H. G. Wells",
+    "description": "A shipwrecked man is rescued by a boat and left on a strange island owned by a physiologist who experiments in vivisection.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "159.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-island-of-doctor-moreau",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "159"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau",
+    "year": 1896
+  },
+  "1013": {
+    "title": "The First Men in the Moon",
+    "author": "H. G. Wells",
+    "description": "Two British men become the first humans to reach the Moon.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "1013.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/h-g-wells/the-first-men-in-the-moon",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "52501"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon",
+    "year": 1901
+  },
+  "2852": {
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "description": "A famous detective investigates a mysterious and apparently supernatural threat to the heir of a wealthy Dartmoor estate.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "2852.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2852"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles",
+    "year": 1902
+  },
+  "244": {
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "description": "The self-declared world’s first consulting detective unravels a mysterious case of murder and revenge.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "244.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/a-study-in-scarlet",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "244"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Study_in_Scarlet",
+    "year": 1887
+  },
+  "2097": {
+    "title": "The Sign of the Four",
+    "author": "Arthur Conan Doyle",
+    "description": "An analytical detective is consulted by a young woman who has received a strange communication regarding her long-missing father and a mysterious treasure.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "2097.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-sign-of-the-four",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2097"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Sign_of_the_Four",
+    "year": 1890
+  },
+  "139": {
+    "title": "The Lost World",
+    "author": "Arthur Conan Doyle",
+    "description": "A team of scientists and adventurers explores a prehistoric land.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "139.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-lost-world",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "139"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Lost_World_(Doyle_novel)",
+    "year": 1912
+  },
+  "834": {
+    "title": "The Memoirs of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "description": "The world’s first consulting detective and his companion investigate further crimes and mysteries, culminating in a life-or-death struggle with an evil nemesis.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "834.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-memoirs-of-sherlock-holmes",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "834"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes",
+    "year": 1893
+  },
+  "108": {
+    "title": "The Return of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "description": "The world’s first consulting detective returns to London after having faked his death some years before, and investigates a series of baffling mysteries.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "108.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-return-of-sherlock-holmes",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "108"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Return_of_Sherlock_Holmes",
+    "year": 1905
+  },
+  "120": {
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "description": "A young boy finds adventure on the high seas as he battles bloodthirsty pirates in search of a long-lost treasure.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "120.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "27780"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Treasure_Island",
+    "year": 1883
+  },
+  "421": {
+    "title": "Kidnapped",
+    "author": "Robert Louis Stevenson",
+    "description": "After his parents die, a young Scottish man travels to see his only remaining relative, expecting to be welcomed, but instead finds his life and liberty in grave danger.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "421.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/robert-louis-stevenson/kidnapped",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "421"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Kidnapped_(novel)",
+    "year": 1886
+  },
+  "215": {
+    "title": "The Call of the Wild",
+    "author": "Jack London",
+    "description": "The story of a domesticated dog’s return to a primitive state in the late 19th-century Yukon.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "215.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jack-london/the-call-of-the-wild",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "215"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Call_of_the_Wild",
+    "year": 1903
+  },
+  "910": {
+    "title": "White Fang",
+    "author": "Jack London",
+    "description": "A wild half-wolf survives a harsh existence before finding love and domestication in civilization.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "910.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jack-london/white-fang",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "910"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/White_Fang",
+    "year": 1906
+  },
+  "1056": {
+    "title": "Martin Eden",
+    "author": "Jack London",
+    "description": "A young working-class man sets out to become a bourgeois writer.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jack-london/martin-eden",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1056"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Martin_Eden",
+    "year": 1909
+  },
+  "5658": {
+    "title": "Lord Jim",
+    "author": "Joseph Conrad",
+    "description": "Haunted by the part he played in a shipping disaster, young British seaman Jim escapes to an island in the South Seas to build his future.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/joseph-conrad/lord-jim",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "5658"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Lord_Jim",
+    "year": 1900
+  },
+  "974": {
+    "title": "The Secret Agent",
+    "author": "Joseph Conrad",
+    "description": "A spy in London is ordered to stage a bombing to foment political and social chaos.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "974.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/joseph-conrad/the-secret-agent",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "974"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Secret_Agent",
+    "year": 1907
+  },
+  "2814": {
+    "title": "Dubliners",
+    "author": "James Joyce",
+    "description": "Fifteen short stories about middle-class life in early 20th-century Dublin.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "2814.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/james-joyce/dubliners",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2814"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Dubliners",
+    "year": 1914
+  },
+  "4300": {
+    "title": "Ulysses",
+    "author": "James Joyce",
+    "description": "A man passes a day in early twentieth-century Dublin, in a journey patterned on Homer’s Odyssey.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "4300.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/james-joyce/ulysses",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Ulysses_(novel)",
+    "year": 1922
+  },
+  "4217": {
+    "title": "A Portrait of the Artist as a Young Man",
+    "author": "James Joyce",
+    "description": "The autobiographical story of Joyce’s youth in Ireland and his escaping the country’s conformity and mediocrity to blossom as a writer on the continent.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "4217.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/james-joyce/a-portrait-of-the-artist-as-a-young-man",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "4217"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man",
+    "year": 1916
+  },
+  "71865": {
+    "title": "Mrs. Dalloway",
+    "author": "Virginia Woolf",
+    "description": "As Clarissa Dalloway walks through London on a glorious June day, her movements bring together a cast of friends and strangers, each in turn weighing matters of mind and heart.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/virginia-woolf/mrs-dalloway",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Mrs_Dalloway",
+    "year": 1925
+  },
+  "145": {
+    "title": "Middlemarch",
+    "author": "George Eliot",
+    "description": "In the neighborhood of a rural English town in the 1830s, several men and women struggle with love, marriage and fortune.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "145.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/george-eliot/middlemarch",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "145"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Middlemarch",
+    "year": 1872
+  },
+  "550": {
+    "title": "Silas Marner",
+    "author": "George Eliot",
+    "description": "A miserly weaver’s isolated life is transformed by the theft of his precious money and the sudden appearance of an abandoned infant, whom he adopts and raises.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/george-eliot/silas-marner",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "550"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Silas_Marner",
+    "year": 1861
+  },
+  "6688": {
+    "title": "The Mill on the Floss",
+    "author": "George Eliot",
+    "description": "The lives of two young people are thrown into disarray when their father, the owner of a mill, is bankrupted by an unwise legal dispute.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "6688.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/george-eliot/the-mill-on-the-floss",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "6688"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Mill_on_the_Floss",
+    "year": 1860
+  },
+  "45": {
+    "title": "Anne of Green Gables",
+    "author": "L. M. Montgomery",
+    "description": "A coming-of-age story of a young girl growing up on a farm on Prince Edward Island.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "45.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-green-gables",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "45"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Anne_of_Green_Gables",
+    "year": 1908
+  },
+  "113": {
+    "title": "The Secret Garden",
+    "author": "Frances Hodgson Burnett",
+    "description": "A young girl is moved to the English countryside where she starts restoring a neglected garden, and uncovers secrets in the process.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "113.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/frances-hodgson-burnett/the-secret-garden",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "17396"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Secret_Garden",
+    "year": 1911
+  },
+  "146": {
+    "title": "A Little Princess",
+    "author": "Frances Hodgson Burnett",
+    "description": "A young girl discovers a life of unexpected challenges when she goes to live at a London boarding school.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "146.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/frances-hodgson-burnett/a-little-princess",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "37332"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Little_Princess",
+    "year": 1905
+  },
+  "236": {
+    "title": "The Jungle Book",
+    "author": "Rudyard Kipling",
+    "description": "Seven fable-like tales about jungle animals in India and the humans who live on the edges of their realm.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "236.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/rudyard-kipling/the-jungle-book",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "35997"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Jungle_Book",
+    "year": 1894
+  },
+  "2226": {
+    "title": "Kim",
+    "author": "Rudyard Kipling",
+    "description": "An orphaned street-urchin follows a holy man across India during the time of the British Raj, eventually gaining an education and becoming a recruit to the Great Game of espionage against the Russians.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "2226.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/rudyard-kipling/kim",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2226"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Kim_(novel)",
+    "year": 1901
+  },
+  "74": {
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "description": "A young boy growing up in Missouri gets into all sorts of trouble and, with his friend, stumbles on a treasure.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "74.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-tom-sawyer",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "74"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer",
+    "year": 1876
+  },
+  "86": {
+    "title": "A Connecticut Yankee in King Arthur’s Court",
+    "author": "Mark Twain",
+    "description": "An engineer from 19th-century Connecticut is sent back in time to King Arthur’s medieval England.",
+    "categories": [
+      "Fantasy",
+      "Classics"
+    ],
+    "cover": "86.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/mark-twain/a-connecticut-yankee-in-king-arthurs-court",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "86"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Connecticut_Yankee_in_King_Arthur%27s_Court",
+    "year": 1889
+  },
+  "863": {
+    "title": "The Mysterious Affair at Styles",
+    "author": "Agatha Christie",
+    "description": "A fastidious Belgian detective solves the mystery of a murder in an English country manor.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "863.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/agatha-christie/the-mysterious-affair-at-styles",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "863"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Mysterious_Affair_at_Styles",
+    "year": 1920
+  },
+  "1155": {
+    "title": "The Secret Adversary",
+    "author": "Agatha Christie",
+    "description": "Tommy and Tuppence try to solve a mystery, only to find themselves embroiled in schemes of murder, millionaires, and diplomats.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "1155.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/agatha-christie/the-secret-adversary",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1155"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Secret_Adversary",
+    "year": 1922
+  },
+  "69087": {
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "description": "A legendary Belgian detective comes out of retirement to investigate a friend’s murder.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "69087.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/agatha-christie/the-murder-of-roger-ackroyd",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Murder_of_Roger_Ackroyd",
+    "year": 1926
+  },
+  "58866": {
+    "title": "The Murder on the Links",
+    "author": "Agatha Christie",
+    "description": "A famous Belgian detective and his sidekick are summoned to France to investigate the mysterious murder of a rich businessman.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "58866.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/agatha-christie/the-murder-on-the-links",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Murder_on_the_Links",
+    "year": 1923
+  },
+  "805": {
+    "title": "This Side of Paradise",
+    "author": "F. Scott Fitzgerald",
+    "description": "A young man comes of age during America’s Jazz Age.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/this-side-of-paradise",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "805"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/This_Side_of_Paradise",
+    "year": 1920
+  },
+  "9830": {
+    "title": "The Beautiful and Damned",
+    "author": "F. Scott Fitzgerald",
+    "description": "The marriage between a down-and-out aesthete and a self-indulgent flapper begins to crumble against the backdrop of World War I and America’s Jazz Age.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-beautiful-and-damned",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "9830"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Beautiful_and_Damned",
+    "year": 1922
+  },
+  "67138": {
+    "title": "The Sun Also Rises",
+    "author": "Ernest Hemingway",
+    "description": "An American expatriate socializes in Paris and Spain as one of the Lost Generation.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/ernest-hemingway/the-sun-also-rises",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Sun_Also_Rises",
+    "year": 1926
+  },
+  "75201": {
+    "title": "A Farewell to Arms",
+    "author": "Ernest Hemingway",
+    "description": "An ambulance lieutenant and a field nurse have an affair during World War I.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "75201.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/ernest-hemingway/a-farewell-to-arms",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Farewell_to_Arms",
+    "year": 1929
+  },
+  "110": {
+    "title": "Tess of the d’Urbervilles",
+    "author": "Thomas Hardy",
+    "description": "A young woman of poor and uneducated parents is driven by guilt to try to redeem her family’s fortunes.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "110.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/thomas-hardy/tess-of-the-durbervilles",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "110"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Tess_of_the_d%27Urbervilles",
+    "year": 1891
+  },
+  "107": {
+    "title": "Far from the Madding Crowd",
+    "author": "Thomas Hardy",
+    "description": "A young shepherd falls in love with a young, seemingly independent and strong-willed lady farmer.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/thomas-hardy/far-from-the-madding-crowd",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "107"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd",
+    "year": 1874
+  },
+  "153": {
+    "title": "Jude the Obscure",
+    "author": "Thomas Hardy",
+    "description": "A promising young man’s life is marred by failure, tragedy, and loss.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/thomas-hardy/jude-the-obscure",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "153"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Jude_the_Obscure",
+    "year": 1895
+  },
+  "541": {
+    "title": "The Age of Innocence",
+    "author": "Edith Wharton",
+    "description": "Upper-class New York gentleman Newland Archer is set to wed May Welland in a picture-perfect union, until the bride’s disgraced cousin returns from overseas and threatens to draw his love away.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "541.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/edith-wharton/the-age-of-innocence",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "541"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Age_of_Innocence",
+    "year": 1920
+  },
+  "284": {
+    "title": "The House of Mirth",
+    "author": "Edith Wharton",
+    "description": "A New York socialite struggles to maintain a place among her wealthy friends in the face of her own diminished finances and fading youth.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/edith-wharton/the-house-of-mirth",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "284"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_House_of_Mirth",
+    "year": 1905
+  },
+  "4517": {
+    "title": "Ethan Frome",
+    "author": "Edith Wharton",
+    "description": "A young man living a joyless life trapped in a loveless marriage gets a taste of true passion.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "4517.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/edith-wharton/ethan-frome",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "4517"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Ethan_Frome",
+    "year": 1911
+  },
+  "62": {
+    "title": "A Princess of Mars",
+    "author": "Edgar Rice Burroughs",
+    "description": "An adventurer finds himself battling alien civilizations on the strange surface of Mars.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "62.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-princess-of-mars",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "62"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Princess_of_Mars",
+    "year": 1912
+  },
+  "78": {
+    "title": "Tarzan of the Apes",
+    "author": "Edgar Rice Burroughs",
+    "description": "An orphan is raised by apes in Africa and goes on various adventures.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "78.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/tarzan-of-the-apes",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "78"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Tarzan_of_the_Apes",
+    "year": 1912
+  },
+  "64": {
+    "title": "The Gods of Mars",
+    "author": "Edgar Rice Burroughs",
+    "description": "John Carter returns to Mars to try and determine the fate of his lost love Dejah Thoris.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "64.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-gods-of-mars",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "64"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Gods_of_Mars",
+    "year": 1913
+  },
+  "2680": {
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "description": "The personal diary of the Roman Emperor, in which he lays out his thoughts and philosophical musings on the Stoic philosophy and way of life.",
+    "categories": [
+      "Philosophy",
+      "Classics"
+    ],
+    "cover": "2680.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "George Long"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Meditations"
+  },
+  "34901": {
+    "title": "On Liberty",
+    "author": "John Stuart Mill",
+    "description": "Mill’s famous essay that applies a utilitarian ethical system to systems of government.",
+    "categories": [
+      "Philosophy",
+      "Classics"
+    ],
+    "cover": "34901.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/john-stuart-mill/on-liberty",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "34901"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/On_Liberty",
+    "year": 1859
+  },
+  "205": {
+    "title": "Walden",
+    "author": "Henry David Thoreau",
+    "description": "Thoreau’s report on his social experiment of solitude, simplicity, and self-reliance.",
+    "categories": [
+      "Philosophy",
+      "Classics"
+    ],
+    "cover": "205.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/henry-david-thoreau/walden",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "205"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Walden",
+    "year": 1854
+  },
+  "20203": {
+    "title": "The Autobiography of Benjamin Franklin",
+    "author": "Benjamin Franklin",
+    "description": "Benjamin Franklin writes about his youth, adventures, and achievements.",
+    "categories": [
+      "Biography",
+      "Classics"
+    ],
+    "cover": "20203.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin",
+      "language": "English",
+      "label": "Edited by Frank Woodworth Pine",
+      "based_on": [
+        "20203"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Autobiography_of_Benjamin_Franklin",
+    "year": 1791
+  },
+  "23": {
+    "title": "Narrative of the Life of Frederick Douglass",
+    "author": "Frederick Douglass",
+    "description": "Frederick Douglass describes his youth as a slave in Maryland and his desire to be a free man.",
+    "categories": [
+      "Biography",
+      "Classics"
+    ],
+    "cover": "23.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/frederick-douglass/narrative-of-the-life-of-frederick-douglass",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "23"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Narrative_of_the_Life_of_Frederick_Douglass",
+    "year": 1845
+  },
+  "408": {
+    "title": "The Souls of Black Folk",
+    "author": "W. E. B. Du Bois",
+    "description": "A seminal collection of essays on the African-American experience.",
+    "categories": [
+      "History",
+      "Classics"
+    ],
+    "cover": "408.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/w-e-b-du-bois/the-souls-of-black-folk",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "408"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Souls_of_Black_Folk",
+    "year": 1903
+  },
+  "3420": {
+    "title": "A Vindication of the Rights of Woman",
+    "author": "Mary Wollstonecraft",
+    "description": "Wollstonecraft argues for equal treatment of women in society, especially in matters of education.",
+    "categories": [
+      "Philosophy",
+      "Classics"
+    ],
+    "cover": "3420.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/mary-wollstonecraft/a-vindication-of-the-rights-of-woman",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "3420"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Vindication_of_the_Rights_of_Woman",
+    "year": 1792
+  },
+  "3300": {
+    "title": "The Wealth of Nations",
+    "author": "Adam Smith",
+    "description": "Adam Smith lays the foundation of classical economics.",
+    "categories": [
+      "Business",
+      "Classics"
+    ],
+    "cover": "3300.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations",
+      "language": "English",
+      "label": "Edited by Edwin Cannan"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations",
+    "year": 1776
+  },
+  "132": {
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "description": "An ancient Chinese classic discussing the art of war.",
+    "categories": [
+      "History",
+      "Classics"
+    ],
+    "cover": "132.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/sun-tzu/the-art-of-war/lionel-giles",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Lionel Giles",
+      "based_on": [
+        "132"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Art_of_War"
+  },
+  "25344": {
+    "title": "The Scarlet Letter",
+    "author": "Nathaniel Hawthorne",
+    "description": "A woman in the Puritan Massachusetts Bay Colony is forced to wear the shame of her sin embroidered on her clothes.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "25344.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-scarlet-letter",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "25344"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Scarlet_Letter",
+    "year": 1850
+  },
+  "844": {
+    "title": "The Importance of Being Earnest",
+    "author": "Oscar Wilde",
+    "description": "A comedy skewering Victorian high society.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "844.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/oscar-wilde/the-importance-of-being-earnest",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "844"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest",
+    "year": 1895
+  },
+  "201": {
+    "title": "Flatland",
+    "author": "Edwin A. Abbott",
+    "description": "A square is pulled out of his reality by a sphere, and shown the meaning of three dimensions.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "201.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/edwin-a-abbott/flatland",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "201"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Flatland",
+    "year": 1884
+  },
+  "289": {
+    "title": "The Wind in the Willows",
+    "author": "Kenneth Grahame",
+    "description": "Four animals adventure through the bucolic English countryside.",
+    "categories": [
+      "Fantasy",
+      "Classics"
+    ],
+    "cover": "289.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/kenneth-grahame/the-wind-in-the-willows",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "27805"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Wind_in_the_Willows",
+    "year": 1908
+  },
+  "55": {
+    "title": "The Wonderful Wizard of Oz",
+    "author": "L. Frank Baum",
+    "description": "The adventures of a young farm girl named Dorothy in the magical Land of Oz, after she and her pet dog Toto are swept away from their Kansas home by a cyclone.",
+    "categories": [
+      "Fantasy",
+      "Classics"
+    ],
+    "cover": "55.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "55"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Wonderful_Wizard_of_Oz",
+    "year": 1900
+  },
+  "16": {
+    "title": "Peter and Wendy",
+    "author": "J. M. Barrie",
+    "description": "A mischievous and cocky young boy, Peter Pan, takes Wendy and her brothers on adventures on a fantasy island consisting of mermaids, pirates, Native Americans, and fairies.",
+    "categories": [
+      "Fantasy",
+      "Classics"
+    ],
+    "cover": "16.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/j-m-barrie/peter-and-wendy",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "26654"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Peter_Pan_(play_and_novel)",
+    "year": 1911
+  },
+  "829": {
+    "title": "Gulliver’s Travels",
+    "author": "Jonathan Swift",
+    "description": "An Englishman travels to fictional islands where he meets tiny people, giants, magicians and talking horses.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "829.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "829"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels",
+    "year": 1726
+  },
+  "1257": {
+    "title": "The Three Musketeers",
+    "author": "Alexandre Dumas",
+    "description": "A young Gascon moves to Paris to join the King’s Musketeers where he starts to investigate the kidnapping of his landlord’s wife.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "1257.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/alexandre-dumas/the-three-musketeers/william-robson",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "William Robson",
+      "based_on": [
+        "1257"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Three_Musketeers",
+    "year": 1844
+  },
+  "2600": {
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "description": "The story of five families in Russia during the Napoleonic Wars.",
+    "categories": [
+      "History",
+      "Classics"
+    ],
+    "cover": "2600.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/leo-tolstoy/war-and-peace/louise-maude_aylmer-maude",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Louise Maude, Aylmer Maude",
+      "based_on": [
+        "2600"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/War_and_Peace",
+    "year": 1869
+  },
+  "1399": {
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "description": "A socialite starts an affair with a cavalry officer, against a backdrop of wealthy family life in Imperialist Russia.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "1399.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/leo-tolstoy/anna-karenina/constance-garnett",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Constance Garnett",
+      "based_on": [
+        "1399"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Anna_Karenina",
+    "year": 1878
+  },
+  "28054": {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "description": "A dispute over inheritance between father and son escalates into a family feud.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "28054.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/fyodor-dostoevsky/the-brothers-karamazov/constance-garnett",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Constance Garnett",
+      "based_on": [
+        "28054"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Brothers_Karamazov",
+    "year": 1880
+  },
+  "600": {
+    "title": "Notes from Underground",
+    "author": "Fyodor Dostoevsky",
+    "description": "A man living alone in St. Petersburg writes memoirs describing his alienation from modern society.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "600.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/fyodor-dostoevsky/notes-from-underground/constance-garnett",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Constance Garnett",
+      "based_on": [
+        "600"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Notes_from_Underground",
+    "year": 1864
+  },
+  "135": {
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "description": "An escaped convict steals two candlesticks and uses the proceeds to redeem himself and become an honest man.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "135.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/victor-hugo/les-miserables/isabel-f-hapgood",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Isabel F. Hapgood",
+      "based_on": [
+        "135"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables",
+    "year": 1862
+  },
+  "1727": {
+    "title": "The Odyssey",
+    "author": "Homer",
+    "description": "An epic poem following a Greek hero trying to return home after the Trojan war.",
+    "categories": [
+      "Poetry",
+      "Classics"
+    ],
+    "cover": "1727.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/homer/the-odyssey/william-cullen-bryant",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "William Cullen Bryant"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Odyssey"
+  },
+  "6130": {
+    "title": "The Iliad",
+    "author": "Homer",
+    "description": "The epic poem which follows a Greek warrior who refuses to give up his prize of war.",
+    "categories": [
+      "Poetry",
+      "Classics"
+    ],
+    "cover": "6130.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "William Cullen Bryant"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Iliad"
+  },
+  "43": {
+    "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+    "author": "Robert Louis Stevenson",
+    "description": "A London lawyer investigates the relationship between a brilliant scientist and a misshapen misanthrope.",
+    "categories": [
+      "Horror",
+      "Classics"
+    ],
+    "cover": "43.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "43"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde",
+    "year": 1886
+  },
+  "76": {
+    "title": "The Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "description": "The adventures of a young boy and his friend, an escaped slave, on the Mississippi river in the Antebellum South.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "76.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-huckleberry-finn",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "76"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn",
+    "year": 1884
+  },
+  "521": {
+    "title": "The Life and Adventures of Robinson Crusoe",
+    "author": "Daniel Defoe",
+    "description": "Shipwrecked on a remote tropical island, a resourceful Englishman manages to survive alone for many years.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "521.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/daniel-defoe/the-life-and-adventures-of-robinson-crusoe",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "521"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Robinson_Crusoe",
+    "year": 1719
+  },
+  "1184": {
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "description": "A man seeks revenge for having been falsely imprisoned years earlier.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "1184.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo/chapman-and-hall",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Chapman and Hall",
+      "based_on": [
+        "1184"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Count_of_Monte_Cristo",
+    "year": 1844
+  },
+  "1524": {
+    "title": "Hamlet",
+    "author": "William Shakespeare",
+    "description": "The ghost of the King of Denmark tells his son, Hamlet, to avenge his death.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "1524.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/hamlet",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Hamlet",
+    "year": 1603
+  },
+  "1513": {
+    "title": "Romeo and Juliet",
+    "author": "William Shakespeare",
+    "description": "The children of two opposing houses fall in love.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "1513.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/romeo-and-juliet",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Romeo_and_Juliet",
+    "year": 1597
+  },
+  "1533": {
+    "title": "Macbeth",
+    "author": "William Shakespeare",
+    "description": "An ambitious general murders the King of Scotland and takes the throne for himself—and then he must deal with the consequences.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "1533.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/macbeth",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Macbeth",
+    "year": 1623
+  },
+  "1514": {
+    "title": "A Midsummer Night’s Dream",
+    "author": "William Shakespeare",
+    "description": "This comedy follows four lovers and a thespian who become bewitched by fairies.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "1514.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/a-midsummer-nights-dream",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1514"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream",
+    "year": 1600
+  },
+  "1531": {
+    "title": "Othello",
+    "author": "William Shakespeare",
+    "description": "Jealousy destroys the marriage between an older black man and a younger white woman in 1500s Venice.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "1531.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/othello",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Othello",
+    "year": 1622
+  },
+  "1532": {
+    "title": "King Lear",
+    "author": "William Shakespeare",
+    "description": "An aging king divides his kingdom between his two eldest daughters, slighting the third, and comes to bitterly regret his decision.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "1532.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/king-lear",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/King_Lear",
+    "year": 1608
+  },
+  "1540": {
+    "title": "The Tempest",
+    "author": "William Shakespeare",
+    "description": "A magic-induced tempest shipwrecks the king of Naples and his crew on an island inhabited by the usurped duke of Milan.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "1540.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/the-tempest",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Tempest",
+    "year": 1623
+  },
+  "1522": {
+    "title": "Julius Caesar",
+    "author": "William Shakespeare",
+    "description": "A play portraying the assassination of Julius Caesar.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "1522.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-shakespeare/julius-caesar",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar_(play)",
+    "year": 1623
+  },
+  "1004": {
+    "title": "The Divine Comedy",
+    "author": "Dante Alighieri",
+    "description": "Dante journeys through Hell, Purgatory, and Heaven in order to receive salvation and to find divine love.",
+    "categories": [
+      "Poetry",
+      "Classics"
+    ],
+    "cover": "1004.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Henry Wadsworth Longfellow",
+      "based_on": [
+        "1004"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Divine_Comedy",
+    "year": 1321
+  },
+  "103": {
+    "title": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "description": "On a bet, an eccentric Victorian gentleman races to circumnavigate the globe.",
+    "categories": [
+      "Adventure",
+      "Classics"
+    ],
+    "cover": "103.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jules-verne/around-the-world-in-eighty-days/george-makepeace-towle",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "George Makepeace Towle",
+      "based_on": [
+        "103"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Around_the_World_in_Eighty_Days",
+    "year": 1873
+  },
+  "18857": {
+    "title": "Journey to the Center of the Earth",
+    "author": "Jules Verne",
+    "description": "Prompted by a mysterious Icelandic manuscript, a professor and his nephew, with the aid of a local guide, adventure to the center of the earth through the crater of a dormant volcano.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "cover": "18857.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jules-verne/journey-to-the-center-of-the-earth/f-a-malleson",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "F. A. Malleson",
+      "based_on": [
+        "3748"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Journey_to_the_Centre_of_the_Earth",
+    "year": 1864
+  },
+  "1232": {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "description": "The classic treatise on how to tyrannize one’s subjects.",
+    "categories": [
+      "Philosophy",
+      "Classics"
+    ],
+    "cover": "1232.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "W. K. Marriott",
+      "based_on": [
+        "1232"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Prince",
+    "year": 1532
+  },
+  "4363": {
+    "title": "Beyond Good and Evil",
+    "author": "Friedrich Nietzsche",
+    "description": "Nietzsche’s philosophical treatise on the ambiguity of traditional morality.",
+    "categories": [
+      "Philosophy",
+      "Classics"
+    ],
+    "cover": "4363.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/friedrich-nietzsche/beyond-good-and-evil/helen-zimmern",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Helen Zimmern, Leonard A. Magnus",
+      "based_on": [
+        "4363"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Beyond_Good_and_Evil",
+    "year": 1886
+  },
+  "1998": {
+    "title": "Thus Spake Zarathustra",
+    "author": "Friedrich Nietzsche",
+    "description": "After ten years spent in solitude, Zarathustra goes back amongst men to share his accumulated wisdom and prepare humanity for the Overman.",
+    "categories": [
+      "Philosophy",
+      "Classics"
+    ],
+    "cover": "1998.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/friedrich-nietzsche/thus-spake-zarathustra/thomas-common",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Thomas Common",
+      "based_on": [
+        "1998"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Thus_Spoke_Zarathustra",
+    "year": 1885
+  },
+  "2376": {
+    "title": "Up from Slavery",
+    "author": "Booker T. Washington",
+    "description": "The autobiography of Booker T. Washington, former slave and founder of the Tuskegee Institute.",
+    "categories": [
+      "Biography",
+      "Classics"
+    ],
+    "cover": "2376.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/booker-t-washington/up-from-slavery",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2376"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Up_from_Slavery",
+    "year": 1901
+  },
+  "1325": {
+    "title": "Twenty Years at Hull House",
+    "author": "Jane Addams",
+    "description": "Jane Addams’ autobiographical account of the founding and operation of Hull House, one of America’s most famous settlement homes.",
+    "categories": [
+      "Biography",
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1325"
+      ]
+    },
+    "year": 1910
+  },
+  "2397": {
+    "title": "The Story of My Life",
+    "author": "Helen Keller",
+    "description": "Helen Keller writes about her experiences as a deafblind child learning to communicate.",
+    "categories": [
+      "Biography",
+      "Classics"
+    ],
+    "cover": "2397.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/helen-keller/the-story-of-my-life",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2397"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Story_of_My_Life_(biography)",
+    "year": 1903
+  },
+  "47": {
+    "title": "Anne of Avonlea",
+    "author": "L. M. Montgomery",
+    "description": "A young woman enters adulthood as she works as a schoolteacher in a country village.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "47.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-avonlea",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Anne_of_Avonlea",
+    "year": 1909
+  },
+  "51": {
+    "title": "Anne of the Island",
+    "author": "L. M. Montgomery",
+    "description": "A young woman learns life lessons while away at college and during visits back home.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "51.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-the-island",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Anne_of_the_Island",
+    "year": 1915
+  },
+  "61236": {
+    "title": "Emily of New Moon",
+    "author": "L. M. Montgomery",
+    "description": "A budding poetess and orphan goes to live with her estranged aunts.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/l-m-montgomery/emily-of-new-moon",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "61236"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Emily_of_New_Moon",
+    "year": 1923
+  },
+  "242": {
+    "title": "My Ántonia",
+    "author": "Willa Cather",
+    "description": "Orphaned boy Jim meets Ántonia, the daughter of a Czech family who has immigrated to Nebraska.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "242.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/willa-cather/my-antonia",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "242"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/My_%C3%81ntonia",
+    "year": 1918
+  },
+  "24": {
+    "title": "O Pioneers!",
+    "author": "Willa Cather",
+    "description": "A Swedish-American immigrant family builds a farm and community on the Nebraska prairie.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/willa-cather/o-pioneers",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "24"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/O_Pioneers!",
+    "year": 1913
+  },
+  "545": {
+    "title": "At the Earth’s Core",
+    "author": "Edgar Rice Burroughs",
+    "description": "Two explorers burrow deep into the planet’s crust and emerge in a savage land inside a hollow Earth, where they have many adventures.",
+    "categories": [
+      "Science Fiction",
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/edgar-rice-burroughs/at-the-earths-core",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "123"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/At_the_Earth%27s_Core_(novel)",
+    "year": 1914
+  },
+  "2641": {
+    "title": "A Room With a View",
+    "author": "E. M. Forster",
+    "description": "A young English woman falls in love while on tour in Italy.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "2641.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/e-m-forster/a-room-with-a-view",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2641"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Room_with_a_View",
+    "year": 1908
+  },
+  "2946": {
+    "title": "Howards End",
+    "author": "E. M. Forster",
+    "description": "The lives of three families of different classes intertwine in Edwardian England.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/e-m-forster/howards-end",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2946"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Howards_End",
+    "year": 1910
+  },
+  "61221": {
+    "title": "A Passage to India",
+    "author": "E. M. Forster",
+    "description": "A suspected assault brings racial tensions to a boil in British Raj India.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/e-m-forster/a-passage-to-india",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "61221"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Passage_to_India",
+    "year": 1924
+  },
+  "155": {
+    "title": "The Moonstone",
+    "author": "Wilkie Collins",
+    "description": "When a fabulous gem mysteriously goes missing, suspicion abounds and a hunt begins for the guilty party.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "155.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/wilkie-collins/the-moonstone",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "155"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Moonstone",
+    "year": 1868
+  },
+  "583": {
+    "title": "The Woman in White",
+    "author": "Wilkie Collins",
+    "description": "A young drawing teacher falls in love with his aristocratic pupil, who falls victim to a devious plot to acquire her considerable fortune.",
+    "categories": [
+      "Mystery",
+      "Classics"
+    ],
+    "cover": "583.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/wilkie-collins/the-woman-in-white",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "583"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Woman_in_White_(novel)",
+    "year": 1860
+  },
+  "175": {
+    "title": "The Phantom of the Opera",
+    "author": "Gaston Leroux",
+    "description": "A mysterious presence terrorizes the Paris Opera.",
+    "categories": [
+      "Horror",
+      "Classics"
+    ],
+    "cover": "175.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/gaston-leroux/the-phantom-of-the-opera/alexander-teixeira-de-mattos",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Alexander Teixeira de Mattos",
+      "based_on": [
+        "175"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(novel)",
+    "year": 1910
+  },
+  "67979": {
+    "title": "The Blue Castle",
+    "author": "L. M. Montgomery",
+    "description": "A young woman throws off the constraints of her dreary existence when she learns she has one year left to live.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "67979.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/l-m-montgomery/the-blue-castle",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "67979"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Blue_Castle",
+    "year": 1926
+  },
+  "16389": {
+    "title": "The Enchanted April",
+    "author": "Elizabeth von Arnim",
+    "description": "Four women spend a month-long holiday at a medieval Italian castle, where they find themselves renewed and transformed by the beauty around them.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "16389.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/elizabeth-von-arnim/the-enchanted-april",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "16389"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Enchanted_April",
+    "year": 1922
+  },
+  "1327": {
+    "title": "Elizabeth and Her German Garden",
+    "author": "Elizabeth von Arnim",
+    "description": "The English wife of a German aristocrat recounts, through a series of diary entries, a year spent revitalizing the neglected garden of their estate.",
+    "categories": [
+      "Classics"
+    ],
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/elizabeth-von-arnim/elizabeth-and-her-german-garden",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "1327"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_and_Her_German_Garden",
+    "year": 1898
+  },
+  "394": {
+    "title": "Cranford",
+    "author": "Elizabeth Gaskell",
+    "description": "A series of sketches about small town life in a changing mid-Victorian England.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "394.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/elizabeth-gaskell/cranford",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "394"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Cranford_%28novel%29",
+    "year": 1853
+  },
+  "4276": {
+    "title": "North and South",
+    "author": "Elizabeth Gaskell",
+    "description": "A young woman faces grave personal challenges when her family moves from a rural parish in the New Forest to the industrial North of England.",
+    "categories": [
+      "Romance",
+      "Classics"
+    ],
+    "cover": "4276.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/elizabeth-gaskell/north-and-south",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "4276"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/North_and_South_(Gaskell_novel)",
+    "year": 1855
+  },
+  "16328": {
+    "title": "Beowulf",
+    "author": "Anonymous",
+    "description": "A hero is hired to kill a monster that has been plaguing the land.",
+    "categories": [
+      "Poetry",
+      "Classics"
+    ],
+    "cover": "16328.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/anonymous/beowulf/john-lesslie-hall",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "John Lesslie Hall",
+      "based_on": [
+        "16328"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Beowulf"
+  },
+  "6593": {
+    "title": "The History of Tom Jones, a Foundling",
+    "author": "Henry Fielding",
+    "description": "The adventures of an illegitimate young man and his pursuit of romance.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "6593.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/henry-fielding/the-history-of-tom-jones-a-foundling",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "6593"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_History_of_Tom_Jones,_a_Foundling",
+    "year": 1749
+  },
+  "2542": {
+    "title": "A Doll’s House",
+    "author": "Henrik Ibsen",
+    "description": "In 1870s Norway, a woman struggles to be herself within the confines of marriage and society.",
+    "categories": [
+      "Drama",
+      "Classics"
+    ],
+    "cover": "2542.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/henrik-ibsen/a-dolls-house/r-farquharson-sharp",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "R. Farquharson Sharp",
+      "based_on": [
+        "2542"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Doll%27s_House",
+    "year": 1879
+  },
+  "8492": {
+    "title": "The King in Yellow",
+    "author": "Robert W. Chambers",
+    "description": "Ten short stories of madness, hauntings, romance, and art.",
+    "categories": [
+      "Horror",
+      "Classics"
+    ],
+    "cover": "8492.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/robert-w-chambers/the-king-in-yellow",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "8492"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_King_in_Yellow",
+    "year": 1895
+  },
+  "3207": {
+    "title": "Leviathan",
+    "author": "Thomas Hobbes",
+    "description": "Hobbes explores a vision of the ideal state, in which people cede certain freedoms to a sovereign power in exchange for security and stability.",
+    "categories": [
+      "Philosophy",
+      "Classics"
+    ],
+    "cover": "3207.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/thomas-hobbes/leviathan",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Leviathan",
+    "year": 1651
+  },
+  "15399": {
+    "title": "The Interesting Narrative of the Life of Olaudah Equiano",
+    "author": "Olaudah Equiano",
+    "description": "An autobiography of an ex-slave in the mid 1700s.",
+    "categories": [
+      "Biography",
+      "Classics"
+    ],
+    "cover": "15399.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/olaudah-equiano/the-interesting-narrative-of-the-life-of-olaudah-equiano",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "15399"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Interesting_Narrative_of_the_Life_of_Olaudah_Equiano",
+    "year": 1789
+  },
+  "45502": {
+    "title": "How the Other Half Lives",
+    "author": "Jacob Riis",
+    "description": "A social reformer documents the living conditions of the poor in the tenements of New York City.",
+    "categories": [
+      "History",
+      "Classics"
+    ],
+    "cover": "45502.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/jacob-riis/how-the-other-half-lives",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "45502"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/How_the_Other_Half_Lives",
+    "year": 1890
+  },
+  "165": {
+    "title": "McTeague",
+    "author": "Frank Norris",
+    "description": "A San Francisco dentist and his wife descend into avarice, obsession, and violence.",
+    "categories": [
+      "Classics"
+    ],
+    "cover": "165.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/frank-norris/mcteague",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "165"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/McTeague",
+    "year": 1899
+  },
+  "209": {
+    "title": "The Turn of the Screw",
+    "author": "Henry James",
+    "description": "A governess moves in to a haunted manor.",
+    "categories": [
+      "Horror",
+      "Classics"
+    ],
+    "cover": "209.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "209"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Turn_of_the_Screw",
+    "year": 1898
+  },
+  "26": {
+    "title": "Paradise Lost",
+    "author": "John Milton",
+    "description": "A dramatic imagining in blank verse of the rebellion of Satan against God, Satan’s overthrow, and the Fall of Man.",
+    "categories": [
+      "Poetry",
+      "Classics"
+    ],
+    "cover": "26.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/john-milton/paradise-lost",
+      "language": "English",
+      "label": "Edited EPUB"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Paradise_Lost",
+    "year": 1667
+  },
+  "1228": {
+    "title": "The Origin of Species",
+    "author": "Charles Darwin",
+    "description": "A distinguished amateur scientist lays out the evidence for the origin of species by means of natural selection.",
+    "categories": [
+      "Science",
+      "Classics"
+    ],
+    "cover": "1228.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "2009"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+    "year": 1859
+  },
+  "944": {
+    "title": "The Voyage of the Beagle",
+    "author": "Charles Darwin",
+    "description": "Darwin’s personal account of his 1831 voyage around the world investigating the geology, botany, and zoology of various lands.",
+    "categories": [
+      "Science",
+      "Classics"
+    ],
+    "cover": "944.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/charles-darwin/the-voyage-of-the-beagle",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "944"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Voyage_of_the_Beagle",
+    "year": 1839
+  },
+  "15776": {
+    "title": "The Economic Consequences of the Peace",
+    "author": "John Maynard Keynes",
+    "description": "Keynes presents a first-hand account of the 1919 Paris Peace Conference and an analysis of the resulting Versailles treaty.",
+    "categories": [
+      "Business",
+      "Classics"
+    ],
+    "cover": "15776.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/john-maynard-keynes/the-economic-consequences-of-the-peace",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "15776"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Economic_Consequences_of_the_Peace",
+    "year": 1919
+  },
+  "833": {
+    "title": "The Theory of the Leisure Class",
+    "author": "Thorstein Veblen",
+    "description": "Veblen outlines his theory of social stratification in an industrialized society, the paradoxical elevation of the leisure class, and conspicuous consumption.",
+    "categories": [
+      "Business",
+      "Classics"
+    ],
+    "cover": "833.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "833"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Theory_of_the_Leisure_Class",
+    "year": 1899
+  },
+  "61": {
+    "title": "The Communist Manifesto",
+    "author": "Karl Marx, Friedrich Engels",
+    "description": "Karl Marx and Friedrich Engels’ classic analysis of modern industrial society and call for Working Class revolution.",
+    "categories": [
+      "Politics",
+      "Classics"
+    ],
+    "cover": "61.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/karl-marx_friedrich-engels/the-communist-manifesto/samuel-moore",
+      "language": "English",
+      "label": "Edited EPUB",
+      "translator": "Samuel Moore",
+      "based_on": [
+        "31193"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Communist_Manifesto",
+    "year": 1848
+  },
+  "621": {
+    "title": "The Varieties of Religious Experience",
+    "author": "William James",
+    "description": "A philospher and psychologist surveys direct religious experiences, including healthy-mindedness, saintliness, conversion and mysticism.",
+    "categories": [
+      "Psychology",
+      "Classics"
+    ],
+    "cover": "621.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "621"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Varieties_of_Religious_Experience",
+    "year": 1902
+  },
+  "769": {
+    "title": "The Book of Tea",
+    "author": "Okakura Kakuzō",
+    "description": "The Book of Tea is a long essay exploring the relationship between teaism, taoism, and the aesthetics of Japanese culture.",
+    "categories": [
+      "Art",
+      "Classics"
+    ],
+    "cover": "769.webp",
+    "edition": {
+      "source": "Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/okakura-kakuzo/the-book-of-tea",
+      "language": "English",
+      "label": "Edited EPUB",
+      "based_on": [
+        "769"
+      ]
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Book_of_Tea",
+    "year": 1906
+  }
+}

@@ -1,0 +1,62 @@
+name: Publish the project page
+on:
+  workflow_dispatch:
+    inputs:
+      include_demo:
+        description: Offer a live copy of Library in addition to the download links
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the public release and download its assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f datasets/PUBLIC.md
+          test "$GITHUB_REF" = "refs/tags/v$(node -p 'require("./package.json").version')"
+          test "$(gh release view "$GITHUB_REF_NAME" --json isDraft --jq .isDraft)" = false
+          gh release download "$GITHUB_REF_NAME" -D release -p Library.html -p Library.zip -p SHA256SUMS
+      - name: Build the page with versioned links
+        env:
+          INCLUDE_DEMO: ${{ inputs.include_demo }}
+        run: |
+          npm ci --ignore-scripts
+          options=()
+          if [[ "$INCLUDE_DEMO" == true ]]; then options+=(--demo); fi
+          npm run site -- --published "$GITHUB_REPOSITORY" "${options[@]}"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app/dist/site
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4

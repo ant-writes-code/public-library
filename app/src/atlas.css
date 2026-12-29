@@ -1,0 +1,102 @@
+.atlas-regions, .atlas-directory label, .atlas-readout, .atlas-count, .atlas-list > :is(a,div) {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.atlas-regions { flex-wrap: wrap; gap: 8px; margin: 20px 0 24px; }
+.atlas-regions button {
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 560;
+  background: #fffefa;
+  color: var(--green);
+  border-radius: 24px;
+}
+.atlas-regions button:hover { border-color: var(--green); }
+.atlas-regions button[aria-pressed=true] { background: var(--green); border-color: var(--green); color: white; }
+.atlas i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.atlas-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 25%); gap: 26px; }
+.atlas-panel, .atlas-directory { height: clamp(370px, 38vw, 520px); }
+.atlas-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ebf2ed;
+  border-radius: 13px;
+  border: 1px solid #d3dfd7;
+  overflow: hidden;
+}
+.atlas-map { display: block; width: 100%; height: 100%; flex: 1; min-height: 0; }
+.atlas-map :is(path, circle) { vector-effect: non-scaling-stroke; stroke: #fffefa; stroke-width: .65; }
+.atlas-map .atlas-lines { fill: none; stroke: #95b9a480; stroke-width: .6; }
+.atlas-muted { fill: #c5d4cc; }
+.atlas-oceans {
+  font: italic 19px var(--serif);
+  text-anchor: middle;
+  letter-spacing: .13em;
+  fill: #587869;
+}
+.atlas-map a { fill: currentColor; }
+.atlas-map a:is(:hover,:focus-visible,.atlas-hot) { fill: #145747; outline: none; }
+.atlas-map a:is(:focus-visible,.atlas-hot) :is(path,circle) { stroke: #17392e; stroke-width: 1.2; }
+.atlas-map a:is(:focus-visible,.atlas-hot) circle { r: 3.5; }
+.atlas-readout {
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  min-height: 66px;
+  border-top: 1px solid #d3dfd7;
+  background: #f5f8f3;
+  color: var(--green);
+  font-size: 14px;
+  column-gap: 14px;
+}
+.atlas-readout strong { font: 560 22px var(--serif); letter-spacing: -.025em; }
+.atlas-directory { display: flex; flex-direction: column; }
+.atlas-directory label {
+  padding: 11px 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: var(--muted);
+  background: #fffefa;
+}
+.atlas-directory label:focus-within { border-color: var(--green); box-shadow: 0 0 0 3px #194d411b; }
+.atlas-directory input { min-width: 0; flex: 1; font-size: 15px; outline: none; color: var(--ink); }
+.atlas-count {
+  justify-content: space-between;
+  padding: 20px 32px 10px 6px;
+  font-size: 11px;
+  letter-spacing: .09em;
+  color: var(--green);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.atlas-list { overflow-y: auto; scrollbar-width: thin; border-top: 1px solid var(--border); }
+.atlas-list > :is(a,div) {
+  padding: 10px 6px;
+  font-size: 15px;
+  color: var(--ink);
+  border-bottom: 1px solid #e5e7df;
+}
+.atlas-list span + span { margin-left: auto; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
+.atlas-list small { display: block; color: var(--muted); }
+.atlas-list > div { color: var(--muted); }
+.atlas-list > a:focus-visible { outline-offset: -3px; }
+.atlas-list > a:is(.atlas-hot, :hover, :focus-visible) { background: #e7eee6; }
+.atlas-list p { padding: 15px 6px; line-height: 1.7; color: var(--muted); font-size: 14px; }
+.atlas-caption { margin-top: 12px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+@media (max-width: 940px) {
+  .atlas-body { gap: 15px; grid-template-columns: minmax(0, 1fr) 245px; }
+  .atlas-readout { padding: 12px; min-height: 84px; gap: 5px; }
+  .atlas-readout svg { display: none; }
+}
+@media (max-width: 780px) {
+  .atlas-regions { gap: 6px; margin: 14px 0; }
+  .atlas-regions button { font-size: 13px; padding: 7px 10px; gap: 5px; }
+  .atlas-body { grid-template-columns: minmax(0, 1fr); }
+  .atlas-panel { height: auto; }
+  .atlas-map { height: auto; aspect-ratio: 1.85; flex: none; }
+  .atlas-readout { min-height: 60px; font-size: 13px; }
+  .atlas-directory { height: 400px; }
+  .atlas-directory input { font-size: 16px; }
+}

@@ -1,0 +1,395 @@
+[
+  {
+    "slug": "cinema",
+    "title": "Before the green screen",
+    "mode": "Discover",
+    "subject": "Imagination",
+    "style": "tour",
+    "time": "evening",
+    "hero": "met-437654",
+    "description": "How did early filmmakers send a train to the Sun, land a spaceship in the Moon’s eye and bring a monster to life?",
+    "intro": "Today a filmmaker can put an actor on the Moon by replacing a green backdrop with a lunar landscape. Around 1900, directors had a different bag of tricks. See how much they could do just by choosing where to put the camera and when to stop it.",
+    "query": "Silent film",
+    "next": [
+      "moon",
+      "gothic-fiction",
+      "thinking"
+    ],
+    "pick": "ia-a-trip-to-the-moon-1902-tmdbid-775",
+    "chapters": [
+      {
+        "title": "Look for the cut",
+        "intro": "At a live show, your view depends on where you stand. A filmmaker can take you from the back row to the best seat in the house in a single cut. That’s the instant one shot gives way to another.",
+        "items": [
+          {
+            "id": "met-437654",
+            "note": "At a circus in Paris, musicians play outside to draw a crowd. The dark row of hats along the bottom of Seurat’s painting puts you right behind the spectators."
+          },
+          {
+            "id": "ia-a-trip-to-the-moon-1902-tmdbid-775",
+            "note": "French magician and filmmaker Georges Méliès shows a spaceship landing twice. First it hits the Moon in the eye. Then you’re on the surface, watching the same ship come down. See if you can spot the cut."
+          }
+        ]
+      },
+      {
+        "title": "Two improbable journeys",
+        "intro": "A cut can also carry you from one place to another. In these two silent films, a train gives you something familiar to follow, even when the tracks run out.",
+        "items": [
+          {
+            "id": "ia-the-great-train-robbery-1903-remastered-hd-1080-p-silent",
+            "note": "As bandits rob a train, scenery races past the open door of a railway car. Watch how the view through that small opening makes the whole car seem to move."
+          },
+          {
+            "id": "ia-turner_video_17755",
+            "note": "Méliès sends a train up a mountain and into space. Compare the passengers boarding at the station with the tiny train on the climb. Where could a model take over?"
+          }
+        ],
+        "prompt": "You have a toy train and a camera. Where would you put the camera to make the train look enormous?"
+      },
+      {
+        "title": "Build a creature",
+        "intro": "Moving a train is one thing. How do you make a body stir to life? When director J. Searle Dawley filmed Mary Shelley’s novel Frankenstein, he had to invent a process the author barely described.",
+        "items": [
+          {
+            "id": "pg84",
+            "note": "Find the paragraph that opens on a dreary night in November. Victor Frankenstein has spent nearly two years trying to create life. Which tiny movement tells him his experiment has worked?"
+          },
+          {
+            "id": "ia-frankenstein-1910-1080p-hd-2017-restoration",
+            "note": "In Dawley’s film, the creature takes shape in a vat. The filmmakers ran footage of a burning figure backward. Watch the smoke for a clue to the trick."
+          }
+        ],
+        "prompt": "Which moment stays with you longer, the first sign of life in the book or the whole transformation on film? What did your imagination add?"
+      }
+    ]
+  },
+  {
+    "slug": "fears",
+    "title": "A history of being afraid",
+    "mode": "Discover",
+    "subject": "Imagination",
+    "style": "timeline",
+    "time": "evening",
+    "hero": "nga-41645",
+    "description": "What makes a warning believable? Meet Death at the door and discover how a radio play made a Martian invasion sound real.",
+    "intro": "A skeleton carrying an arrow is a pretty clear warning. A voice on the radio telling you that strange objects have landed nearby is harder to judge. Follow five centuries of people trying to frighten us, entertain us or help us feel safe.",
+    "query": "Fear",
+    "next": [
+      "gothic-fiction",
+      "cold-war",
+      "persuasion"
+    ],
+    "pick": "ia-1938-10-31_Attack_By_Mars_Panics_Thousands",
+    "chapters": [
+      {
+        "date": "Around 1500",
+        "title": "A visitor at the door",
+        "intro": "In European art, Death sometimes takes the form of a skeleton who can turn up anywhere, even in your bedroom. A rich man and a knight each get a moment to decide how to greet this visitor.",
+        "items": [
+          {
+            "id": "nga-41645",
+            "note": "Death steps through the bedroom door as a small demon offers the dying man a bag of money. Follow the angel’s pointing finger to see what else might claim his attention."
+          },
+          {
+            "id": "nga-598",
+            "note": "In Dürer’s print, Death rides alongside a knight and holds up an hourglass, a reminder that time is running out. Look at the knight’s face for a sign that he’s noticed."
+          }
+        ]
+      },
+      {
+        "date": "1897–1938",
+        "title": "It came in the news",
+        "intro": "By the late 1800s, a monster could turn up in the morning paper, at least inside a novel. Writers borrowed the details that make news reports convincing. Then a radio drama borrowed the sound of breaking news.",
+        "items": [
+          {
+            "id": "pg345",
+            "note": "Bram Stoker tells his vampire story through diaries, letters and newspaper clippings. In the report from Whitby, a ship runs aground in a storm. What does the reporter actually see?"
+          },
+          {
+            "id": "pg36",
+            "note": "H. G. Wells sets the start of his Martian invasion on Horsell Common, a real stretch of land near London. At first, witnesses think they’ve seen a falling star."
+          },
+          {
+            "id": "ia-1938-10-31_Attack_By_Mars_Panics_Thousands",
+            "note": "In 1938, actor Orson Welles used mock news bulletins to tell a story of invaders from Mars on American radio. This short news film claims thousands panicked. Historians dispute how widespread the fear was."
+          }
+        ],
+        "prompt": "What evidence would help you tell the difference between a few frightened callers and a frightened nation?"
+      },
+      {
+        "date": "1955–1962",
+        "title": "An invisible threat",
+        "intro": "In the 1950s, the United States and the Soviet Union competed to build more powerful nuclear weapons. Their tests sent radioactive particles high into the air. When those particles settled back to Earth, where was it safe to stand?",
+        "items": [
+          {
+            "id": "ia-AboutFal1955",
+            "note": "The radioactive material that settles after a nuclear explosion is called fallout. This 1955 film tries to ease public fears about it. Which parts of its advice would you want to check?"
+          },
+          {
+            "id": "owid-5534",
+            "note": "Compare the number of US nuclear tests in 1955 and 1962. To estimate the danger to one family, you’d also need to know how far the fallout traveled and which way the wind blew."
+          }
+        ],
+        "prompt": "Think back to the skeleton’s arrow. If you had to illustrate the danger of fallout for a family in 1962, what would you put in the picture?"
+      }
+    ]
+  },
+  {
+    "slug": "year-1936",
+    "title": "A day in 1936",
+    "mode": "Discover",
+    "subject": "Imagination",
+    "style": "tour",
+    "time": "evening",
+    "hero": "nga-134485",
+    "description": "Spend an imaginary day in Depression-era America, from a farm workers’ camp in California to a night at the movies.",
+    "intro": "In 1936, the United States was seven years into the Great Depression. Factories were busy again in some towns while families elsewhere were still looking for work. We’ve gathered scenes from across the year into one imaginary day. Where would you first spot signs of recovery?",
+    "query": "Great Depression",
+    "next": [
+      "great-depression",
+      "industrialization",
+      "cinema"
+    ],
+    "pick": "ia-my-man-godfrey-4-k",
+    "chapters": [
+      {
+        "title": "Morning paper",
+        "intro": "Over breakfast, you read about drought on the Great Plains, where farmers are losing crops to dry weather. A photograph shows a family in a farm workers’ camp far to the west. It’s tempting to put the two stories together.",
+        "items": [
+          {
+            "id": "noaa-pcp-ok-ks-tx",
+            "focus": 1936,
+            "note": "Kansas got nearly 27 inches of rain and melted snow in 1935 and less than 18 in 1936. Move the slider between those years. Did all three states get drier?"
+          },
+          {
+            "id": "moma-50989",
+            "note": "Two children turn away from Dorothea Lange’s camera as their mother, Florence Owens Thompson, looks into the distance. What would you ask Thompson about how her family came to this California pea pickers’ camp?"
+          }
+        ],
+        "prompt": "Write a one-sentence caption for the photograph. Which words describe what you can see, and which rely on information someone gave you?"
+      },
+      {
+        "title": "The afternoon shift",
+        "intro": "By afternoon you’re inside a steel mill. The machines are running and the workers have their hands full. To see how hard it was to get a job outside those gates, turn to the national unemployment figures.",
+        "items": [
+          {
+            "id": "ia-SteelASy1936",
+            "note": "The filmmakers call steelmaking a symphony. Watch a few minutes for the rhythms of the machinery, then try to follow the work of a single person in the mill."
+          },
+          {
+            "id": "nber-m08292a",
+            "note": "How hard was it to find work in 1936? Compare the US unemployment estimates for January and December, then go back to 1929. How far had the job market recovered?"
+          }
+        ]
+      },
+      {
+        "title": "A ticket to the movies",
+        "intro": "In the 1930s, moviegoers often saw a short news film before the main feature. Tonight a president wins reelection and a comedy about finding work gives the audience a chance to laugh at the rich.",
+        "items": [
+          {
+            "id": "ia-1936-11-07_Roosevelt_Landslide",
+            "note": "Franklin D. Roosevelt won a second term by an overwhelming margin in November. Whom did the camera find to represent the American public on election day?"
+          },
+          {
+            "id": "ia-my-man-godfrey-4-k",
+            "note": "A scavenger hunt sends wealthy partygoers in search of a “forgotten man,” someone left behind by the economy. They find Godfrey at a city dump. Watch how quickly he figures them out."
+          }
+        ],
+        "prompt": "Imagine Godfrey walking out of the theater. Which story from the morning paper or the afternoon shift would he want those partygoers to hear?"
+      }
+    ]
+  },
+  {
+    "slug": "endings",
+    "title": "The end of the world",
+    "mode": "Discover",
+    "subject": "Imagination",
+    "style": "comparison",
+    "time": "weekend",
+    "hero": "met-436575",
+    "description": "A plague spreads, a comet approaches and the Sun grows old. How much warning do we get when the world ends?",
+    "intro": "Suppose you knew the world was ending. Would you warn a stranger, get your family to safety or leave a record for someone to find? These stories give people very different amounts of time to act. The last two works ask what we could still prevent.",
+    "query": "End of the world",
+    "next": [
+      "fears",
+      "science-fiction-pioneers",
+      "cold-war"
+    ],
+    "pick": "pg18247",
+    "chapters": [
+      {
+        "title": "Who gets a warning?",
+        "intro": "In Mary Shelley’s novel, a disease slowly empties the world. In a Danish silent film, astronomers can calculate when a comet will pass Earth. In both stories, someone has to decide what to tell the public.",
+        "items": [
+          {
+            "id": "pg18247",
+            "note": "Writing in the 1820s, Mary Shelley imagined a plague in the 21st century. Her introduction takes us to a cave where two visitors discover a prophecy written on leaves. Would you trust their account?"
+          },
+          {
+            "id": "ia-silent-the-end-of-the-world",
+            "note": "A wealthy businessman gets early news of a comet heading toward Earth. Watch what he does with that knowledge on the stock market while other people are still in the dark."
+          }
+        ],
+        "prompt": "What would you want to know about the person delivering a warning before you decided to believe it?"
+      },
+      {
+        "title": "A world without us",
+        "intro": "How fast can a familiar world disappear? Science fiction writer H. G. Wells shows us a city emptying in a matter of days. Then he takes us millions of years into Earth’s future.",
+        "items": [
+          {
+            "id": "pg36",
+            "note": "As invaders from Mars approach London, the narrator tells us how his brother tries to get out. Read the chapter “The Exodus from London” for the moment a whole city takes to the roads."
+          },
+          {
+            "id": "pg35",
+            "note": "Late in the book, the inventor of a time machine stops on a beach under a huge red Sun. Look for the first sign that he still has company."
+          }
+        ]
+      },
+      {
+        "title": "A catastrophe of our own making",
+        "intro": "Wells could send a visitor to the far future. During World War II and the race to build bigger nuclear weapons afterward, people had urgent reasons to picture a catastrophe they might live to see.",
+        "items": [
+          {
+            "id": "saam-21944",
+            "note": "In this ceramic sculpture, Schreckengost exaggerates the features of three wartime leaders, Adolf Hitler, Benito Mussolini and Hideki Tojo. What makes them look ridiculous? What makes them frightening?"
+          },
+          {
+            "id": "pg684",
+            "note": "This US government report asks how a nuclear war could affect people far from the explosions. Pick one effect, such as damage to the atmosphere, and look for limits on what the authors could predict."
+          }
+        ],
+        "prompt": "Imagine warning a stranger about one of these dangers. What could you say with confidence, and what could they do with the time they had left?"
+      }
+    ]
+  },
+  {
+    "slug": "persuasion",
+    "title": "The art of persuasion",
+    "mode": "Discover",
+    "subject": "Practical",
+    "style": "comparison",
+    "time": "short",
+    "hero": "nga-297",
+    "description": "How do you get a crowd on your side? Try two presidential speeches, a theater poster and a pitch for electric refrigerators.",
+    "intro": "Think of a favor you’d like to ask. Spend five minutes seeing how two presidents ask an entire country for help. Then try making your case with a picture and spotting the places where a good pitch stretches the truth.",
+    "query": "Rhetoric",
+    "next": [
+      "political-thought",
+      "civil-war",
+      "thinking"
+    ],
+    "pick": "pg4",
+    "chapters": [
+      {
+        "title": "Recruit the listener",
+        "intro": "Imagine standing at a soldiers’ cemetery during the American Civil War. Now picture a crowd gathered to hear a new president speak nearly a century later. In both places the speaker gives the audience a job to do.",
+        "items": [
+          {
+            "id": "pg4",
+            "note": "Abraham Lincoln came to Gettysburg to dedicate a cemetery for soldiers killed in battle. Follow the word “we” through his short speech. What does he ask the living to finish?"
+          },
+          {
+            "id": "pg3",
+            "note": "In his first speech as president, John F. Kennedy turns a question about what your country can do for you into a challenge to serve it. Read the line aloud to hear how he does it."
+          }
+        ]
+      },
+      {
+        "title": "Sell a feeling",
+        "intro": "A poster on a wall has only a few seconds to catch your eye. A commercial in a movie theater has a captive audience. Both can make you feel something before you’ve decided what to buy.",
+        "items": [
+          {
+            "id": "moma-8983",
+            "note": "Alphonse Mucha wanted Parisians to buy tickets to see actress Sarah Bernhardt play Medea, a woman bent on revenge. Cover the lettering. How much of the story can you read in her face and hands?"
+          },
+          {
+            "id": "loc-97516784",
+            "note": "Many households once relied on regular deliveries of ice to keep food cold. This silent commercial invites moviegoers to a refrigerator show. Which image might persuade a family to switch to an electric refrigerator?"
+          }
+        ]
+      },
+      {
+        "title": "Spot the trap",
+        "intro": "How far can someone get just by sounding sure of themselves? An essay shows how a calm voice can make a terrible idea sound sensible. A news film shows how a big number can make a shaky claim sound precise.",
+        "items": [
+          {
+            "id": "pg1080",
+            "note": "Jonathan Swift invents a speaker who calculates the cash value of poor children in Ireland. His essay is satire. By pushing this reasoning to a horrifying extreme, he exposes the cruelty of treating people like merchandise."
+          },
+          {
+            "id": "ia-1938-10-31_Attack_By_Mars_Panics_Thousands",
+            "note": "In 1938 a radio drama presented an invasion from Mars as breaking news. This film about the broadcast claims thousands panicked. Count how many listeners you actually hear from."
+          }
+        ],
+        "prompt": "Go back to your own request. Write it in two sentences. Give the listener a reason to care and a claim they can check for themselves."
+      }
+    ]
+  },
+  {
+    "slug": "thinking",
+    "title": "How to think more clearly",
+    "mode": "Discover",
+    "subject": "Practical",
+    "style": "tour",
+    "time": "short",
+    "hero": "nga-166491",
+    "description": "What can a scratched shoe tell you about its owner? Test your powers of observation against Sherlock Holmes in five minutes.",
+    "intro": "Draw two columns on a piece of paper. Label them “What I noticed” and “What I think it means.” Start with a painting and a detective story, then try the same exercise on a film, a chart and a decision of your own.",
+    "query": "Logic",
+    "next": [
+      "skepticism",
+      "mystery",
+      "looking"
+    ],
+    "pick": "pg1661",
+    "chapters": [
+      {
+        "title": "Start with the evidence",
+        "intro": "Your eye can turn a patchwork of squares into a familiar object almost instantly. A detective makes a similar leap when he spots a clue. Slow down long enough to catch yourself making that jump.",
+        "items": [
+          {
+            "id": "nga-166491",
+            "note": "Juan Gris broke everyday objects into patches of color. Spend a minute looking for the checkerboard and the glass. Which shapes would you put in the first column to justify each guess?"
+          },
+          {
+            "id": "pg1661",
+            "note": "Early in “A Scandal in Bohemia,” detective Sherlock Holmes notices six cuts on the shoe of his friend Dr. Watson. Pause there. Can you think of two different ways the shoe could have been scratched?"
+          }
+        ],
+        "prompt": "Compare your guesses with Holmes’s explanation. What else could you check on Watson’s shoes to help you decide between them?"
+      },
+      {
+        "title": "Test another explanation",
+        "intro": "Sometimes the detail you need is just outside the picture. A film about a stolen package and a chart of economic recovery each give you a chance to ask what’s missing.",
+        "items": [
+          {
+            "id": "ia-TheEvidenceOfTheFilm",
+            "note": "A young messenger is accused of theft after a delivery goes wrong. Watch for the movie crew filming nearby. What would its camera have to capture to clear his name?"
+          },
+          {
+            "id": "maddison-recovery",
+            "focus": 1934,
+            "note": "The chart tracks how much each country produced per person during the Great Depression. Each line starts at 100 in 1929, so a reading of 90 means a 10 percent drop. Who was back above 100 by 1934?"
+          }
+        ],
+        "prompt": "Could you use the chart to tell which country produced the most per person in 1934? What figures would you need to see?"
+      },
+      {
+        "title": "Keep the habit",
+        "intro": "Take a decision you’ve been putting off. You may have several questions tangled together, or a hunch you’ve never tried to explain. Here are two ways to find a place to start.",
+        "items": [
+          {
+            "id": "pg59",
+            "note": "In part two, French philosopher René Descartes offers four rules for solving problems. Try the second one. Divide your decision into smaller questions until you find one you could answer today."
+          },
+          {
+            "id": "pg57243",
+            "note": "Henry Hazlitt treats writing as a way to test your thinking. Try explaining your answer in a few sentences to someone who knows nothing about the decision. Where do you get stuck?"
+          }
+        ],
+        "prompt": "Fill in both columns for your decision. Circle the guess that matters most. What could you look up, ask or try this week to see if it holds up?"
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+name: Report a bug
+description: Report a broken feature, an accessibility problem or a search that missed a good result.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report may be public.** Use sample searches and invented list names. Leave out personal backups, account details, local paths and raw logs. Crop any screenshots.
+
+        For a vulnerability, use the [private reporting instructions](https://github.com/ant-writes-code/public-library/blob/main/docs/SECURITY.md).
+  - type: input
+    id: environment
+    attributes:
+      label: Where did it happen?
+      description: Include your browser, operating system and the version and edition in About Library if available.
+      placeholder: Firefox on Windows 11, downloaded HTML, Public edition
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can someone reproduce this?
+      description: Start with the page or tab you opened. Include relevant filters, keyboard steps or offline settings.
+      placeholder: |
+        1. Open Home and search for Great Depression.
+        2. Choose Datasets and open a chart.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: For a search problem, name a work or type of result you hoped to find.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include any visible error message after removing personal information.
+    validations:
+      required: true

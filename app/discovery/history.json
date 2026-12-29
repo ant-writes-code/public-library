@@ -1,0 +1,503 @@
+[
+  {
+    "name": "World War I",
+    "aliases": ["WWI", "WW1", "WW 1", "WW I", "World War 1", "World War One", "First World War", "Great War", "1914-1918", "1914-18", "World War 1914-1918", "World War I 1914-1918", "World War 1 1914-1918", "WWI 1914-1918", "First World War 1914-1918"],
+    "phrases": ["World War, 1914-1918", "First World War", "World War One", "World War 1", "WWI", "WW1", "The Great War 1914"],
+    "related": ["Western Front", "Russian Revolution", "Woodrow Wilson", "Treaty of Versailles", "1918 influenza pandemic", "World War II"],
+    "years": [1914, 1918],
+    "feature": ["pg18910", "pg75011", "pg75201", "pg19179", "pg15776", "pg315", "ia-all.-quiet.on.the.-western.-front.-1930.720p.-br-rip.-en-sub.x-264-mulvacoded", "ia-HeartsOfTheWorld", "course-yale-hist-202"],
+    "charts": ["owid-126", "owid-2732", "nber-a02225", "usgs-steel", "fred-cpiaucns", "maddison-gbr"]
+  },
+  {
+    "name": "World War II",
+    "aliases": ["WWII", "WW2", "WW 2", "WW II", "World War 2", "World War Two", "Second World War", "1939-1945", "1939-45", "World War 1939-1945", "World War II 1939-1945", "World War 2 1939-1945", "WWII 1939-1945", "Second World War 1939-1945"],
+    "phrases": ["World War, 1939-1945", "Second World War", "World War Two", "World War 2", "WWII", "WW2"],
+    "related": ["Pearl Harbor", "D-Day", "Holocaust", "Hiroshima", "Nuremberg trials", "Cold War"],
+    "years": [1939, 1945],
+    "feature": ["pg69698", "pg62542", "pg5767", "pg48991", "pg685", "loc-mbrs00009301", "ia-1944-06-12_First_Pictures_Invasion_of_France", "ia-1945-05-08_Germany_Gives_Up", "course-yale-hist-202"],
+    "charts": ["owid-2732", "fred-indpro", "fred-gdpca", "omb-defense", "usgs-steel"]
+  },
+  {
+    "name": "World War",
+    "aliases": ["World Wars", "Both World Wars"],
+    "phrases": ["World Wars", "First World War", "Second World War"],
+    "related": ["World War I", "World War II", "Cold War"],
+    "feature": ["pg18910", "pg69698", "pg75011", "pg62542", "ia-HeartsOfTheWorld", "loc-mbrs00009301", "course-yale-hist-202"],
+    "charts": ["owid-126", "owid-2732"]
+  },
+  {
+    "name": "American Civil War",
+    "aliases": ["Civil War", "US Civil War", "U.S. Civil War", "United States Civil War", "Civil War 1861-1865", "Civil War 1861-65", "American Civil War 1861-1865", "1861-1865", "1861-65", "War Between the States"],
+    "phrases": ["Civil War, 1861-1865", "War Between the States", "Civil War and Reconstruction Era"],
+    "related": ["Abraham Lincoln", "Ulysses S. Grant", "Battle of Gettysburg", "Slavery", "Abolition", "Reconstruction"],
+    "years": [1861, 1865],
+    "feature": ["course-yale-hist-119", "pg4367", "pg42655", "pg73", "pg24722", "pg21853", "pg4"],
+    "charts": ["owid-2732", "nber-a01028", "nber-a02225", "maddison-usa"]
+  },
+  {
+    "name": "Cold War",
+    "aliases": ["Cold War 1947-1991", "1947-1991", "US Soviet Cold War"],
+    "phrases": ["Berlin Airlift", "Cuban Blockade", "NATO War Games"],
+    "related": ["Berlin Airlift", "Cuban Missile Crisis", "Korean War", "Vietnam War", "Space Race", "Nuclear weapons tests"],
+    "years": [1947, 1991],
+    "feature": ["ia-1948-10-25_Berlin_Airlift_increased", "ia-1962-10-25_The_Cuban_Crisis", "ia-AboutFal1955", "ia-1961-02-09_NATO_War_Games", "pg684", "pg66408", "pg3", "pg68377"],
+    "charts": ["owid-5534", "owid-5535", "owid-2732", "gcat-orbit", "omb-defense"]
+  },
+  {
+    "name": "Vietnam War",
+    "aliases": ["War in Vietnam", "Vietnam conflict", "Second Indochina War", "Vietnam War 1955-1975", "Vietnam War 1961-1975", "Vietnam War 1965-1975"],
+    "phrases": ["War in Vietnam", "Marines in Vietnam"],
+    "related": ["Vietnam", "Battle for Khe Sanh", "Lyndon B. Johnson", "Richard Nixon", "Cold War"],
+    "years": [1955, 1975],
+    "feature": ["ia-1967-04-18_Peace_March", "ia-1965-05-13_Johnson_On_Vietnam", "ia-1965-08-26_Report_on_Vietnam", "ia-1965-04-26_McNamara_On_Vietnam", "lvvietnam-the-advisory-years-to-1965-by-robert-futrell", "pg75912", "pg54613"],
+    "charts": ["maddison-vnm", "owid-2732", "omb-defense"]
+  },
+  {
+    "name": "Korean War",
+    "aliases": ["War in Korea", "Korean conflict", "Korean War 1950-1953", "1950-1953"],
+    "phrases": ["Marine Operations in Korea", "Korea 1950-1953"],
+    "related": ["South Korea", "North Korea", "Cold War", "Harry Truman", "Vietnam War"],
+    "years": [1950, 1953],
+    "feature": ["lvthe-korean-war-brief-histories-by-various", "pg65007", "pg65008", "pg65009", "ia-1952-08-07_Korea", "ia-CrimeofK1950"],
+    "charts": ["maddison-kor", "owid-2732"]
+  },
+  {
+    "name": "Great Depression",
+    "chartFirst": true,
+    "aliases": ["Great Depression 1929", "1929 Great Depression", "Great Depression 1929-1939", "1929-1939", "Depression of the 1930s", "Great Depression 1930s", "1930s Depression"],
+    "phrases": ["Depressions 1929"],
+    "related": ["Wall Street crash", "New Deal", "Dust Bowl", "Franklin D. Roosevelt", "Unemployment", "Great Recession"],
+    "years": [1929, 1939],
+    "feature": ["ia-plow_that_broke_the_plains", "ia-gov.fdr.257", "course-yale-econ-252", "ia-my-man-godfrey-4-k", "pg5767", "pg104", "pg73648", "pg17061", "pg5038"],
+    "charts": ["nber-m11025a", "maddison-recovery", "noaa-pcp-ok-ks-tx", "fred-gdpca", "board-bank-suspensions", "fred-cpiaucns", "owid-2659", "nber-m08292a"]
+  },
+  {
+    "name": "Wall Street crash",
+    "aliases": ["Wall Street crash of 1929", "Wall Street crash 1929", "1929 Wall Street crash", "1929 Stock Market Crash", "Stock Market Crash of 1929", "Stock Market Crash 1929", "Stock market crash", "1929 crash", "Crash of 1929", "Black Tuesday", "1929"],
+    "phrases": ["Stock market crash", "1929 crash"],
+    "related": ["Great Depression", "New Deal", "Stock market", "Great Recession"],
+    "years": [1929, 1929],
+    "feature": ["pg73648", "course-yale-econ-252"],
+    "charts": ["nber-m11025a", "nber-m11005b", "nber-m13046b", "board-bank-suspensions", "fred-indpro"]
+  },
+  {
+    "name": "New Deal",
+    "aliases": ["FDR New Deal", "New Deal programs", "Roosevelt's New Deal", "New Deal 1933"],
+    "phrases": ["Works Progress Administration", "Civilian Conservation Corps"],
+    "related": ["Franklin D. Roosevelt", "Great Depression", "Dust Bowl", "Social Security"],
+    "years": [1933, 1939],
+    "feature": ["ia-gov.fdr.257", "loc-2007640253", "ia-YourSoci1940", "ia-BetterHo1935", "pg5767", "pg104", "pg5038"],
+    "charts": ["owid-306", "nber-m08292a", "fred-indpro"]
+  },
+  {
+    "name": "Dust Bowl",
+    "chartFirst": true,
+    "aliases": ["Dust Bowl 1930s", "1930s Dust Bowl"],
+    "phrases": ["Dust Bowl counties"],
+    "related": ["Great Depression", "New Deal", "Great Plains", "Drought"],
+    "years": [1930, 1939],
+    "feature": ["ia-plow_that_broke_the_plains", "ia-mt-mtt-474u", "ia-Rainfort1937"],
+    "charts": ["noaa-pcp-ok-ks-tx", "nhgis-dust-bowl-population", "noaa-tavg-ok-ks-tx"]
+  },
+  {
+    "name": "Great Recession",
+    "aliases": ["Global financial crisis", "Financial crisis of 2008", "Financial crisis 2008", "2008 financial crisis", "2008 recession", "2008 crash", "2008 financial crash", "2007-2009 recession", "2007-2008 financial crisis"],
+    "phrases": ["Global financial crisis", "2008 financial crisis"],
+    "related": ["Housing starts", "Unemployment", "GDP", "Great Depression"],
+    "years": [2007, 2009],
+    "feature": [],
+    "charts": ["fred-unrate", "fred-houst", "fred-gdpc1", "treasury-yield-curve", "treasury-bill-rates", "fred-fedfunds"]
+  },
+  {
+    "name": "American Revolution",
+    "aliases": ["American Revolutionary War", "Revolutionary War", "War of Independence", "American War of Independence", "American Revolution 1775-1783", "United States Revolution", "1775-1783"],
+    "phrases": ["Revolution 1775-1783", "American Revolutionary War", "American War of Independence"],
+    "related": ["Declaration of Independence", "George Washington", "Thomas Jefferson", "US Constitution", "French Revolution"],
+    "years": [1775, 1783],
+    "feature": ["course-yale-hist-116", "pg21990", "pg41266", "pg1", "lva-narrative-of-a-revolutionary-soldier-some-of-the-adventures-dangers-and-sufferings-of-joseph-plumb-martin-by-joseph-plumb-martin", "pg7829", "pg70320"],
+    "charts": ["owid-126"]
+  },
+  {
+    "name": "French Revolution",
+    "aliases": ["French Revolution 1789", "1789 French Revolution", "Revolution in France", "1789-1799"],
+    "phrases": ["France History Revolution 1789-1799", "Revolution 1789-1799"],
+    "related": ["Bastille", "Napoleon Bonaparte", "Haitian Revolution", "American Revolution", "France"],
+    "years": [1789, 1799],
+    "feature": ["pg1301", "pg9602", "lvthe-french-revolution-by-robert-matteson-johnston", "pg98", "pg62817", "course-yale-hist-202"],
+    "charts": []
+  },
+  {
+    "name": "Haitian Revolution",
+    "aliases": ["Haiti Revolution", "Haitian War of Independence", "Revolution in Haiti", "1791-1804"],
+    "phrases": ["Revolution 1791-1804", "Toussaint Louverture"],
+    "related": ["Haiti", "Toussaint Louverture", "French Revolution", "Slavery", "Abolition"],
+    "years": [1791, 1804],
+    "feature": ["pg70281", "pg48920", "pg67819"],
+    "charts": []
+  },
+  {
+    "name": "Russian Revolution",
+    "aliases": ["Russian Revolution 1917", "1917 Russian Revolution", "October Revolution", "Bolshevik Revolution", "February Revolution", "Revolution in Russia"],
+    "phrases": ["Revolution 1917-1921", "October Revolution", "Bolshevik Revolution"],
+    "related": ["Soviet Union", "Russia", "World War I", "Communism", "Vladimir Lenin"],
+    "years": [1917, 1917],
+    "feature": ["pg3076", "pg66371", "ia-october1928", "pg66358"],
+    "charts": ["maddison-rus"]
+  },
+  {
+    "name": "Industrial Revolution",
+    "aliases": ["First Industrial Revolution", "British Industrial Revolution", "Industrial Revolution in Britain"],
+    "phrases": ["Factory system", "Industrial Revolution England", "Industrial Revolution Fiction", "Steam engines History"],
+    "related": ["Steam engines", "James Watt", "Working class", "Great Britain", "Railroads"],
+    "years": [1760, 1840],
+    "feature": ["pg55862", "pg17306", "pg72757", "pg52069", "pg2351", "pg7414"],
+    "charts": ["maddison-gbr", "nber-a02082", "nber-a01172a"],
+    "strict": true
+  },
+  {
+    "name": "Civil Rights Movement",
+    "aliases": ["Civil rights", "US civil rights movement", "American civil rights movement", "African American civil rights movement", "Civil rights era", "Civil rights in America"],
+    "phrases": ["Civil rights movements", "Civil Rights and Equal Protection", "African Americans Civil Rights"],
+    "related": ["Martin Luther King Jr", "Reconstruction", "Frederick Douglass", "Slavery", "Abolition"],
+    "years": [1954, 1968],
+    "feature": ["course-yale-afam-162", "lvcivil-rights-and-equal-protection-cases-1950-1960", "pg206", "pg58719", "lvcivil-rights-and-equal-protection-cases-1856-1948"],
+    "charts": []
+  },
+  {
+    "name": "Martin Luther King Jr",
+    "aliases": ["Martin Luther King", "MLK", "MLK Jr", "Dr Martin Luther King", "Dr Martin Luther King Jr"],
+    "phrases": ["Martin Luther King Jr Day"],
+    "related": ["Civil Rights Movement", "Reconstruction", "African American history"],
+    "feature": ["nga-195953", "pg206"],
+    "charts": []
+  },
+  {
+    "name": "Slavery",
+    "aliases": ["American slavery", "Slavery in America", "History of slavery", "US slavery"],
+    "phrases": ["Enslaved persons", "Enslaved women", "Slave narratives", "Slave trade", "Fugitive slaves"],
+    "related": ["Frederick Douglass", "Harriet Jacobs", "Underground Railroad", "Abolition", "American Civil War", "Haitian Revolution"],
+    "feature": ["pg23", "pg11030", "pg45631", "pg2376", "pg15263", "course-yale-hist-119"],
+    "charts": []
+  },
+  {
+    "name": "Abolition",
+    "aliases": ["Abolitionism", "Abolitionist movement", "Abolition of slavery", "Antislavery", "Anti slavery", "Abolitionists"],
+    "phrases": ["Abolition of slavery", "Slavery Abolition", "Abolitionists", "Abolitionism", "Antislavery movements", "Anti Slavery"],
+    "related": ["Slavery", "Frederick Douglass", "Harriet Tubman", "Underground Railroad", "Emancipation Proclamation", "American Civil War"],
+    "feature": ["pg23", "pg13176", "pg14555", "pg15263", "pg22082", "course-yale-hist-119"],
+    "charts": [],
+    "strict": true
+  },
+  {
+    "name": "Underground Railroad",
+    "aliases": ["Underground railway", "Underground rail road"],
+    "phrases": [],
+    "related": ["Harriet Tubman", "Abolition", "Slavery", "Frederick Douglass"],
+    "feature": ["pg15263", "pg49038", "pg57821"],
+    "charts": []
+  },
+  {
+    "name": "Reconstruction",
+    "aliases": ["Reconstruction era", "US Reconstruction", "American Reconstruction", "Reconstruction after the Civil War", "Reconstruction 1865-1877", "1865-1877"],
+    "phrases": ["Reconstruction US history", "Reconstruction U S history", "Civil War and Reconstruction", "Facts of Reconstruction", "Reconstruction and the Constitution"],
+    "related": ["American Civil War", "Ulysses S Grant", "Andrew Johnson", "Civil Rights Movement", "Emancipation Proclamation"],
+    "years": [1865, 1877],
+    "feature": ["course-yale-afam-162", "course-yale-hist-119", "pg16158", "pg41680", "pg50295", "pg75190"],
+    "charts": ["nber-a01028"],
+    "strict": true
+  },
+  {
+    "name": "Battle of Gettysburg",
+    "aliases": ["Gettysburg", "Gettysburg 1863", "Battle of Gettysburg 1863"],
+    "phrases": ["Gettysburg Battle of", "Gettysburg Campaign", "Gettysburg Address"],
+    "related": ["American Civil War", "Gettysburg Address", "Abraham Lincoln", "Emancipation Proclamation"],
+    "years": [1863, 1863],
+    "feature": ["pg33121", "pg49530", "pg20762", "pg4", "pg56209"],
+    "charts": []
+  },
+  {
+    "name": "Women’s suffrage",
+    "aliases": ["Womens suffrage", "Woman suffrage", "Women suffrage", "Suffragettes", "Suffragists", "Women's right to vote", "Votes for women"],
+    "phrases": ["Women Suffrage", "Woman Suffrage", "Suffragists", "Suffragettes", "Suffragette", "Votes for Women"],
+    "related": ["Emmeline Pankhurst", "Elizabeth Cady Stanton", "Susan B Anthony", "Women’s rights", "Mary Wollstonecraft"],
+    "feature": ["pg48614", "pg28020", "pg11982", "pg34856", "pg54955"],
+    "charts": ["owid-669"]
+  },
+  {
+    "name": "Declaration of Independence",
+    "aliases": ["US Declaration of Independence", "American Declaration of Independence", "Declaration of Independence 1776", "1776 Declaration of Independence"],
+    "phrases": ["United States Declaration of Independence", "Signers of the Declaration"],
+    "related": ["Thomas Jefferson", "American Revolution", "US Constitution", "Bill of Rights"],
+    "years": [1776, 1776],
+    "feature": ["pg1", "pg55838", "pg59861", "course-yale-hist-116"],
+    "charts": []
+  },
+  {
+    "name": "US Constitution",
+    "aliases": ["Constitution", "U.S. Constitution", "American Constitution", "United States Constitution", "Constitution of the United States", "Constitution of the United States of America"],
+    "phrases": ["United States Constitution", "Constitution of the United States", "Constitutional history United States"],
+    "related": ["Bill of Rights", "Federalist Papers", "James Madison", "Declaration of Independence", "Magna Carta"],
+    "feature": ["pg5", "pg18", "pg2", "pg18637"],
+    "charts": []
+  },
+  {
+    "name": "Magna Carta",
+    "aliases": ["Magna Charta", "Great Charter", "Magna Carta 1215"],
+    "phrases": ["Magna Charta"],
+    "related": ["England", "King John", "US Constitution", "Bill of Rights"],
+    "years": [1215, 1215],
+    "feature": ["pg10000", "lvmagna-carta", "pg65363", "pg64197"],
+    "charts": []
+  },
+  {
+    "name": "Pearl Harbor",
+    "aliases": ["Pearl Harbour", "Attack on Pearl Harbor", "Bombing of Pearl Harbor", "Pearl Harbor attack", "December 7 1941", "Pearl Harbor 1941"],
+    "phrases": ["Pearl Harbour"],
+    "related": ["World War II", "Franklin D. Roosevelt", "Japan", "Hiroshima"],
+    "years": [1941, 1941],
+    "feature": ["ia-NewsPara1942", "pg62542", "lvinfamous-day-pearl-harbor-by-robert-james-cressman", "ia-1946-01-14_Adm_Kimmel_Testifies_On_Pearl_Harbor"],
+    "charts": []
+  },
+  {
+    "name": "D-Day",
+    "aliases": ["Dday", "D-Day 1944", "Operation Overlord", "Invasion of Normandy", "Normandy invasion", "Normandy landings", "June 6 1944", "6 June 1944", "Battle of Normandy"],
+    "phrases": ["Normandy invasion", "Normandy landings", "Operation Overlord"],
+    "related": ["Normandy", "France", "World War II", "Dwight Eisenhower"],
+    "years": [1944, 1944],
+    "feature": ["ia-1944-06-12_First_Pictures_Invasion_of_France", "ia-1944-05-08_The_Arsenal_For_D-Day", "pg66577"],
+    "charts": []
+  },
+  {
+    "name": "Hiroshima and Nagasaki",
+    "aliases": ["Hiroshima", "Nagasaki", "Atomic bombings of Hiroshima and Nagasaki", "Hiroshima bombing", "Nagasaki bombing", "Bombing of Hiroshima", "Bombing of Nagasaki"],
+    "phrases": ["Hiroshima", "Nagasaki"],
+    "related": ["World War II", "Japan", "Atomic bomb", "Nuclear weapons tests", "Harry Truman"],
+    "years": [1945, 1945],
+    "feature": ["pg685", "lvthe-atomic-bombings-of-hiroshima-and-nagasaki-by-us-army-corps-of-engineers", "ia-TaleofTw1946", "pg2367"],
+    "charts": []
+  },
+  {
+    "name": "Holocaust",
+    "aliases": ["Shoah", "Jewish Holocaust", "Nazi Holocaust", "Holocaust 1933-1945"],
+    "phrases": ["Holocaust Jewish", "Righteous Gentiles in the Holocaust", "Nazi persecutions"],
+    "related": ["Nuremberg Trials", "World War II", "Germany", "Netherlands"],
+    "years": [1933, 1945],
+    "feature": ["pg17139", "ia-1938-11-16_FDR_Leads_Nation_Against_Nazi_Persecutions", "ia-1945-04-26_Nazi_Murder_Mills"],
+    "charts": [],
+    "strict": true
+  },
+  {
+    "name": "Nuremberg Trials",
+    "aliases": ["Nuremberg Trial", "Nuremberg war crimes trials", "Nürnberg trials", "Nuremberg Tribunal", "Nuremberg Military Tribunals"],
+    "phrases": ["Nuremberg Trial", "Nuremberg War Crimes Trials", "Nuernberg military tribunals", "War crime trials Germany Nuremberg"],
+    "related": ["Holocaust", "Germany", "World War II"],
+    "years": [1945, 1949],
+    "feature": ["ia-1945-11-29_Nuremberg_War_Crimes_Trials_Open", "pg63183", "pg55368", "pg54899", "ia-1945-12-06_Nazis_Face_War_Crime_Evidence"],
+    "charts": []
+  },
+  {
+    "name": "Battle of Britain",
+    "aliases": ["Battle of Britain 1940"],
+    "phrases": [],
+    "related": ["World War II", "United Kingdom", "Winston Churchill"],
+    "years": [1940, 1940],
+    "feature": [],
+    "charts": []
+  },
+  {
+    "name": "Treaty of Versailles",
+    "aliases": ["Versailles Treaty", "Paris Peace Conference", "Treaty of Versailles 1919"],
+    "phrases": ["Paris Peace Conference", "Versailles Treaty"],
+    "related": ["World War I", "Woodrow Wilson", "John Maynard Keynes", "France"],
+    "years": [1919, 1919],
+    "feature": ["pg15776", "pg46037"],
+    "charts": []
+  },
+  {
+    "name": "Berlin Airlift",
+    "aliases": ["Berlin blockade", "Berlin blockade and airlift", "Berlin Airlift 1948"],
+    "phrases": ["Berlin Siege", "Berlin Blockade"],
+    "related": ["Cold War", "Germany", "Harry Truman"],
+    "years": [1948, 1949],
+    "feature": ["ia-1948-10-25_Berlin_Airlift_increased", "ia-1948-10-21_Clay_speaks_on_Berlin_Airlift", "ia-1948-07-22_Berlin_Siege"],
+    "charts": []
+  },
+  {
+    "name": "Berlin Wall",
+    "aliases": ["Fall of the Berlin Wall", "Fall of Berlin Wall", "Berlin Wall 1989", "Berliner Mauer"],
+    "phrases": ["Berliner Mauer"],
+    "related": ["Cold War", "Germany", "Berlin Airlift", "Soviet Union"],
+    "years": [1961, 1989],
+    "feature": [],
+    "charts": []
+  },
+  {
+    "name": "Cuban Missile Crisis",
+    "aliases": ["Cuba Missile Crisis", "Cuban Missile Crisis 1962", "October Crisis 1962", "Cuban Crisis"],
+    "phrases": ["Cuban blockade", "Cuban crisis"],
+    "related": ["Cold War", "John F. Kennedy", "Cuba", "Soviet Union", "Nuclear weapons tests"],
+    "years": [1962, 1962],
+    "feature": ["ia-1962-10-25_The_Cuban_Crisis", "ia-1962-10-22_The_Red_Threat", "ia-1962-10-29_Crisis_Eases", "ia-1962-11-01_Missile_Bases"],
+    "charts": []
+  },
+  {
+    "name": "Space Race",
+    "aliases": ["US Soviet Space Race", "Race to the Moon"],
+    "phrases": ["Sputnik", "Apollo 11", "Soviets Orbit Man In Space"],
+    "related": ["Cold War", "Apollo 11", "Soviet Union", "Sputnik", "NASA"],
+    "years": [1955, 1975],
+    "feature": ["ia-1958-06-09_Russian_exhibit_of_Sputnik", "ia-1961-04-13_Cosmos_Pioneer", "ia-1957-10-28_Space_Race", "commons-91010657"],
+    "charts": ["gcat-orbit"]
+  },
+  {
+    "name": "Apollo 11",
+    "aliases": ["Apollo XI", "Apollo11", "Moon landing", "First Moon landing", "Apollo 11 moon landing", "First man on the moon", "Lunar landing 1969", "1969 moon landing", "Moon landing 1969"],
+    "phrases": ["Apollo XI"],
+    "related": ["Space Race", "NASA", "Apollo 8", "Cold War"],
+    "years": [1969, 1969],
+    "feature": ["commons-91010657", "nasa-cec8f663d1cdfaf5", "nasa-a57eca4f3ba0a41b", "nasa-74aed3d7371c78d6", "nasa-8106991d1b90290e"],
+    "charts": ["gcat-orbit"]
+  },
+  {
+    "name": "Watergate",
+    "aliases": ["Watergate scandal", "Watergate hearings", "Watergate report", "Nixon Watergate"],
+    "phrases": [],
+    "related": ["Richard Nixon", "Gerald Ford", "Vietnam War"],
+    "years": [1972, 1974],
+    "feature": ["lvwatergate-report-volume-1-by-us-senate", "lvwatergate-report-volume-2-by-us-senate", "lvwatergate-report-volume-3-by-us-senate"],
+    "charts": []
+  },
+  {
+    "name": "September 11 attacks",
+    "aliases": ["9/11", "9-11 attacks", "9/11/2001", "9/11/01", "September 11", "September 11th", "September 11th attacks", "September 11 2001", "September 11th 2001", "Sept 11", "Sept 11 2001", "September 11 2001 attacks", "9/11 terrorist attacks"],
+    "phrases": ["9/11 Commission", "September 11 2001 attacks"],
+    "related": ["George W. Bush", "New York City", "War on Terror", "Iraq War"],
+    "years": [2001, 2001],
+    "feature": ["lvthe-911-commission-report-by-the-911-commission"],
+    "charts": []
+  },
+  {
+    "name": "War on Terror",
+    "aliases": ["War on Terrorism", "Global War on Terror"],
+    "phrases": ["War on Terrorism 2001", "National Strategy for Combating Terrorism"],
+    "related": ["September 11 attacks", "George W. Bush", "Iraq War", "Afghanistan"],
+    "feature": ["pg29185", "pg29186", "lvthe-911-commission-report-by-the-911-commission"],
+    "charts": []
+  },
+  {
+    "name": "Iraq War",
+    "aliases": ["Iraq War 2003", "2003 Iraq War", "Invasion of Iraq", "2003 invasion of Iraq", "War in Iraq", "Second Gulf War", "Operation Iraqi Freedom"],
+    "phrases": ["Iraq Study Group", "Invasion of Iraq", "Operation Iraqi Freedom"],
+    "related": ["Iraq", "George W. Bush", "War on Terror", "September 11 attacks"],
+    "years": [2003, 2011],
+    "feature": ["pg25686", "lvthe-us-army-in-the-iraq-war-1-by-various", "lvthe-us-army-in-the-iraq-war-volume-2-surge-and-withdrawal-2007-2011-by-various"],
+    "charts": ["maddison-irq", "owid-2732"]
+  },
+  {
+    "name": "1918 influenza pandemic",
+    "aliases": ["Spanish flu", "Spanish influenza", "1918 flu", "1918 influenza", "1918 flu pandemic", "Influenza pandemic of 1918", "Spanish flu pandemic", "1918 Spanish flu"],
+    "phrases": ["Influenza epidemic 1918-1919", "Spanish influenza", "Pandemic of 1918"],
+    "related": ["World War I", "Influenza", "Life expectancy", "COVID-19"],
+    "years": [1918, 1920],
+    "feature": ["pg64785", "pg60087", "lvwork-of-the-sisters-by-francis-edward-tourscher"],
+    "charts": ["owid-2855", "owid-1892"]
+  },
+  {
+    "name": "Black Death",
+    "aliases": ["Bubonic plague", "Black Plague", "Great Pestilence", "Plague of 1348"],
+    "phrases": ["Great Pestilence", "Plague 1348"],
+    "related": ["Middle Ages", "Plague", "1918 influenza pandemic", "Life expectancy"],
+    "years": [1346, 1353],
+    "feature": ["pg52413", "pg45815", "pg1739"],
+    "charts": []
+  },
+  {
+    "name": "Roman Empire",
+    "aliases": ["Imperial Rome", "Fall of Rome", "Fall of the Roman Empire"],
+    "phrases": ["Rome History Empire", "Rome History Augustus", "Rome History Flavians"],
+    "related": ["Ancient Rome", "Augustus", "Tacitus", "Roman architecture", "Italy"],
+    "feature": ["pg66609", "pg16927", "pg731", "course-yale-hsar-252"],
+    "charts": [],
+    "exclude": ["Holy Roman Empire"]
+  },
+  {
+    "name": "Ancient Egypt",
+    "aliases": ["Ancient Egyptian history", "Ancient Egyptians", "Egyptian antiquities"],
+    "phrases": ["Egypt History Ancient", "Ancient Egyptians", "Egypt Antiquities"],
+    "related": ["Egypt", "Egyptian mythology", "Nile", "Pyramids", "Ancient Rome"],
+    "feature": ["pg15663", "pg43662", "pg15932", "pg16160", "pg35856"],
+    "charts": []
+  },
+  {
+    "name": "British Empire",
+    "aliases": ["British colonialism", "British colonies", "British imperialism"],
+    "phrases": ["Great Britain Colonies", "British colonies", "India History British occupation"],
+    "related": ["United Kingdom", "India", "American Revolution", "Mahatma Gandhi", "Industrial Revolution"],
+    "feature": ["pg35184", "lvthe-making-of-the-british-empire-by-arthur-hassall", "pg40461", "pg49540"],
+    "charts": []
+  },
+  {
+    "name": "Mahatma Gandhi",
+    "aliases": ["Gandhi", "Mohandas Gandhi", "Mohandas K Gandhi", "Mohandas Karamchand Gandhi"],
+    "phrases": ["Gandhi Mahatma"],
+    "related": ["India", "British Empire", "Civil disobedience", "Indian Home Rule"],
+    "years": [1869, 1948],
+    "feature": ["pg40461", "pg67205", "pg24461", "pg41954", "pg40373"],
+    "charts": []
+  },
+  {
+    "name": "Napoleon Bonaparte",
+    "aliases": ["Napoleon", "Napoleon I", "Napoléon Ier"],
+    "phrases": ["Napoleon I Emperor of the French", "Napoleon Emperor of the French"],
+    "related": ["French Revolution", "Napoleonic Wars", "Battle of Waterloo", "France"],
+    "years": [1769, 1821],
+    "feature": ["pg3775", "pg37499", "pg3567", "pg7973"],
+    "charts": []
+  },
+  {
+    "name": "Napoleonic Wars",
+    "aliases": ["Napoleonic War", "Wars of Napoleon", "Napoleonic era"],
+    "phrases": ["Napoleonic War", "Waterloo Battle of"],
+    "related": ["Napoleon Bonaparte", "French Revolution", "Battle of Waterloo", "France", "Russia"],
+    "years": [1803, 1815],
+    "feature": ["pg7973", "pg70699", "pg58268", "pg69670"],
+    "charts": ["owid-126", "maddison-fra"]
+  },
+  {
+    "name": "Battle of Waterloo",
+    "aliases": ["Waterloo 1815", "Waterloo campaign"],
+    "phrases": ["Waterloo Battle of", "Waterloo Campaign"],
+    "related": ["Napoleon Bonaparte", "Napoleonic Wars", "Belgium"],
+    "years": [1815, 1815],
+    "feature": ["pg69670", "pg58268", "pg51143"],
+    "charts": []
+  },
+  {
+    "name": "Winston Churchill",
+    "aliases": ["Winston S Churchill", "Sir Winston Churchill", "Winston Spencer Churchill", "Winston Leonard Spencer Churchill"],
+    "phrases": ["Churchill Winston 1874", "Churchill Home-Coming", "Churchill Safe at Home"],
+    "related": ["United Kingdom", "World War I", "World War II", "British Empire"],
+    "years": [1874, 1965],
+    "feature": ["pg59794", "pg4943", "pg42817", "ia-1941-08-29_Churchill_Homecoming", "ia-1942-02-02_Churchill_Safe_At_Home"],
+    "charts": [],
+    "strict": true
+  },
+  {
+    "name": "Spanish Civil War",
+    "aliases": ["Spanish Civil War 1936-1939", "Civil War in Spain", "Civil War Spain"],
+    "phrases": ["Spain History Civil War 1936-1939"],
+    "related": ["Spain", "World War II", "European civilization"],
+    "years": [1936, 1939],
+    "feature": [],
+    "charts": []
+  },
+  {
+    "name": "Tet Offensive",
+    "aliases": ["Tet Offensive 1968", "1968 Tet Offensive"],
+    "phrases": [],
+    "related": ["Vietnam War", "Battle for Khe Sanh", "Vietnam"],
+    "years": [1968, 1968],
+    "feature": [],
+    "charts": []
+  }
+]

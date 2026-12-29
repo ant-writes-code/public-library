@@ -1,0 +1,47 @@
+# Releasing Library
+
+[Library.html](../Library.html) at the top level is the snapshot linked in the README. Anyone with access to the repository can download it, including before a GitHub Release exists. The code, build tools and data live in [app/](../app/). Keep the full checkout together because the build embeds the project license and [credits](ATTRIBUTION.md).
+
+## Refresh the README download
+
+1. Open a terminal in `app/`. Install dependencies with `npm ci`.
+2. Run `npm run snapshot`. It rebuilds the app, checks the public dataset profile, verifies the HTML and ZIP, then updates the top-level `Library.html`. The standard `npm run portable` command writes to `app/dist/` and leaves that snapshot alone.
+3. Verify the new snapshot in a fresh profile. Update the file size, catalog count and examples in the [README](../README.md) if needed. Review credits for any new material. Only include chart values and images with appropriate rights. See the [dataset policy](../app/datasets/PUBLIC.md).
+4. Commit the reviewed snapshot with the source changes for that version. Keep local databases, backups, API keys, optional enrichment and personal editions out of the repository. On GitHub, test the README download and compare the file to the reviewed build.
+
+The top-level snapshot is a standalone copy. It can stay fixed while development continues in `app/`. GitHub Releases provide versioned downloads and checksums. Only update the shared snapshot deliberately.
+
+## Before making a repository public
+
+Check earlier commits as well as the latest snapshot. Older versions can still contain withdrawn provider exports, including the previous bulk FRED listings. A new commit that removes a file leaves the earlier copies accessible. Where history includes material that should remain private, publish a clean source export in a fresh repository and keep the original history private.
+
+## Test a clean checkout
+
+Use Python 3.12 with SQLite FTS5 and JSON support and Node.js 24 with npm to match CI. Install Playwright in a Python virtual environment if needed. Run these commands from the `app/` folder.
+
+```sh
+python3 tools/scan_history.py
+npm ci
+npm test
+python3 -m pip install playwright
+python3 -m playwright install chromium
+npm run test:browser -- --file
+npm run release
+npm run site
+python3 tools/check_site.py
+```
+
+- The history scan checks common credential patterns and reports the number of non-GitHub commit addresses. Check filenames, commit messages, screenshots and workflow logs for personal information separately.
+- `npm test` tests the index, validation, JavaScript search and feeds, compiles the UI and rebuilds the HTML. It runs the [685-query benchmark](../app/benchmark/README.md). Review changed first cards and subject counts. Check local links and verify a sample at each provider when network access permits. Tests validate link construction and local destinations. They cannot establish live availability.
+- The browser suites exercise both narrow and wide layouts. If your browser blocks local file navigation, `npm run test:browser` serves the exact HTML bytes from an in-memory route for the smoke test. Other suites already use replayed documents and feed responses. Also try a real download, extraction and double-click on a supported desktop before publishing.
+- `npm run release` verifies the profile, size, version, work IDs, chart sources, image references and embedded notices. It writes **Library.html**, **Library.zip** and **SHA256SUMS** under `release/`. The ZIP must contain exactly the tested HTML. On Linux, run `(cd release && sha256sum -c SHA256SUMS)`. On macOS use `shasum -a 256 -c SHA256SUMS` in that directory.
+- `npm run site` builds a local preview under `dist/site/` with matching downloads. Open `index.html` there. The check starts a temporary loopback server, tests the tour and downloads, and compares every byte. Start from a clean build to regenerate the page. Never publish the whole `dist/` folder.
+
+## Review the release
+
+1. Set the version in `app/package.json` and its lockfile. Update [the release notes](CHANGELOG.md), screenshots and totals. Check every newly included source for redistribution terms, required credits, modifications and attribution. A catalog link is the fallback when permission to include a preview is unclear.
+2. Test the HTML offline with a fresh browser profile. Check Home, a collection, a topic, a link-only listing and a chart. Try Tab, Enter, Escape, zoom and arrow keys. Confirm automatic checks wait for consent. Export a sample list and chapter position and restore into another profile. Check **About Library** for the edition, licenses and version.
+3. Review CI on the public commit. The workflow **Draft a release** runs manually against a matching version tag. Run the following GitHub CLI commands from the repository root. Once an approved tag such as `v1.0.0-rc.1` exists and the workflow is on the default branch, dispatch it with `gh workflow run release.yml --ref v1.0.0-rc.1`. It creates a draft. Versions containing a hyphen are marked as prereleases. Review the notes and all three attachments before publishing. GitHub’s generated source archives are separate from the app ZIP.
+4. After the release is published, check the downloads signed out. Set the Pages source to GitHub Actions and allow the release tag in the Pages environment. Run `gh workflow run pages.yml --ref v1.0.0-rc.1` for the matching published tag. This is a separate publication action. The page links to the versioned assets and does not host the app by default. The optional `include_demo` input adds a hosted copy with separate browser storage. Check links, mobile layout and checksums on the deployed page.
+
+For a faulty release, flag the issue in its notes, direct readers to the last known good version and publish a corrected version with a new tag. Follow [the security policy](SECURITY.md) for sensitive incidents.

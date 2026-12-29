@@ -1,0 +1,68 @@
+"""Check a locally packaged landing page offline, including download bytes."""
+from argparse import ArgumentParser
+from pathlib import Path
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from threading import Thread
+import shutil
+from playwright.sync_api import expect, sync_playwright
+
+def check_site(site, shots=None):
+    with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=site)) as server:
+        thread = Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            run(site, shots, f"http://127.0.0.1:{server.server_port}/")
+        finally:
+            server.shutdown()
+            thread.join()
+
+
+def run(site, shots, host):
+    bad = []
+
+    def request(route):
+        if route.request.url.startswith(host):
+            return route.continue_()
+        bad.append(route.request.url)
+        route.abort()
+
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+        page = browser.new_page(accept_downloads=True, service_workers="block", viewport={"width":1440,"height":948})
+        page.route("**/*", request)
+        page.on("pageerror", lambda error: bad.append(str(error)[:120]))
+        page.goto(host + "index.html")
+        page.evaluate("document.fonts.ready")
+        for width in (1440, 960, 810, 540, 390, 320):
+            page.set_viewport_size({"width":width,"height":948})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
+            if shots and width in (1440, 390):
+                page.screenshot(path=shots / f"site-{width}.jpg", full_page=True, quality=90)
+        page.get_by_role("button", name="Collections").press("Enter")
+        expect(page.locator("#moon")).to_be_visible()
+        expect(page.locator('[data-for=moon] img')).to_be_visible()
+        expect(page.locator("#home")).to_be_hidden()
+        page.get_by_text("What works offline?", exact=True).press("Space")
+        expect(page.locator("details[open]")).to_have_count(2)
+        for link in page.locator("a[href]").all():
+            dest = link.get_attribute("href")
+            if dest.startswith("#"):
+                expect(page.locator(dest)).to_have_count(1)
+            elif not dest.startswith("https://"):
+                assert (site / dest).is_file(), dest
+        for name in ("Library.html", "Library.zip", "SHA256SUMS"):
+            with page.expect_download() as event:
+                page.locator(f'a[download][href="{name}"]').click()
+            item = event.value
+            assert item.suggested_filename == name
+            assert item.path().read_bytes() == (site / name).read_bytes()
+        browser.close()
+    assert not bad, bad
+    print("Local tour, narrow layouts, FAQ and three downloads passed.")
+
+
+if __name__ == "__main__":
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--shots", type=Path)
+    check_site(Path(__file__).resolve().parents[1] / "dist/site", parser.parse_args().shots)

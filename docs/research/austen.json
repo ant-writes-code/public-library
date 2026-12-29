@@ -1,0 +1,167 @@
+{
+  "text_snapshots": {
+    "Standard Ebooks": "https://github.com/standardebooks/jane-austen_pride-and-prejudice/tree/91ffbebc833e7e4d06730afbb81a6024dc92e7cc",
+    "Gutenberg 1342": "https://github.com/GITenberg/Pride-and-Prejudice_1342/blob/81db45c9c48c592f0b77f01fc59e677ad0a5634e/1342-0.txt",
+    "Gutenberg 42671": "https://github.com/GITenberg/Pride-and-Prejudice_42671/blob/eb6e7f3ab94b31f44bd9a644514e97f6c3d93663/42671.txt"
+  },
+  "standard_ebooks_declared_sources": [
+    "https://www.gutenberg.org/ebooks/42671",
+    "https://catalog.hathitrust.org/Record/000429470"
+  ],
+  "unique_five_word_sequences": {
+    "Standard Ebooks": 122078,
+    "Gutenberg 1342": 122103,
+    "Gutenberg 42671": 122601
+  },
+  "five_word_jaccard_similarity": {
+    "Standard Ebooks vs Gutenberg 1342": 0.92055277,
+    "Standard Ebooks vs Gutenberg 42671": 0.9521378,
+    "Gutenberg 1342 vs Gutenberg 42671": 0.89992003
+  },
+  "selected_audio_snapshots": [
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/pride-and-prejudice-by-jane-austen.json",
+      "title": "Pride and Prejudice",
+      "language": "English",
+      "read_by": [
+        "LibriVox Volunteers"
+      ],
+      "section_count": 37,
+      "sections_per_reader_id": {
+        "168": 3,
+        "19": 4,
+        "89": 6,
+        "200": 2,
+        "17": 2,
+        "459": 2,
+        "30": 7,
+        "322": 3,
+        "39": 4,
+        "824": 1,
+        "20": 1,
+        "318": 1,
+        "700": 1
+      },
+      "sections_without_reader_ids": 0,
+      "listed_seconds": 47204,
+      "summed_seconds": 47203
+    },
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/pride-and-prejudice-by-jane-austen-solo-project.json",
+      "title": "Pride and Prejudice (version 2)",
+      "language": "English",
+      "read_by": [
+        "Annie Coleman Rothenberg"
+      ],
+      "section_count": 35,
+      "sections_per_reader_id": {
+        "30": 35
+      },
+      "sections_without_reader_ids": 0,
+      "listed_seconds": 48301,
+      "summed_seconds": 48286
+    },
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/pride-and-prejudice-by-jane-austen-2.json",
+      "title": "Pride and Prejudice (version 3)",
+      "language": "English",
+      "read_by": [
+        "Karen Savage"
+      ],
+      "section_count": 61,
+      "sections_per_reader_id": {
+        "103": 61
+      },
+      "sections_without_reader_ids": 0,
+      "listed_seconds": 37380,
+      "summed_seconds": 38768
+    },
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/pride-and-prejudice-solo-version-3-by-jane-austen.json",
+      "title": "Pride and Prejudice (version 4)",
+      "language": "English",
+      "read_by": [
+        "Elizabeth Klett"
+      ],
+      "section_count": 61,
+      "sections_per_reader_id": {
+        "1259": 61
+      },
+      "sections_without_reader_ids": 0,
+      "listed_seconds": 40193,
+      "summed_seconds": 40193
+    },
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/pride-and-prejudice-v-4-by-jane-austen.json",
+      "title": "Pride and Prejudice (version 5)",
+      "language": "English",
+      "read_by": [
+        "LibriVox Volunteers"
+      ],
+      "section_count": 57,
+      "sections_per_reader_id": {
+        "345": 15,
+        "3361": 42
+      },
+      "sections_without_reader_ids": 0,
+      "listed_seconds": 52012,
+      "summed_seconds": 52012
+    },
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/pride-and-prejudice-by-jane-austen-3.json",
+      "title": "Pride and Prejudice (version 6, dramatic reading)",
+      "language": "English",
+      "read_by": [
+        "LibriVox Volunteers"
+      ],
+      "section_count": 61,
+      "sections_per_reader_id": {},
+      "sections_without_reader_ids": 61,
+      "listed_seconds": 43071,
+      "summed_seconds": 43071
+    },
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/orgullo-y-prejuicio1-by-jane-austen.json",
+      "title": "Orgullo y prejuicio (Vol 1)",
+      "language": "Spanish",
+      "read_by": [
+        "Victor Villarraza"
+      ],
+      "section_count": 34,
+      "sections_per_reader_id": {
+        "8882": 34
+      },
+      "sections_without_reader_ids": 0,
+      "listed_seconds": 28140,
+      "summed_seconds": 28140
+    },
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/orgullo-y-prejuicio-vol-2-by-jane-austen.json",
+      "title": "Orgullo y Prejuicio (Vol 2)",
+      "language": "Spanish",
+      "read_by": [
+        "Victor Villarraza"
+      ],
+      "section_count": 27,
+      "sections_per_reader_id": {
+        "8882": 27
+      },
+      "sections_without_reader_ids": 0,
+      "listed_seconds": 29362,
+      "summed_seconds": 29362
+    },
+    {
+      "snapshot": "https://github.com/smwa/wistfulbooks/blob/d78f21372ddd74eae1c31b3976150db695766c7d/catalog/books/pride-and-prejudice-a-play-by-mary-keith-medbery-mackaye.json",
+      "title": "Pride and Prejudice: A Play",
+      "language": "English",
+      "read_by": [
+        "LibriVox Volunteers"
+      ],
+      "section_count": 4,
+      "sections_per_reader_id": {},
+      "sections_without_reader_ids": 4,
+      "listed_seconds": 9775,
+      "summed_seconds": 9775
+    }
+  ]
+}

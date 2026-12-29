@@ -1,0 +1,942 @@
+[
+  {
+    "name": "Art history",
+    "aliases": ["history of art", "history of painting", "art movements", "artistic movements", "history of art movements", "art styles"],
+    "phrases": ["history of art", "history of painting", "painting history", "sculpture history"],
+    "strict": true,
+    "feature": ["pg24726", "pg18900", "pg65276", "pg39000"],
+    "related": ["Renaissance", "Baroque", "Romanticism", "Impressionism", "Modern art", "Japanese art"]
+  },
+  {
+    "name": "Gothic art",
+    "years": [1140, 1500],
+    "aliases": ["Gothic architecture"],
+    "phrases": ["art gothic", "architecture gothic", "Gothic architecture"],
+    "feature": ["pg54701", "pg33837", "pg58907", "pg59924"],
+    "related": ["Renaissance", "Art history", "Arts and Crafts movement"]
+  },
+  {
+    "name": "Renaissance",
+    "years": [1300, 1600],
+    "aliases": ["Renaissance art", "Italian Renaissance", "Renaissance artists", "Renaissance painting", "Renaissance paintings", "Italian Renaissance art", "Renaissance painters"],
+    "phrases": ["art Renaissance", "arts Renaissance"],
+    "exclude": ["Harlem Renaissance", "Renaissance of the vocal art"],
+    "feature": ["pg11559", "pg2074", "pg2398", "pg17408"],
+    "related": ["Leonardo da Vinci", "Michelangelo", "Raphael", "Sandro Botticelli", "Albrecht Dürer", "Baroque"]
+  },
+  {
+    "name": "High Renaissance",
+    "years": [1490, 1527],
+    "aliases": ["High Renaissance art"],
+    "phrases": [],
+    "feature": ["pg5000", "pg11242", "pg19314"],
+    "related": ["Renaissance", "Leonardo da Vinci", "Michelangelo", "Raphael"]
+  },
+  {
+    "name": "Baroque",
+    "years": [1600, 1750],
+    "aliases": ["Baroque art", "Baroque painting", "Baroque artists", "Baroque period"],
+    "phrases": ["Baroque architecture"],
+    "feature": ["pg73719", "pg77325", "pg41541", "pg30316"],
+    "related": ["Rembrandt", "Peter Paul Rubens", "Diego Velázquez", "Dutch Golden Age", "Rococo"]
+  },
+  {
+    "name": "Dutch Golden Age",
+    "years": [1588, 1672],
+    "aliases": ["Dutch art", "Dutch painting", "Dutch Golden Age painting"],
+    "phrases": ["painting Dutch", "Dutch painting"],
+    "feature": ["pg59473", "pg19602", "pg31183"],
+    "related": ["Rembrandt", "Baroque", "Art history"]
+  },
+  {
+    "name": "Rococo",
+    "years": [1715, 1780],
+    "aliases": ["Rococo art", "Rococo painting", "Rococo artists"],
+    "phrases": [],
+    "feature": ["pg41621", "pg42118"],
+    "related": ["Antoine Watteau", "Jean-Honoré Fragonard", "Baroque", "Neoclassicism"]
+  },
+  {
+    "name": "Neoclassicism",
+    "years": [1750, 1830],
+    "aliases": ["neo classicism", "neoclassical art", "neoclassical painting", "neoclassical artists"],
+    "phrases": ["neoclassical art", "neoclassical painting"],
+    "feature": ["pg75887", "pg42573", "pg31441"],
+    "related": ["Jacques-Louis David", "Jean-Auguste-Dominique Ingres", "Rococo", "Romanticism"]
+  },
+  {
+    "name": "Romanticism",
+    "years": [1790, 1850],
+    "aliases": ["Romanticism art", "Romanticism painting", "Romantic art", "Romantic painting", "Romantic artists", "Romantic movement", "Romantic era"],
+    "phrases": ["Romantic school", "Romantic painters"],
+    "feature": ["pg15931", "pg39943", "pg64312", "pg64514"],
+    "related": ["Eugène Delacroix", "J. M. W. Turner", "Francisco Goya", "William Blake", "Neoclassicism", "Realism"]
+  },
+  {
+    "name": "Realism",
+    "years": [1840, 1880],
+    "aliases": ["Realism in art", "Realism art", "Realist art", "Realist painting", "Realist painters", "Realism painting", "French Realism"],
+    "phrases": ["realism in art", "realist painting", "realism in literature"],
+    "strict": true,
+    "feature": ["pg71623", "pg13119", "pg41939", "pg36533"],
+    "related": ["Rosa Bonheur", "Jean-François Millet", "Romanticism", "Impressionism", "French painting"]
+  },
+  {
+    "name": "Pre-Raphaelite",
+    "years": [1848, 1900],
+    "aliases": ["Pre-Raphaelites", "Pre-Raphaelitism", "Pre-Raphaelite Brotherhood", "Pre-Raphaelite art", "Pre-Raphaelite movement", "preraphaelite", "preraphaelites"],
+    "phrases": ["Pre-Raphaelites", "Pre-Raphaelitism", "Præraphaelite"],
+    "feature": ["pg52008", "pg78022", "pg23593", "pg55377"],
+    "related": ["Dante Gabriel Rossetti", "Arts and Crafts movement", "Symbolism", "Romanticism"]
+  },
+  {
+    "name": "Arts and Crafts movement",
+    "years": [1860, 1920],
+    "aliases": ["arts and crafts", "arts & crafts movement", "arts and crafts design"],
+    "phrases": [],
+    "feature": ["pg33350", "pg36250", "pg3773", "pg53954"],
+    "related": ["William Morris", "Art Nouveau", "Pre-Raphaelite", "Decorative arts"]
+  },
+  {
+    "name": "Impressionism",
+    "years": [1860, 1886],
+    "aliases": ["Impressionists", "Impressionist", "Impressionist art", "Impressionist painting", "Impressionist paintings", "Impressionism art", "Impressionism painting", "Impressionist artists", "Impressionist painters", "French Impressionism", "French Impressionists"],
+    "phrases": ["Impressionist artists", "Impressionist painting", "French Impressionists", "Impressionist painters"],
+    "exclude": ["post Impressionism", "post Impressionist"],
+    "feature": ["pg69533", "pg14056", "pg39886", "pg79839"],
+    "related": ["Claude Monet", "Édouard Manet", "Edgar Degas", "Pierre-Auguste Renoir", "Post-Impressionism", "Japanese prints"]
+  },
+  {
+    "name": "Post-Impressionism",
+    "years": [1886, 1905],
+    "aliases": ["postimpressionism", "postimpressionist", "postimpressionists", "post-impressionist", "post-impressionists", "post-impressionist painting", "post-impressionist art", "post-impressionist artists"],
+    "phrases": ["Post-Impressionist", "Post-Impressionists", "postimpressionism"],
+    "feature": ["pg64936", "pg13395", "pg40393", "lvthe-letters-of-a-post-impressionist-by-vincent-van-gogh"],
+    "related": ["Vincent van Gogh", "Paul Cézanne", "Paul Gauguin", "Impressionism", "Cubism"]
+  },
+  {
+    "name": "Symbolism",
+    "years": [1880, 1910],
+    "aliases": ["Symbolism art", "Symbolist art", "Symbolist movement", "Symbolist artists", "Symbolist painting", "Symbolism in art"],
+    "phrases": ["Symbolism literary movement", "Symbolism in literature", "Symbolism in art", "Symbolist movement", "Symbolistes"],
+    "strict": true,
+    "feature": ["pg53849", "pg46212", "pg43441", "pg50365"],
+    "related": ["Pre-Raphaelite", "Aubrey Beardsley", "Paul Gauguin", "Modernism"]
+  },
+  {
+    "name": "Art Nouveau",
+    "years": [1890, 1914],
+    "aliases": ["artnouveau", "Art Nouveau design", "Art Nouveau artists", "Jugendstil"],
+    "phrases": ["Jugendstil"],
+    "feature": ["pg49559", "pg50171"],
+    "related": ["Aubrey Beardsley", "Alphonse Mucha", "Arts and Crafts movement", "Poster art", "Decorative arts", "Japanese prints"]
+  },
+  {
+    "name": "Modern art",
+    "aliases": ["modern painting", "modern artists", "modern art history", "modern painters"],
+    "phrases": ["Art modern 20th century", "Modern painting", "Modern painters"],
+    "feature": ["pg39886", "pg43792", "pg13395", "pg8162"],
+    "related": ["Modernism", "Post-Impressionism", "Cubism", "Expressionism", "Avant-garde"]
+  },
+  {
+    "name": "Modernism",
+    "aliases": ["Modernist art", "Modernist movement", "Modernist artists", "Modernism art", "Modernist painting"],
+    "phrases": ["Modernism literature", "Modernism art", "Modernist poetry", "Modernist painting"],
+    "strict": true,
+    "feature": ["pg39886", "pg13395", "pg76401", "pg20921"],
+    "related": ["Modern art", "Avant-garde", "Cubism", "Harlem Renaissance", "Wassily Kandinsky"]
+  },
+  {
+    "name": "Avant-garde",
+    "aliases": ["avantgarde", "avant-garde art", "avant-garde movement"],
+    "phrases": ["avant garde aesthetics"],
+    "feature": ["pg77565", "pg55638", "pg28144"],
+    "related": ["Modernism", "Cubism", "Futurism", "Dada", "Surrealism"]
+  },
+  {
+    "name": "Fauvism",
+    "years": [1905, 1908],
+    "aliases": ["Fauves", "Les Fauves", "Fauvist art", "Fauvist painting"],
+    "phrases": ["Fauvist painting", "les fauves"],
+    "feature": [],
+    "related": ["Henri Matisse", "Post-Impressionism", "Modern art", "Expressionism"]
+  },
+  {
+    "name": "Cubism",
+    "years": [1907, 1920],
+    "aliases": ["Cubist art", "Cubist painting", "Cubist artists", "Cubists", "Cubist"],
+    "phrases": ["Cubists", "Cubist painting", "Cubist art"],
+    "feature": ["pg55638", "pg64936", "pg41423"],
+    "related": ["Pablo Picasso", "Paul Cézanne", "Post-Impressionism", "Futurism", "Modern art"]
+  },
+  {
+    "name": "Futurism",
+    "years": [1909, 1944],
+    "aliases": ["Italian Futurism", "Futurist art", "Futurism art", "Futurist movement", "Futurismo"],
+    "phrases": ["Futurism art", "Futurism literary movement", "I manifesti del futurismo"],
+    "strict": true,
+    "feature": ["pg28144", "pg41157", "pg50697"],
+    "related": ["Avant-garde", "Cubism", "Modernism", "Expressionism"]
+  },
+  {
+    "name": "Expressionism",
+    "years": [1905, 1925],
+    "aliases": ["German Expressionism", "Expressionist art", "Expressionist painting", "Expressionism art", "Expressionist artists"],
+    "phrases": ["Expressionismus", "Expressionist painting"],
+    "exclude": ["abstract expressionism"],
+    "feature": ["pg72877", "pg5321", "pg32450"],
+    "related": ["Wassily Kandinsky", "Modern art", "Symbolism", "Cubism"]
+  },
+  {
+    "name": "Surrealism",
+    "years": [1924, 1966],
+    "aliases": ["Surrealist", "Surrealists", "Surrealist art", "Surrealist painting", "Surrealist artists", "Surrealism art"],
+    "phrases": ["Surrealist painting", "Surrealist art"],
+    "strict": true,
+    "feature": ["pg60417", "ia-TribuneA1924"],
+    "related": ["André Breton", "Avant-garde", "Pablo Picasso", "Modernism"]
+  },
+  {
+    "name": "Harlem Renaissance",
+    "years": [1918, 1937],
+    "aliases": ["New Negro movement", "Harlem Renaissance art", "Harlem Renaissance artists", "Harlem Renaissance poetry", "Harlem Renaissance literature"],
+    "phrases": ["New Negro movement"],
+    "feature": ["pg71448", "pg74745", "pg64989", "pg73549"],
+    "related": ["Langston Hughes", "Zora Neale Hurston", "Claude McKay", "Modernism", "Jazz Age"]
+  },
+  {
+    "name": "Art Deco architecture",
+    "years": [1920, 1940],
+    "aliases": ["Art Deco buildings", "Art Deco skyscrapers"],
+    "related": ["Art Deco", "Modern architecture", "Bauhaus"]
+  },
+  {
+    "name": "Art Deco",
+    "years": [1920, 1940],
+    "aliases": ["artdeco", "Art Deco design", "Art Deco style", "Art Deco artists"],
+    "phrases": [],
+    "feature": [],
+    "related": ["Art Nouveau", "Decorative arts", "Poster art", "Modern architecture"]
+  },
+  {
+    "name": "Abstract art",
+    "aliases": ["abstract painting", "abstract artists", "abstraction in art"],
+    "phrases": ["abstract painting", "nonobjective art"],
+    "feature": ["pg5321"],
+    "related": ["Wassily Kandinsky", "Expressionism", "Cubism", "Modern art"]
+  },
+  {
+    "name": "Abstract Expressionism",
+    "years": [1940, 1965],
+    "aliases": ["abstract expressionist", "abstract expressionist art", "abstract expressionists", "abstract expressionist painting", "action painting"],
+    "phrases": ["abstract expressionists", "abstract expressionist painting", "action painting"],
+    "feature": [],
+    "related": ["Abstract art", "Wassily Kandinsky", "Expressionism", "Surrealism"]
+  },
+  {
+    "name": "Pop Art",
+    "years": [1950, 1970],
+    "aliases": ["popart", "Pop artists", "Pop Art movement", "Pop Art artists"],
+    "phrases": ["pop artists"],
+    "feature": [],
+    "related": ["Poster art", "Modern art", "Avant-garde"]
+  },
+  {
+    "name": "Japanese prints",
+    "aliases": ["Japanese woodblock prints", "Japanese woodcuts", "ukiyo e", "ukiyoe", "ukiyo ye", "Japanese woodblock printing"],
+    "phrases": ["ukiyoe", "ukiyo ye", "color prints Japanese", "Japanese colour prints", "wood engraving Japan"],
+    "feature": ["pg69418", "pg46753", "pg42811", "pg79936"],
+    "related": ["Katsushika Hokusai", "Japanese art", "Impressionism", "Poster art"]
+  },
+  {
+    "name": "Women artists",
+    "aliases": ["women painters", "female artists", "female painters", "women in art"],
+    "phrases": ["women painters biography", "women artists biography", "women in the fine arts"],
+    "strict": true,
+    "feature": ["pg39000", "pg69897", "pg12045"],
+    "related": ["Rosa Bonheur", "Élisabeth Vigée Le Brun", "Kate Greenaway", "Art history", "French painting"]
+  },
+  {
+    "name": "French painting",
+    "aliases": ["French art", "French painters"],
+    "phrases": ["painting French", "art French"],
+    "feature": ["pg17244", "pg59288", "pg14056", "pg16758"],
+    "related": ["Jacques-Louis David", "Eugène Delacroix", "Impressionism", "Post-Impressionism", "Realism"]
+  },
+  {
+    "name": "Decorative arts",
+    "aliases": ["decorative art", "decorative design"],
+    "phrases": ["decorative art"],
+    "feature": ["pg59971", "pg59746", "pg36250", "pg49559"],
+    "related": ["Art Nouveau", "Arts and Crafts movement", "Poster art", "William Morris"]
+  },
+  {
+    "name": "Modern architecture",
+    "aliases": ["modernist architecture", "modern architecture history"],
+    "phrases": ["architecture modern"],
+    "feature": ["pg70079"],
+    "related": ["Decorative arts", "Modernism", "Gothic art"]
+  },
+  {
+    "name": "Poster art",
+    "aliases": ["poster design", "advertising posters", "posters"],
+    "phrases": ["posters", "poster advertising"],
+    "feature": ["pg45555", "pg35753", "pg71042"],
+    "related": ["Art Nouveau", "Aubrey Beardsley", "Japanese prints", "Decorative arts"]
+  },
+  {
+    "name": "Medieval art",
+    "aliases": ["Middle Ages art", "art of the Middle Ages"],
+    "phrases": ["art medieval", "medieval painting"],
+    "feature": ["pg59924", "pg18212", "pg61001"],
+    "related": ["Gothic art", "Byzantine art", "Islamic art", "Renaissance"]
+  },
+  {
+    "name": "Byzantine art",
+    "aliases": ["Byzantine architecture", "Byzantine churches"],
+    "phrases": ["architecture Byzantine", "Byzantine churches", "art Byzantine"],
+    "feature": ["pg29077", "pg66302", "pg65404"],
+    "related": ["Medieval art", "Gothic art", "Islamic art"]
+  },
+  {
+    "name": "Islamic art",
+    "aliases": ["art of Islam", "Islamic architecture"],
+    "phrases": ["art Islamic", "architecture Islamic"],
+    "feature": ["pg26473", "pg78943", "pg59776"],
+    "related": ["Byzantine art", "Indian painting", "Decorative arts"]
+  },
+  {
+    "name": "Chinese painting",
+    "aliases": ["Chinese painters", "Chinese art"],
+    "phrases": ["painting Chinese", "Chinese painters"],
+    "feature": ["pg22288", "pg67358"],
+    "related": ["Japanese art", "Japanese prints", "Indian painting"]
+  },
+  {
+    "name": "Indian painting",
+    "aliases": ["Indian miniature painting", "Indian miniatures", "Indian paintings"],
+    "phrases": ["Hindu painting", "painting India"],
+    "feature": ["pg11924"],
+    "related": ["Chinese painting", "Islamic art", "Japanese art"]
+  },
+  {
+    "name": "Northern Renaissance",
+    "years": [1400, 1600],
+    "aliases": ["Northern Renaissance art", "German Renaissance"],
+    "phrases": [],
+    "feature": ["pg49933", "pg41798", "pg64208", "pg3226"],
+    "related": ["Albrecht Dürer", "Renaissance", "Dutch Golden Age"]
+  },
+  {
+    "name": "Romantic poetry",
+    "aliases": ["Romantic poets", "English Romantic poetry"],
+    "phrases": ["Lyrical Ballads"],
+    "feature": ["pg9622", "pg1934", "lvromantic-poetry-001"],
+    "related": ["William Blake", "Romanticism", "Symbolism"]
+  },
+  {
+    "name": "Dada",
+    "years": [1916, 1924],
+    "aliases": ["Dadaism", "Dadaist", "Dada art", "Dada movement", "Dadaists"],
+    "phrases": ["Dadaism", "Dadaist literature", "Dadaist art"],
+    "strict": true,
+    "feature": ["pg32814", "pg56801"],
+    "related": ["Surrealism", "Avant-garde", "Cubism", "Futurism"]
+  },
+  {
+    "name": "Bauhaus",
+    "years": [1919, 1933],
+    "aliases": ["Bauhaus movement", "Bauhaus design", "Bauhaus architecture"],
+    "phrases": [],
+    "feature": [],
+    "related": ["Wassily Kandinsky", "Modern architecture", "Modernism", "Abstract art"]
+  },
+  {
+    "name": "Jazz Age",
+    "years": [1920, 1929],
+    "aliases": ["Jazz Age literature", "Roaring Twenties", "Roaring 20s"],
+    "phrases": [],
+    "feature": ["pg6695", "pg64317", "pg805", "pg9830"],
+    "related": ["Harlem Renaissance", "Langston Hughes", "Modernism"]
+  },
+  {
+    "name": "Minimalism",
+    "aliases": ["Minimal art", "Minimalist art", "Minimalist movement"],
+    "phrases": ["minimalist art", "minimal art"],
+    "feature": [],
+    "related": ["Abstract art", "Modern architecture", "Modern art"]
+  },
+  {
+    "name": "Contemporary art",
+    "aliases": ["contemporary artists", "contemporary painting"],
+    "phrases": [],
+    "feature": [],
+    "related": ["Modern art", "Abstract art", "Art history"]
+  },
+  {
+    "name": "Pointillism",
+    "years": [1886, 1910],
+    "aliases": ["Pointillist art", "Pointillists", "Neo-Impressionism", "neoimpressionism"],
+    "phrases": ["Pointillist painting", "Neo-Impressionism"],
+    "feature": [],
+    "related": ["Post-Impressionism", "Impressionism", "French painting"]
+  },
+  {
+    "name": "American painting",
+    "aliases": ["American painters", "American art"],
+    "phrases": ["American masters of painting"],
+    "feature": ["pg73811", "pg59694"],
+    "related": ["Norman Rockwell", "Harlem Renaissance", "Landscape painting"]
+  },
+  {
+    "name": "Landscape painting",
+    "aliases": ["landscape art", "landscape painters"],
+    "phrases": [],
+    "feature": ["pg63388", "pg65962", "lvthe-art-of-landscape-painting-in-oil-colour-by-sir-alfred-edward-east"],
+    "related": ["J. M. W. Turner", "Claude Monet", "American painting"]
+  },
+  {
+    "name": "Hudson River School",
+    "years": [1825, 1880],
+    "aliases": ["Hudson River painters"],
+    "phrases": [],
+    "feature": [],
+    "related": ["American painting", "Landscape painting", "Romanticism"]
+  },
+  {
+    "name": "Mexican art",
+    "aliases": ["Mexican artists"],
+    "phrases": ["decorative arts Mexico"],
+    "feature": ["pg79018", "pg60214"],
+    "related": ["Decorative arts", "Mural painting", "Art history"]
+  },
+  {
+    "name": "Mural painting",
+    "aliases": ["murals", "frescoes", "fresco painting"],
+    "phrases": ["fresco painting"],
+    "feature": ["pg58159"],
+    "related": ["Michelangelo", "Renaissance", "Mexican art"]
+  },
+  {
+    "name": "Mexican muralism",
+    "aliases": ["Mexican murals", "Mexican muralists", "Mexican mural movement"],
+    "phrases": [],
+    "feature": [],
+    "related": ["Mexican art", "Mural painting", "Modern art"]
+  },
+  {
+    "name": "Afrofuturism",
+    "aliases": ["Afro futurism", "Afrofuturist art"],
+    "phrases": [],
+    "feature": [],
+    "related": ["Of One Blood", "Black No More", "Darkwater", "Harlem Renaissance"]
+  },
+  {
+    "name": "Leonardo da Vinci",
+    "artist": true,
+    "years": [1452, 1519],
+    "aliases": ["da Vinci", "daVinci", "Leonardo daVinci", "Leonardo Vinci"],
+    "phrases": ["da Vinci Leonardo", "Léonard de Vinci"],
+    "feature": ["pg5000", "pg46915", "lvthoughts-on-art-and-life-by-leonardo-da-vinci", "pg56844"],
+    "related": ["Renaissance", "Michelangelo", "Raphael", "High Renaissance"]
+  },
+  {
+    "name": "Michelangelo",
+    "artist": true,
+    "years": [1475, 1564],
+    "aliases": ["Michelangelo Buonarroti", "Michael Angelo"],
+    "phrases": ["Michael Angelo Buonarroti"],
+    "exclude": ["Michelangelo of the United States Capitol", "Michelangelo s shoulder"],
+    "feature": ["pg11242", "pg17212", "pg60394", "pg46599"],
+    "related": ["Renaissance", "Leonardo da Vinci", "Raphael", "Auguste Rodin"]
+  },
+  {
+    "name": "Raphael",
+    "artist": true,
+    "years": [1483, 1520],
+    "aliases": ["Raffaello Sanzio", "Raphael Sanzio", "Raphael the painter"],
+    "phrases": ["Raphael 1483", "Raffaello Sanzio"],
+    "strict": true,
+    "feature": ["pg19314", "pg44033", "pg60824"],
+    "related": ["Renaissance", "Michelangelo", "Leonardo da Vinci"]
+  },
+  {
+    "name": "Sandro Botticelli",
+    "artist": true,
+    "years": [1445, 1510],
+    "aliases": ["Botticelli"],
+    "phrases": ["Botticelli Sandro"],
+    "feature": ["pg39942", "pg61501"],
+    "related": ["Renaissance", "Leonardo da Vinci", "Michelangelo"]
+  },
+  {
+    "name": "Albrecht Dürer",
+    "artist": true,
+    "years": [1471, 1528],
+    "aliases": ["Dürer", "Duerer", "Albrecht Duerer", "Albert Dürer"],
+    "phrases": ["Dürer Albrecht", "Albert Dürer"],
+    "feature": ["pg9837", "pg3226", "pg37103", "pg51223"],
+    "related": ["Renaissance", "Leonardo da Vinci", "Rembrandt"]
+  },
+  {
+    "name": "Rembrandt",
+    "artist": true,
+    "years": [1606, 1669],
+    "aliases": ["Rembrandt van Rijn", "Rembrandt Harmenszoon van Rijn"],
+    "phrases": [],
+    "exclude": ["Gaspard de la nuit"],
+    "feature": ["pg19602", "pg32661", "pg31183", "pg31127"],
+    "related": ["Dutch Golden Age", "Baroque", "Peter Paul Rubens", "Diego Velázquez"]
+  },
+  {
+    "name": "Peter Paul Rubens",
+    "artist": true,
+    "years": [1577, 1640],
+    "aliases": ["Rubens", "Peter Rubens"],
+    "phrases": ["Rubens Peter Paul"],
+    "feature": ["pg41541", "pg60502", "pg22564"],
+    "related": ["Baroque", "Rembrandt", "Diego Velázquez"]
+  },
+  {
+    "name": "Diego Velázquez",
+    "artist": true,
+    "years": [1599, 1660],
+    "aliases": ["Velázquez", "Diego Rodríguez de Silva y Velázquez"],
+    "phrases": ["Velázquez Diego"],
+    "feature": ["pg30316", "pg65034", "pg30280"],
+    "related": ["Baroque", "Francisco Goya", "Peter Paul Rubens", "Rembrandt"]
+  },
+  {
+    "name": "Antoine Watteau",
+    "artist": true,
+    "years": [1684, 1721],
+    "aliases": ["Watteau", "Jean Antoine Watteau"],
+    "phrases": ["Watteau Antoine"],
+    "feature": ["pg41621"],
+    "related": ["Rococo", "Jean-Honoré Fragonard", "French painting"]
+  },
+  {
+    "name": "Jean-Honoré Fragonard",
+    "artist": true,
+    "years": [1732, 1806],
+    "aliases": ["Fragonard"],
+    "phrases": ["Fragonard Jean Honoré"],
+    "feature": ["pg42118"],
+    "related": ["Rococo", "Antoine Watteau", "French painting"]
+  },
+  {
+    "name": "Élisabeth Vigée Le Brun",
+    "artist": true,
+    "years": [1755, 1842],
+    "aliases": ["Vigée Le Brun", "Vigée Lebrun", "Élisabeth Vigée Lebrun", "Louise Élisabeth Vigée Lebrun"],
+    "phrases": ["Vigée Lebrun", "Vigée Le Brun"],
+    "feature": ["pg31934", "lvmemoirs-of-madame-vigee-lebrun-by-elisabeth-louise-vigee-le-brun", "pg30314"],
+    "related": ["Women artists", "Rococo", "French painting", "Jacques-Louis David"]
+  },
+  {
+    "name": "Jacques-Louis David",
+    "artist": true,
+    "years": [1748, 1825],
+    "aliases": ["Jacques David"],
+    "phrases": ["David Jacques Louis"],
+    "feature": ["pg75887", "pg31441"],
+    "related": ["Neoclassicism", "Jean-Auguste-Dominique Ingres", "French painting"]
+  },
+  {
+    "name": "Jean-Auguste-Dominique Ingres",
+    "artist": true,
+    "years": [1780, 1867],
+    "aliases": ["Ingres", "Jean Auguste Ingres"],
+    "phrases": ["Ingres Jean", "Ingres"],
+    "feature": ["pg42573", "pg47704"],
+    "related": ["Neoclassicism", "Jacques-Louis David", "Eugène Delacroix"]
+  },
+  {
+    "name": "Francisco Goya",
+    "artist": true,
+    "years": [1746, 1828],
+    "aliases": ["Goya", "Francisco de Goya"],
+    "phrases": ["Goya Francisco", "Francisco de Goya"],
+    "feature": ["pg64514", "pg60117", "pg42425"],
+    "related": ["Romanticism", "Diego Velázquez", "Eugène Delacroix"]
+  },
+  {
+    "name": "Eugène Delacroix",
+    "artist": true,
+    "years": [1798, 1863],
+    "aliases": ["Delacroix"],
+    "phrases": ["Delacroix Eugène"],
+    "feature": ["pg39943", "pg54020", "pg54421", "pg54600"],
+    "related": ["Romanticism", "Jean-Auguste-Dominique Ingres", "Francisco Goya", "French painting"]
+  },
+  {
+    "name": "J. M. W. Turner",
+    "artist": true,
+    "years": [1775, 1851],
+    "aliases": ["JMW Turner", "Joseph Mallord William Turner", "William Turner", "Turner painter"],
+    "phrases": ["Turner J M W", "Joseph Mallord William Turner"],
+    "feature": ["pg64312", "pg63798", "pg40878", "pg56923"],
+    "related": ["Romanticism", "Claude Monet", "Eugène Delacroix"]
+  },
+  {
+    "name": "Rosa Bonheur",
+    "artist": true,
+    "years": [1822, 1899],
+    "aliases": ["Bonheur"],
+    "phrases": ["Bonheur Rosa"],
+    "feature": ["pg41939", "pg39000"],
+    "related": ["Women artists", "Realism", "French painting"]
+  },
+  {
+    "name": "Jean-François Millet",
+    "artist": true,
+    "years": [1814, 1875],
+    "aliases": ["Jean Millet", "Millet painter"],
+    "phrases": ["Millet Jean François"],
+    "feature": ["pg13119", "pg43068"],
+    "related": ["Realism", "French painting", "Vincent van Gogh"]
+  },
+  {
+    "name": "Dante Gabriel Rossetti",
+    "artist": true,
+    "years": [1828, 1882],
+    "aliases": ["Dante Rossetti", "D G Rossetti"],
+    "phrases": ["Rossetti Dante Gabriel", "Dante Rossetti"],
+    "feature": ["pg52008", "pg25574", "pg78022", "pg3692"],
+    "related": ["Pre-Raphaelite", "William Morris", "Symbolism"]
+  },
+  {
+    "name": "William Morris",
+    "artist": true,
+    "years": [1834, 1896],
+    "aliases": [],
+    "phrases": ["Morris William 1834"],
+    "exclude": ["Hughes William Morris"],
+    "feature": ["pg39725", "pg3773", "pg53954", "pg63288"],
+    "related": ["Arts and Crafts movement", "Dante Gabriel Rossetti", "Decorative arts"]
+  },
+  {
+    "name": "Aubrey Beardsley",
+    "artist": true,
+    "years": [1872, 1898],
+    "aliases": ["Beardsley"],
+    "phrases": ["Beardsley Aubrey"],
+    "feature": ["pg50171", "pg75239", "pg33347", "pg50060"],
+    "related": ["Art Nouveau", "Poster art", "Symbolism"]
+  },
+  {
+    "name": "Katsushika Hokusai",
+    "artist": true,
+    "years": [1760, 1849],
+    "aliases": ["Hokusai", "Hokousai"],
+    "phrases": ["Hokousai"],
+    "feature": ["pg18724"],
+    "related": ["Japanese prints", "Japanese art", "Impressionism"]
+  },
+  {
+    "name": "Claude Monet",
+    "artist": true,
+    "years": [1840, 1926],
+    "aliases": ["Monet", "Oscar Claude Monet"],
+    "phrases": ["Monet Claude"],
+    "feature": ["pg79839", "pg75353"],
+    "related": ["Impressionism", "Édouard Manet", "Pierre-Auguste Renoir", "Japanese prints"]
+  },
+  {
+    "name": "Édouard Manet",
+    "artist": true,
+    "years": [1832, 1883],
+    "aliases": ["Manet"],
+    "phrases": ["Manet Édouard", "Éd Manet"],
+    "feature": ["pg35986", "pg57461", "pg61528"],
+    "related": ["Impressionism", "Claude Monet", "Edgar Degas", "French painting"]
+  },
+  {
+    "name": "Edgar Degas",
+    "artist": true,
+    "years": [1834, 1917],
+    "aliases": ["Degas"],
+    "phrases": ["Degas Edgar", "Degas"],
+    "feature": ["pg61528"],
+    "related": ["Impressionism", "Édouard Manet", "Claude Monet"]
+  },
+  {
+    "name": "Pierre-Auguste Renoir",
+    "artist": true,
+    "years": [1841, 1919],
+    "aliases": ["Renoir", "Auguste Renoir"],
+    "phrases": ["Renoir Pierre Auguste"],
+    "feature": ["pg61528"],
+    "related": ["Impressionism", "Claude Monet", "Edgar Degas"]
+  },
+  {
+    "name": "Vincent van Gogh",
+    "artist": true,
+    "years": [1853, 1890],
+    "aliases": ["van Gogh", "VanGogh", "Vincent VanGogh", "Vincent Gogh"],
+    "phrases": ["Gogh Vincent van"],
+    "feature": ["pg40393", "lvthe-letters-of-a-post-impressionist-by-vincent-van-gogh"],
+    "related": ["Post-Impressionism", "Paul Gauguin", "Paul Cézanne", "Jean-François Millet"]
+  },
+  {
+    "name": "Paul Cézanne",
+    "artist": true,
+    "years": [1839, 1906],
+    "aliases": ["Cézanne"],
+    "phrases": ["Cézanne Paul", "Cézanne"],
+    "feature": ["pg42063", "pg67848", "pg13395", "pg61528"],
+    "related": ["Post-Impressionism", "Cubism", "Paul Gauguin", "Vincent van Gogh"]
+  },
+  {
+    "name": "Paul Gauguin",
+    "artist": true,
+    "years": [1848, 1903],
+    "aliases": ["Gauguin"],
+    "phrases": ["Gauguin Paul"],
+    "feature": ["pg38848", "pg62800", "pg62340"],
+    "related": ["Post-Impressionism", "Vincent van Gogh", "Paul Cézanne", "Symbolism"]
+  },
+  {
+    "name": "Auguste Rodin",
+    "artist": true,
+    "years": [1840, 1917],
+    "aliases": ["Rodin"],
+    "phrases": ["Rodin Auguste"],
+    "feature": ["pg45605", "pg59799", "pg50665", "pg43327"],
+    "related": ["Michelangelo", "French painting", "Modern art"]
+  },
+  {
+    "name": "Pablo Picasso",
+    "artist": true,
+    "years": [1881, 1973],
+    "aliases": ["Picasso", "Pablo Ruiz Picasso"],
+    "phrases": ["Picasso Pablo", "Picasso"],
+    "feature": ["pg55569", "pg60417", "pg55733", "pg56997"],
+    "related": ["Cubism", "Henri Matisse", "André Breton", "Modern art"]
+  },
+  {
+    "name": "Henri Matisse",
+    "artist": true,
+    "years": [1869, 1954],
+    "aliases": ["Matisse"],
+    "phrases": ["Matisse Henri", "Matisse"],
+    "feature": ["pg15600"],
+    "related": ["Pablo Picasso", "Modern art", "Post-Impressionism"]
+  },
+  {
+    "name": "Wassily Kandinsky",
+    "artist": true,
+    "years": [1866, 1944],
+    "aliases": ["Kandinsky", "Vasily Kandinsky", "Vassily Kandinsky"],
+    "phrases": ["Kandinsky Wassily"],
+    "feature": ["pg5321", "pg46203"],
+    "related": ["Abstract art", "Expressionism", "Modern art"]
+  },
+  {
+    "name": "André Breton",
+    "artist": true,
+    "years": [1896, 1966],
+    "aliases": [],
+    "phrases": ["Breton André"],
+    "feature": ["pg60417"],
+    "related": ["Surrealism", "Pablo Picasso", "Avant-garde"]
+  },
+  {
+    "name": "Langston Hughes",
+    "artist": true,
+    "years": [1901, 1967],
+    "aliases": [],
+    "phrases": ["Hughes Langston"],
+    "feature": ["pg74745", "lvfine-clothes-to-the-jew-by-langston-hughes", "pg19435", "lvthe-south-by-langston-hughes"],
+    "related": ["Harlem Renaissance", "Zora Neale Hurston", "Claude McKay"]
+  },
+  {
+    "name": "Zora Neale Hurston",
+    "artist": true,
+    "years": [1891, 1960],
+    "aliases": ["Zora Hurston", "Hurston"],
+    "phrases": ["Hurston Zora Neale"],
+    "feature": ["pg73549", "pg75183", "pg19435", "pg17187"],
+    "related": ["Harlem Renaissance", "Langston Hughes", "Claude McKay"]
+  },
+  {
+    "name": "Claude McKay",
+    "artist": true,
+    "years": [1889, 1948],
+    "aliases": [],
+    "phrases": ["McKay Claude"],
+    "feature": ["pg64989", "pg71744"],
+    "related": ["Harlem Renaissance", "Langston Hughes", "Zora Neale Hurston"]
+  },
+  {
+    "name": "Jackson Pollock",
+    "artist": true,
+    "years": [1912, 1956],
+    "aliases": ["Pollock", "Jackson Pollock abstract expressionism"],
+    "phrases": ["Pollock Jackson"],
+    "feature": [],
+    "related": ["Abstract art", "Wassily Kandinsky", "Modern art"]
+  },
+  {
+    "name": "Andy Warhol",
+    "artist": true,
+    "years": [1928, 1987],
+    "aliases": ["Warhol", "Andy Warhol Pop Art"],
+    "phrases": ["Warhol Andy"],
+    "feature": [],
+    "related": ["Poster art", "Modern art", "Avant-garde"]
+  },
+  {
+    "name": "Kate Greenaway",
+    "artist": true,
+    "years": [1846, 1901],
+    "aliases": [],
+    "phrases": ["Greenaway Kate"],
+    "feature": ["pg49041", "pg19541", "pg15809", "pg31591"],
+    "related": ["Women artists", "Aubrey Beardsley", "Decorative arts"]
+  },
+  {
+    "name": "William Blake",
+    "artist": true,
+    "years": [1757, 1827],
+    "aliases": [],
+    "phrases": ["Blake William 1757"],
+    "feature": ["pg60448", "pg64374", "pg1934", "pg574"],
+    "related": ["Romanticism", "Romantic poetry", "Pre-Raphaelite"]
+  },
+  {
+    "name": "Alphonse Mucha",
+    "artist": true,
+    "years": [1860, 1939],
+    "aliases": ["Mucha", "Alfons Mucha"],
+    "phrases": ["Mucha Alphonse"],
+    "feature": ["pg50664", "pg47345"],
+    "related": ["Art Nouveau", "Poster art", "Aubrey Beardsley"]
+  },
+  {
+    "name": "Norman Rockwell",
+    "artist": true,
+    "years": [1894, 1978],
+    "aliases": ["Rockwell"],
+    "phrases": ["Rockwell Norman"],
+    "feature": ["pg16252", "pg31590", "pg39923", "pg65237"],
+    "related": ["American painting", "Poster art", "Kate Greenaway"]
+  },
+  {
+    "name": "Caravaggio",
+    "artist": true,
+    "years": [1571, 1610],
+    "aliases": ["Michelangelo Merisi da Caravaggio"],
+    "phrases": [],
+    "feature": [],
+    "related": ["Baroque", "Peter Paul Rubens", "Rembrandt"]
+  },
+  {
+    "name": "Johannes Vermeer",
+    "artist": true,
+    "years": [1632, 1675],
+    "aliases": ["Vermeer", "Jan Vermeer"],
+    "phrases": ["Vermeer Johannes"],
+    "feature": [],
+    "related": ["Dutch Golden Age", "Rembrandt", "Baroque"]
+  },
+  {
+    "name": "Caspar David Friedrich",
+    "artist": true,
+    "years": [1774, 1840],
+    "aliases": [],
+    "phrases": ["Friedrich Caspar David"],
+    "feature": [],
+    "related": ["Romanticism", "Landscape painting", "J. M. W. Turner"]
+  },
+  {
+    "name": "Gustave Courbet",
+    "artist": true,
+    "years": [1819, 1877],
+    "aliases": ["Courbet"],
+    "phrases": ["Courbet Gustave"],
+    "feature": [],
+    "related": ["Realism", "Jean-François Millet", "French painting"]
+  },
+  {
+    "name": "Mary Cassatt",
+    "artist": true,
+    "years": [1844, 1926],
+    "aliases": ["Cassatt"],
+    "phrases": ["Cassatt Mary"],
+    "feature": [],
+    "related": ["Impressionism", "Women artists", "Edgar Degas"]
+  },
+  {
+    "name": "Georges Braque",
+    "artist": true,
+    "years": [1882, 1963],
+    "aliases": ["Braque"],
+    "phrases": ["Braque Georges"],
+    "feature": [],
+    "related": ["Cubism", "Pablo Picasso", "Paul Cézanne"]
+  },
+  {
+    "name": "Salvador Dalí",
+    "artist": true,
+    "years": [1904, 1989],
+    "aliases": ["Dalí"],
+    "phrases": ["Dalí Salvador"],
+    "feature": [],
+    "related": ["Surrealism", "André Breton", "Avant-garde"]
+  },
+  {
+    "name": "Frida Kahlo",
+    "artist": true,
+    "years": [1907, 1954],
+    "aliases": ["Kahlo"],
+    "phrases": ["Kahlo Frida"],
+    "feature": [],
+    "related": ["Mexican art", "Women artists", "Surrealism"]
+  },
+  {
+    "name": "Diego Rivera",
+    "artist": true,
+    "years": [1886, 1957],
+    "aliases": [],
+    "phrases": ["Rivera Diego"],
+    "feature": [],
+    "related": ["Mexican art", "Mural painting", "Modern art"]
+  },
+  {
+    "name": "Utagawa Hiroshige",
+    "artist": true,
+    "years": [1797, 1858],
+    "aliases": ["Hiroshige", "Ando Hiroshige"],
+    "phrases": ["Hiroshige Utagawa"],
+    "feature": [],
+    "related": ["Japanese prints", "Katsushika Hokusai", "Japanese art"]
+  },
+  {
+    "name": "Georgia O’Keeffe",
+    "artist": true,
+    "years": [1887, 1986],
+    "aliases": ["Georgia Okeeffe", "O’Keeffe"],
+    "phrases": ["O Keeffe Georgia"],
+    "feature": [],
+    "related": ["Women artists", "American painting", "Modernism"]
+  },
+  {
+    "name": "Gustav Klimt",
+    "artist": true,
+    "years": [1862, 1918],
+    "aliases": ["Klimt"],
+    "phrases": ["Klimt Gustav"],
+    "feature": [],
+    "related": ["Art Nouveau", "Symbolism", "Modernism"]
+  },
+  {
+    "name": "Edward Hopper",
+    "artist": true,
+    "years": [1882, 1967],
+    "aliases": [],
+    "phrases": ["Hopper Edward"],
+    "feature": [],
+    "related": ["American painting", "Realism", "Modernism"]
+  }
+]

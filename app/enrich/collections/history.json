@@ -1,0 +1,951 @@
+[
+  {
+    "slug": "revolution",
+    "title": "The American Revolution",
+    "mode": "Learn",
+    "subject": "History",
+    "style": "timeline",
+    "time": "weekend",
+    "hero": "met-11417",
+    "description": "Why give up a king? A pamphlet, a soldier’s memories and a poem reveal what independence promised and whom it left out.",
+    "intro": "In 1775, British troops and American colonists were already fighting. Many colonists still hoped to settle their differences with the king. How did breaking away become a cause worth fighting for, and who would get to enjoy the freedom it promised?",
+    "query": "American Revolution",
+    "next": [
+      "civil-war",
+      "persuasion",
+      "political-thought"
+    ],
+    "pick": "pg147",
+    "chapters": [
+      {
+        "date": "1776",
+        "title": "Make the case",
+        "intro": "Representatives of thirteen British colonies met in Philadelphia as the Continental Congress. They would declare independence in July 1776. Six months earlier, a writer named Thomas Paine had taken the case for a complete break with Britain straight to the public.",
+        "items": [
+          {
+            "id": "pg147",
+            "note": "If a king rules wisely, will his son do the same? Thomas Paine calls the practice of passing the crown down through a family “hereditary succession.” Try his argument on the best king you can imagine."
+          },
+          {
+            "id": "pg1",
+            "note": "Congress explained its decision to break with Britain by listing the king’s offenses. Look for the complaint about having to house soldiers. The first Americans to amend the Constitution remembered it too."
+          }
+        ],
+        "prompt": "A neighbor still trusts the king. Would you start with a complaint about his conduct or a question about his heir?"
+      },
+      {
+        "date": "1776–1783",
+        "title": "Pay for a long war",
+        "intro": "Declaring independence meant little if Britain could win the war. A painting celebrates the night General George Washington led his troops across an icy river. A soldier’s memories and Britain’s military bills reveal the costs of fighting for years.",
+        "items": [
+          {
+            "id": "met-11417",
+            "note": "Emanuel Leutze painted the crossing 75 years later. Let your eye travel from Washington standing tall in the boat to the people straining to move it through the ice."
+          },
+          {
+            "id": "lva-narrative-of-a-revolutionary-soldier-some-of-the-adventures-dangers-and-sufferings-of-joseph-plumb-martin-by-joseph-plumb-martin",
+            "note": "Joseph Plumb Martin joined the American army as a teenager. Listen for the meals he remembers missing and the lengths soldiers went to in search of food."
+          },
+          {
+            "id": "owid-126",
+            "note": "To judge the cost of the war for Britain, compare what the government spent on defense with the value of everything the country produced. How did that share change from 1775 to 1781?"
+          }
+        ]
+      },
+      {
+        "date": "1787–1791",
+        "title": "Design a government",
+        "intro": "Britain recognized American independence in 1783. The states now faced a familiar dilemma. They needed a government strong enough to raise money and maintain an army. How could they keep it from abusing those powers?",
+        "items": [
+          {
+            "id": "pg18",
+            "note": "These essays urged Americans to support the proposed Constitution. In No. 10, James Madison argues that having many rival groups makes it harder for one group to trample other people’s rights."
+          },
+          {
+            "id": "pg5",
+            "note": "Article I, Section 8 gives Congress power to collect taxes and support armies. Notice the time limit on funding an army. Who gets to decide whether the money keeps coming?"
+          },
+          {
+            "id": "pg2",
+            "note": "The first ten amendments set limits on the new government. Read the Third with the Declaration in mind. Can soldiers stay in your house if you refuse permission?"
+          }
+        ]
+      },
+      {
+        "date": "Looking back",
+        "title": "Who could claim liberty?",
+        "intro": "The Declaration said that all men were created equal. The new Constitution left slavery in place. To hear what was at stake, go back to a poem published three years before the Declaration.",
+        "items": [
+          {
+            "id": "pg409",
+            "note": "Phillis Wheatley was kidnapped in Africa as a child and enslaved in Boston. In her poem to the Earl of Dartmouth, praise for a British official gives way to a memory of separation."
+          },
+          {
+            "id": "course-yale-hist-116",
+            "note": "Some Americans wanted to remain British subjects. In historian Joanne Freeman’s lectures, look for these Loyalists and consider how risky Paine’s plan to break with Britain must have sounded."
+          }
+        ],
+        "prompt": "If you could display only one passage beside the Declaration’s claim of equality, which lines from Wheatley would you choose?"
+      }
+    ]
+  },
+  {
+    "slug": "civil-war",
+    "title": "The American Civil War",
+    "mode": "Learn",
+    "subject": "History",
+    "style": "timeline",
+    "time": "project",
+    "hero": "met-10154",
+    "description": "Why did a war to preserve the United States become a fight to end slavery? Start with a forbidden reading lesson.",
+    "intro": "Eleven Southern states left the United States in 1860 and 1861 to protect slavery. They formed the Confederacy. The remaining states, called the Union, fought to hold the country together. As enslaved people escaped to Union lines, they helped change what victory would mean.",
+    "query": "American Civil War",
+    "next": [
+      "revolution",
+      "industrialization",
+      "ethics"
+    ],
+    "pick": "pg23",
+    "chapters": [
+      {
+        "date": "Before 1861",
+        "title": "How slavery worked",
+        "intro": "Before Frederick Douglass escaped slavery in Maryland, he discovered why his enslaver feared a child learning to read. Begin with that encounter, then turn to the cotton harvest to see how much wealth depended on controlling people’s labor.",
+        "items": [
+          {
+            "id": "pg23",
+            "note": "In Chapter VI a woman in Baltimore starts teaching young Frederick the alphabet. Her husband stops the lessons. His explanation gives Frederick a powerful reason to keep learning."
+          },
+          {
+            "id": "nber-a01028",
+            "note": "Enslaved people grew much of the nation’s cotton. Look up the US crop in 1859 and again in 1864, deep into the war. Each unit stands for a thousand bales."
+          }
+        ],
+        "prompt": "Suppose the cotton figures were the only record left. What would we never learn about the way an enslaver could control a child’s future?"
+      },
+      {
+        "date": "1861–1865",
+        "title": "Orders and uncertainty",
+        "intro": "Once fighting began, even the people giving orders struggled to see what was happening. Watch a Union general piece together a battle, then step into the confusion of a new recruit’s first days under fire.",
+        "items": [
+          {
+            "id": "pg4367",
+            "note": "Confederate troops surprised Union general Ulysses S. Grant’s army at Shiloh, Tennessee, in April 1862. Notice how long news of the attack takes to reach him and how quickly he has to act."
+          },
+          {
+            "id": "pg73",
+            "note": "Stephen Crane was born after the war. His novel follows Henry Fleming, a Union soldier who fears he might run from battle. His first clues to his own courage come from watching other men."
+          },
+          {
+            "id": "met-11133",
+            "note": "The fighting has paused in Winslow Homer’s painting. A Union officer faces three Confederate prisoners. Which gestures tell you who has authority, and which suggest the men still have something to settle?"
+          }
+        ]
+      },
+      {
+        "date": "1863",
+        "title": "Two kinds of promise",
+        "intro": "As enslaved people fled to Union camps, they forced the government to decide whether to send them back. In January 1863 President Abraham Lincoln declared millions free. In November he spoke at a new soldiers’ cemetery about why the war must continue.",
+        "items": [
+          {
+            "id": "pg22082",
+            "note": "Lincoln’s military order applied to enslaved people in designated areas still in rebellion. Notice which places it excluded and where freedom still depended on the arrival of Union soldiers."
+          },
+          {
+            "id": "pg4",
+            "note": "Thousands died in the battle at Gettysburg, Pennsylvania. Read Lincoln’s short speech aloud and listen for the words “a new birth of freedom.” Who does he ask to bring it about?"
+          }
+        ]
+      },
+      {
+        "date": "1865–1877",
+        "title": "Who decides what follows?",
+        "intro": "After the Confederacy’s defeat, the Thirteenth Amendment abolished slavery except as punishment for crime. In the years called Reconstruction, formerly enslaved people fought for the means to live freely, from schools and land to the right to vote.",
+        "items": [
+          {
+            "id": "saam-21159",
+            "note": "A Southern woman must swear loyalty to the Union to receive food. In this scene John Rogers modeled in 1865, how much choice does she seem to have?"
+          },
+          {
+            "id": "pg408",
+            "note": "The Freedmen’s Bureau was a federal agency set up to help people after slavery. In “Of the Dawn of Freedom,” W. E. B. Du Bois weighs its work in schools against its struggles over land."
+          },
+          {
+            "id": "course-yale-hist-119",
+            "note": "Historian David Blight follows the story beyond the surrender of a major Confederate army at Appomattox. His final lectures trace how violence and politics threatened Black citizens’ newly won rights."
+          }
+        ],
+        "prompt": "Return to Douglass’s first reading lesson. What would have to change after the war for a Black child to attend school safely?"
+      }
+    ]
+  },
+  {
+    "slug": "wwi",
+    "title": "World War I",
+    "mode": "Learn",
+    "subject": "History",
+    "style": "timeline",
+    "time": "weekend",
+    "hero": "nga-30115",
+    "description": "A nurse on a hospital train and a pilot flying over the trenches saw the same war from startlingly different distances.",
+    "intro": "In 1914, the assassination of the heir to Austria-Hungary’s throne set off a crisis that drew rival powers and their empires into war. Follow the fighting in France and Belgium from the trenches to the hospital train, then see what people far from the front were told.",
+    "query": "World War I",
+    "next": [
+      "wwii",
+      "impressionism",
+      "persuasion"
+    ],
+    "pick": "pg18910",
+    "chapters": [
+      {
+        "date": "1914–1915",
+        "title": "From the hospital train",
+        "intro": "In France and Belgium, the line where German troops faced the armies of France, Britain and their allies became known as the Western Front. For a wounded soldier, getting away from that line could be a battle in itself.",
+        "items": [
+          {
+            "id": "pg18910",
+            "note": "A British nurse kept this diary while caring for wounded soldiers on hospital trains and in wards. Read two entries a month apart. What has she learned to take in stride?"
+          },
+          {
+            "id": "saam-7639",
+            "note": "Soldiers dug long, narrow ditches called trenches to shelter from enemy fire. In Paul-Michel Dupuy’s winter drawing, trace the route two people carrying a stretcher might have to take."
+          }
+        ]
+      },
+      {
+        "date": "1916",
+        "title": "Look down from above",
+        "intro": "From the air, those winding trenches formed patterns that officers could study before an attack. Down in the trench, a soldier might have to make sense of a sound in the dark.",
+        "items": [
+          {
+            "id": "moma-53060",
+            "note": "Armies sent planes up to photograph enemy positions. Try reading this photograph as a map. What clues help you tell a road from a trench, or a building from its shadow?"
+          },
+          {
+            "id": "pg75011",
+            "note": "Paul, a young German soldier in this novel, waits for an attack in Chapter VI. Notice what the men can tell about incoming shells just by listening."
+          }
+        ],
+        "prompt": "Which danger could you warn Paul about from a plane? Which one would he hear before you could see it?"
+      },
+      {
+        "date": "1917–1918",
+        "title": "The war comes home",
+        "intro": "In April 1917, the United States joined the Allies against Germany. People at home could cheer in the streets, pay for the war and even watch it in a movie theater. Each experience gave them a different sense of the cost.",
+        "items": [
+          {
+            "id": "nga-30115",
+            "note": "Childe Hassam painted flags flying over New York’s Fifth Avenue to welcome Allied visitors. Compare the detail in each flag with what you can make out about the people on the street."
+          },
+          {
+            "id": "owid-126",
+            "note": "How much of Britain’s economy went toward fighting the war? Compare defense spending as a share of the country’s output in 1913, a year before the fighting, and in 1918."
+          },
+          {
+            "id": "ia-HeartsOfTheWorld",
+            "note": "D. W. Griffith made this silent film to build support for the Allies. Watch how much time he gives you to get to know a French village before the fighting reaches it."
+          }
+        ]
+      },
+      {
+        "date": "1919–1930",
+        "title": "Who gets to tell the story?",
+        "intro": "An agreement to stop fighting took effect on the Western Front on November 11, 1918. As leaders negotiated the peace, soldiers, writers and filmmakers began asking whether the war had delivered what people had promised.",
+        "items": [
+          {
+            "id": "pg19179",
+            "note": "Kelly Miller describes Black American soldiers fighting for a country that kept its troops segregated by race. Read his account alongside the promise of human rights in his title."
+          },
+          {
+            "id": "pg15776",
+            "note": "The victors demanded that Germany pay for war damage. In Chapter V, economist John Maynard Keynes asks how much Germany could afford to pay and who else might suffer if it couldn’t."
+          },
+          {
+            "id": "ia-all.-quiet.on.the.-western.-front.-1930.720p.-br-rip.-en-sub.x-264-mulvacoded",
+            "note": "Remarque’s novel about a young German soldier reached the screen in 1930. Listen as a teacher urges his students to enlist, then hear what greets them at the front."
+          }
+        ],
+        "prompt": "Imagine the nurse on the hospital train could speak to that classroom. Which detail from her diary would you want the students to hear?"
+      }
+    ]
+  },
+  {
+    "slug": "great-depression",
+    "title": "The Great Depression",
+    "mode": "Learn",
+    "subject": "History",
+    "style": "data",
+    "time": "weekend",
+    "hero": "aic-64818",
+    "description": "Share prices were climbing again while millions still needed work. How could Americans tell when the Great Depression was over?",
+    "intro": "The Great Depression was a collapse in jobs and production that spread across much of the world. In the United States, the 1929 stock market crash made headlines. To understand the years that followed, visit a California farm camp, hear a president on the radio and watch a Hollywood comedy.",
+    "query": "Great Depression",
+    "next": [
+      "year-1936",
+      "economy",
+      "wwii"
+    ],
+    "pick": "board-bank-suspensions",
+    "chapters": [
+      {
+        "date": "1929–1933",
+        "title": "How long did the crash last?",
+        "intro": "When investors rushed to sell stocks in October 1929, prices plunged. The panic made headlines for days, but prices kept falling for years. Compare the month when shares hit their lowest point with the month when the most people were out of work.",
+        "items": [
+          {
+            "id": "board-bank-suspensions",
+            "focus": 1933,
+            "note": "When a bank suspended operations, customers could lose access to their money. Some banks later reopened. Compare the number of suspensions in 1929 and 1933, then look for the turning point in stock prices."
+          },
+          {
+            "id": "nber-m11025a",
+            "note": "An index combines the prices of many stocks into one number. Open the archived file and compare September 1929 with June 1932. In between, how many times did prices appear to recover?"
+          },
+          {
+            "id": "nber-m08292a",
+            "note": "Follow the monthly estimates of the share of workers who were unemployed. When share prices started climbing again, what happened to joblessness? Look at early 1933 and again at 1938."
+          }
+        ],
+        "prompt": "Whose recovery came first, a shareholder’s or a worker’s? Compare the monthly series for stocks and unemployment with the annual bank totals."
+      },
+      {
+        "date": "1930s",
+        "title": "The dust and the photograph",
+        "intro": "A second disaster struck farm families. Drought and wind stripped soil from plowed fields on the Great Plains, creating the Dust Bowl. A photograph taken hundreds of miles away in California came to stand for the hardship of the decade.",
+        "items": [
+          {
+            "id": "noaa-pcp-ok-ks-tx",
+            "note": "Oklahoma received about 37 inches of rain and other precipitation in 1935 and just 23 in 1936. Compare Kansas and Texas. Even within one state, individual farms could fare very differently.",
+            "focus": 1936
+          },
+          {
+            "id": "ia-plow_that_broke_the_plains",
+            "note": "Why did the soil blow away? In this government film, director Pare Lorentz shows what changed when farmers plowed up the grasses whose roots had held the soil in place."
+          },
+          {
+            "id": "moma-50989",
+            "note": "Dorothea Lange photographed Florence Owens Thompson and her children at a California pea pickers’ camp in 1936. Two children turn away from the camera. Where does your attention go instead?"
+          },
+          {
+            "id": "nga-208640",
+            "note": "Lange took several photographs of the family that day. Compare how much of their shelter you can see in each frame. Which view tells you more about their living conditions?"
+          }
+        ],
+        "prompt": "What would you need to learn about this family before you could connect their presence in California to the drought?"
+      },
+      {
+        "date": "1933 onward",
+        "title": "A voice in the living room",
+        "intro": "Three years before Lange took that photograph, even families with savings feared losing everything. In March 1933, President Franklin Roosevelt temporarily closed banks across the country. Before they reopened, he had to persuade people it was safe to leave their money there.",
+        "items": [
+          {
+            "id": "pg104",
+            "note": "Roosevelt took office as people rushed to withdraw their savings. In his first address as president, notice how the language of war prepares listeners for the emergency powers he might seek."
+          },
+          {
+            "id": "pg5767",
+            "note": "Eight days later Roosevelt went on the radio. The first talk explains why a bank lends out much of the money you deposit. The recording here is a volunteer reading of his words."
+          },
+          {
+            "id": "ia-gov.fdr.257",
+            "note": "Here you can hear Roosevelt himself. These clips document his administration’s efforts to revive the economy, known as the New Deal. Listen to how he uses pauses to reassure his audience."
+          }
+        ]
+      },
+      {
+        "date": "1936",
+        "title": "Take the evening off",
+        "intro": "During his election campaign, Roosevelt spoke of the “forgotten man” at the bottom of the economy. Four years later a Hollywood comedy sent wealthy New Yorkers on a scavenger hunt to find one of those men and bring him to a party.",
+        "items": [
+          {
+            "id": "ia-my-man-godfrey-4-k",
+            "note": "Two sisters competing in a scavenger hunt find Godfrey living at the city dump. Watch who gets to ask the questions when he walks into a ballroom full of rich people."
+          }
+        ],
+        "prompt": "Think back to Lange’s photographs. Who gets to speak for people living in poverty in the film, and who speaks for them in a newspaper photograph?"
+      },
+      {
+        "date": "1934–1945",
+        "title": "Who recovered first?",
+        "intro": "Godfrey’s New York could look prosperous or desperate depending on the street you visited. Economists faced a similar puzzle on a larger scale. They could add up what a country produced, but what did those totals tell them about family life?",
+        "items": [
+          {
+            "id": "maddison-recovery",
+            "note": "Each country starts at 100, its own 1929 level of production per person. Britain was back above 100 by 1934. Check where the United States and Canada stood when the decade ended.",
+            "focus": 1934
+          },
+          {
+            "id": "fred-indpro",
+            "note": "For a closer look at the US, explore the industrial production chart. Look for a second slump around 1938, then follow the factories as World War II brought orders for weapons and vehicles.",
+            "focus": 1938
+          }
+        ],
+        "prompt": "Suppose a newspaper announced that the Depression was over. Which two measures would you check first, and what would you still want to ask a family about its week?"
+      }
+    ]
+  },
+  {
+    "slug": "wwii",
+    "title": "World War II",
+    "mode": "Learn",
+    "subject": "History",
+    "style": "timeline",
+    "time": "project",
+    "hero": "aic-8991",
+    "description": "A newsreel captures the landings in France. A portrait from Nagasaki shows why the story of World War II continues after 1945.",
+    "intro": "By the time Nazi Germany invaded Poland in 1939, Japan had been fighting in China for years. How did these conflicts become a world war? Follow the news an American audience saw, then turn to a drawing from a concentration camp and a portrait of a survivor in Japan.",
+    "query": "World War II",
+    "next": [
+      "wwi",
+      "cold-war",
+      "persuasion"
+    ],
+    "pick": "ia-1944-06-12_First_Pictures_Invasion_of_France",
+    "chapters": [
+      {
+        "date": "1931–1939",
+        "title": "Where did the war begin?",
+        "intro": "Two films made in 1938 show why the starting date depends on where you lived. Japan had occupied Manchuria in northeast China in 1931 and expanded the war in 1937. In Europe, Nazi persecution of Jews was escalating.",
+        "items": [
+          {
+            "id": "loc-fia55000092",
+            "note": "Japan controlled Manchuria through a state it called Manchukuo. Julien Bryan filmed mines, factories and schools there. Whose decisions about the region’s future can you see in those images?"
+          },
+          {
+            "id": "ia-1938-11-16_FDR_Leads_Nation_Against_Nazi_Persecutions",
+            "note": "In November 1938, Nazis attacked Jewish people, homes, businesses and synagogues across Germany and Austria. This American newsreel covers President Roosevelt’s protest. What help could someone trying to flee expect?"
+          }
+        ],
+        "prompt": "If you began a history of the war in September 1939, what would a reader miss about the people in these films?"
+      },
+      {
+        "date": "1941–1945",
+        "title": "A public at war",
+        "intro": "Germany, Italy and Japan had formed an alliance. When Japan attacked the US naval base at Pearl Harbor in Hawaii in December 1941, the United States entered a war that stretched across Europe and the Pacific. What did Americans believe they were defending?",
+        "items": [
+          {
+            "id": "pg62542",
+            "note": "This Marine Corps history reconstructs the attack from many accounts. Follow the first minutes at Pearl Harbor. Which details could a single Marine on the ground have known that morning?"
+          },
+          {
+            "id": "saam-80786",
+            "note": "President Roosevelt called a life free from poverty one of the freedoms worth defending. Norman Rockwell pictured it as a Thanksgiving dinner. Look around the table. What makes this meal seem secure?"
+          },
+          {
+            "id": "loc-mbrs00009301",
+            "note": "William Wyler filmed American airmen flying bombing missions over Europe. After meeting the crew of the Memphis Belle, consider what the camera can tell you about the people living beneath its flight path."
+          },
+          {
+            "id": "owid-2732",
+            "note": "Compare US military spending with the value of everything the country produced. Which year took a larger share of the economy for war, 1918 or 1945?"
+          }
+        ]
+      },
+      {
+        "date": "1944–1945",
+        "title": "Across occupied Europe",
+        "intro": "Nazi Germany and its collaborators murdered six million Jews in the Holocaust. The Nazi regime also killed millions of other people. As the countries fighting Germany advanced across Europe, their troops uncovered evidence that would help bring officials to trial.",
+        "items": [
+          {
+            "id": "ia-1944-06-12_First_Pictures_Invasion_of_France",
+            "note": "On June 6, 1944, troops from Britain, the US, Canada and their allies landed in Normandy to drive German forces out of France. What could audiences tell about their chances from this newsreel six days later?"
+          },
+          {
+            "id": "moma-34924",
+            "note": "Artist and US soldier Corrado Cagli entered Buchenwald concentration camp after its liberation. His drawing depicts prisoners’ suffering. If you choose to view it, consider what he wanted others to remember."
+          },
+          {
+            "id": "ia-1945-11-29_Nuremberg_War_Crimes_Trials_Open",
+            "note": "The Allies put leading Nazi officials on trial in Nuremberg, Germany. As you watch the courtroom, consider what evidence could connect an order given in an office to a crime committed hundreds of miles away."
+          }
+        ]
+      },
+      {
+        "date": "1945 and after",
+        "title": "A record of the Pacific war",
+        "intro": "In the Pacific, fighting continued after Germany surrendered in May 1945. In August the United States dropped atomic bombs on Hiroshima and Nagasaki. Japan surrendered soon afterward. The effects of the bombings continued for decades, as the final portrait reminds us.",
+        "items": [
+          {
+            "id": "pg69698",
+            "note": "The US Army selected these photographs to tell its history of the Pacific war. In the section on the Philippines, look for civilians. What can you learn about their experience of Japanese occupation?"
+          },
+          {
+            "id": "pg685",
+            "note": "The American military organization that developed the bombs also assessed the destruction in both cities. The report includes distressing accounts of injuries. Its tables show how investigators estimated the reach of each blast."
+          },
+          {
+            "id": "moma-56192",
+            "note": "The Japanese word hibakusha refers to people affected by the atomic bombings. In 1961, sixteen years after the attack, Shomei Tomatsu photographed Fukuda Sumako, a survivor in Nagasaki."
+          }
+        ],
+        "prompt": "What would you want a museum visitor to understand from Fukuda Sumako’s portrait that the military report could never tell them?"
+      }
+    ]
+  },
+  {
+    "slug": "cold-war",
+    "title": "The Cold War",
+    "mode": "Learn",
+    "subject": "History",
+    "style": "timeline",
+    "time": "evening",
+    "hero": "met-11050",
+    "description": "How did rivalry between the United States and the Soviet Union reach a Berlin airfield, a model kitchen and the Moon?",
+    "intro": "After World War II, the United States and the Soviet Union competed for influence around the world. Their rivalry was called a cold war because the two powers avoided open war with each other. American newsreels show how deadly the conflicts they backed elsewhere could be.",
+    "query": "Cold War",
+    "next": [
+      "space-race",
+      "fears",
+      "wwii"
+    ],
+    "pick": "ia-1962-10-25_The_Cuban_Crisis",
+    "chapters": [
+      {
+        "date": "1948–1953",
+        "title": "A divided city, a divided country",
+        "intro": "After World War II, the victorious countries divided Germany and its capital, Berlin, into zones. When Soviet authorities blocked land and water routes into West Berlin in 1948, more than two million people depended on deliveries by air.",
+        "items": [
+          {
+            "id": "ia-1948-10-25_Berlin_Airlift_increased",
+            "note": "American and British crews flew food and fuel into West Berlin. Watch how quickly the planes follow one another. What would a day of bad weather mean for people waiting below?"
+          },
+          {
+            "id": "ia-1952-08-07_Korea",
+            "note": "Korea was also divided after World War II. When North Korea invaded South Korea in 1950, the US backed the South. China sent troops to fight alongside the North. Whose movements does this American report follow?"
+          }
+        ],
+        "prompt": "Imagine interviewing a family in Berlin or Korea. What would you ask about daily life that a camera following military operations would miss?"
+      },
+      {
+        "date": "1955–1959",
+        "title": "The rivalry comes indoors",
+        "intro": "Even families far from the fighting had a part in the rivalry. Americans learned how to shelter from radioactive dust. In Moscow, US officials put a model kitchen on display to show what American families could afford.",
+        "items": [
+          {
+            "id": "ia-AboutFal1955",
+            "note": "Fallout is radioactive material that settles back to earth after a nuclear explosion. This 1950s film presents it as a danger families could prepare for. Which instructions assume people have time, space or money?"
+          },
+          {
+            "id": "pg68377",
+            "note": "In Isaac Asimov’s short story, intelligence officials fear that an enemy could send robots disguised as people. See how that possibility changes the way you read an ordinary conversation between colleagues."
+          },
+          {
+            "id": "ia-1959-07-27_Nixon_In_USSR",
+            "note": "At a US exhibition in Moscow, Vice President Richard Nixon and Soviet leader Nikita Khrushchev debated whose system offered a better life. What could a visitor learn from the appliances on display?"
+          }
+        ]
+      },
+      {
+        "date": "1961–1962",
+        "title": "Six minutes in October",
+        "intro": "In October 1962, the United States discovered Soviet nuclear missile sites in Cuba, close to the US coast. President John Kennedy ordered US ships to block further deliveries of offensive weapons. Nobody watching the news knew whether the next step would be war.",
+        "items": [
+          {
+            "id": "pg3",
+            "note": "When John F. Kennedy became president in 1961, he promised both to defend allies and to negotiate with rivals. Find one sentence for each promise. How could he keep both during the missile crisis?"
+          },
+          {
+            "id": "ia-1962-10-25_The_Cuban_Crisis",
+            "note": "This six-minute American newsreel appeared on October 25, 1962, three days before the Soviet Union publicly agreed to withdraw its missiles from Cuba. Which options still seem open to the leaders in the film?"
+          },
+          {
+            "id": "owid-5534",
+            "note": "The two governments already knew what their weapons could do. Compare the number of US nuclear tests in 1962 with the previous two years. How might those tests have shaped public fears in October?"
+          }
+        ],
+        "prompt": "The US also agreed in secret to withdraw missiles from Turkey. How would you change the story for viewers who only knew about the missiles in Cuba?"
+      },
+      {
+        "date": "1965–1969",
+        "title": "Who speaks for the public?",
+        "intro": "In Vietnam, the United States sent troops to support South Vietnam against communist forces backed by the Soviet Union and China. As Americans debated that war, another contest with the Soviets drew crowds to a launch site in Florida.",
+        "items": [
+          {
+            "id": "ia-1965-05-13_Johnson_On_Vietnam",
+            "note": "President Lyndon Johnson defended a growing US role in Vietnam. The headline calls his opponents “Reds,” a term for communists. What does that label suggest about how Americans were being asked to see the war?"
+          },
+          {
+            "id": "ia-1967-04-18_Peace_March",
+            "note": "Two years later, thousands marched against the war. Notice how much time the newsreel gives to showing the crowd and how much to explaining why people joined it."
+          },
+          {
+            "id": "moma-55862",
+            "note": "The US hoped to beat the Soviet Union to the Moon. Photographer Garry Winogrand turned away from the Apollo 11 rocket to show spectators in Florida. What feelings can you read in this crowd?"
+          }
+        ]
+      },
+      {
+        "date": "1987–2008",
+        "title": "What remains of a border?",
+        "intro": "Back in Berlin, East German authorities had built a wall in 1961 to stop people leaving for the West. The crossings opened in November 1989. Germany reunited in 1990, and the Soviet Union broke apart in 1991. What traces of division survived?",
+        "items": [
+          {
+            "id": "moma-55435",
+            "note": "The border between East and West Germany ran through countryside as well as towns. In Brian Rose’s 1987 photograph near Offleben, look for clues that crossing a field could mean leaving the country."
+          },
+          {
+            "id": "nga-232890",
+            "note": "Mitch Epstein photographed a memorial in Berlin almost twenty years after the Wall opened. What have people chosen to preserve to help visitors understand what once stood between neighbors?"
+          }
+        ],
+        "prompt": "Put the airlift footage beside the memorial. How would you explain to a visitor why a city that once depended on open skies later had a wall through its streets?"
+      }
+    ]
+  },
+  {
+    "slug": "evolution",
+    "title": "Evolution",
+    "mode": "Learn",
+    "subject": "Science",
+    "style": "tour",
+    "time": "project",
+    "hero": "met-10481",
+    "description": "Can you tell which island a tortoise comes from by its shell? See how small differences between animals helped explain evolution.",
+    "intro": "Evolution is a change in the inherited traits of a population over generations. How can a small difference between two animals become a feature of a whole group? Start with a puzzle Charles Darwin encountered on a voyage, then explore the answers in a garden and a pigeon loft.",
+    "query": "Evolution",
+    "next": [
+      "skepticism",
+      "adventures-at-sea",
+      "thinking"
+    ],
+    "pick": "pg944",
+    "chapters": [
+      {
+        "title": "Where do the animals live?",
+        "intro": "In 1835, the naturalist Charles Darwin visited the Galápagos, a group of islands off the coast of South America. Animals on neighboring islands looked much alike. Sometimes, though, a local resident could tell them apart at a glance.",
+        "items": [
+          {
+            "id": "pg944",
+            "note": "In the Galápagos chapter, a resident tells Darwin he can identify a tortoise’s home island from its shell. Look for the moment Darwin realizes why he should have kept better track of his specimens."
+          },
+          {
+            "id": "pg22428",
+            "note": "Naturalist Alfred Russel Wallace saw a wider pattern. In his first essay here, he describes how closely related species often live near one another, even when water separates their homes."
+          }
+        ],
+        "prompt": "Suppose groups of birds from the same mainland forest settled on different islands. Which similarities would you expect to see in their descendants?"
+      },
+      {
+        "title": "From differences to descendants",
+        "intro": "Darwin and Wallace independently proposed an explanation called natural selection. Imagine birds whose beaks let them crack the toughest local seeds. If they leave more surviving young than their neighbors, and the young inherit that beak shape, it can spread through the population.",
+        "items": [
+          {
+            "id": "pg1228",
+            "note": "Pigeon breeders choose which birds get to raise young. Darwin starts with their remarkable results in Chapter I. In Chapter IV, see how food supplies and other conditions can favor certain traits in the wild."
+          },
+          {
+            "id": "pg14558",
+            "note": "Wallace explores camouflage, the way an animal’s colors help it blend into its surroundings. Picture a bird searching a tree for insects. Which insects would it overlook, and which might leave more offspring?"
+          },
+          {
+            "id": "pg2089",
+            "note": "Biologist Thomas Huxley remembers the arguments that greeted Darwin’s book. As he describes his own doubts, notice how someone could accept that species change while questioning how much natural selection explains."
+          }
+        ]
+      },
+      {
+        "title": "What passes to the next generation?",
+        "intro": "Selection depends on young inheriting traits from their parents. How could a trait travel through a family even when you couldn’t see it? A monk named Gregor Mendel found a way to investigate that question in a garden.",
+        "items": [
+          {
+            "id": "lvexperiments-in-plant-hybridisation-by-gregor-mendel",
+            "note": "Mendel crossed pea plants that produced round seeds with ones that produced wrinkled seeds. Listen for the generation in which the wrinkles return. Where had they been hiding?"
+          },
+          {
+            "id": "pg42606",
+            "note": "Some butterflies resemble members of a different species that predators avoid eating. This is called mimicry. In Reginald Punnett’s illustrations, see if wing patterns alone would lead you to group the wrong relatives together."
+          }
+        ]
+      },
+      {
+        "title": "Try a harder case",
+        "intro": "A bird’s bright feathers might attract a mate and also catch a predator’s eye. To understand how that color could spread, we need to consider both the risk of being eaten and the chance to have young.",
+        "items": [
+          {
+            "id": "pg34967",
+            "note": "In the section on sexual selection, Darwin explores how competition for mates shapes animals’ features. His wider claims about people reflect racial and gender prejudices common in Victorian Britain."
+          },
+          {
+            "id": "course-yale-eeb-122",
+            "note": "Biologist Stephen Stearns introduces genetic drift, a change in how common an inherited trait is simply by chance. Think of the few birds that might reach an island after a storm."
+          }
+        ],
+        "prompt": "A striking feather color is common on just one island. What might you learn by counting the offspring of birds with and without that color?"
+      }
+    ]
+  },
+  {
+    "slug": "space-race",
+    "title": "The Space Race",
+    "mode": "Learn",
+    "subject": "Science",
+    "style": "timeline",
+    "time": "evening",
+    "hero": "nga-71349",
+    "description": "The Soviet Union put a satellite in orbit. Three weeks later an American newsreel declared the US ahead. Who was keeping score?",
+    "intro": "In 1957 the Soviet Union launched the first artificial satellite, a machine that circled Earth. The United States wanted to show it could match that achievement and go further. Follow the competition through American news reports, then see what caught an astronaut’s eye on the way around the Moon.",
+    "query": "Space Race",
+    "next": [
+      "moon",
+      "cold-war",
+      "tomorrow"
+    ],
+    "pick": "nasa-e0cec1b9fe5de8a1",
+    "chapters": [
+      {
+        "date": "1957",
+        "title": "Who sets the rules?",
+        "intro": "In October 1957, many Americans got their first look at the space race from short films shown in movie theaters. Compare the headlines on these two newsreels. What counts as a winning rocket launch changes between them.",
+        "items": [
+          {
+            "id": "ia-1957-10-07_New_Moon",
+            "note": "Three days after the Soviet Union launched Sputnik 1, this headline called it a “New Moon.” What does comparing a small metal sphere to the Moon tell viewers about its path?"
+          },
+          {
+            "id": "ia-1957-10-28_Space_Race",
+            "note": "A US rocket could travel 4,000 miles. This headline calls that a lead. Picture the difference between hitting a distant spot on Earth and moving fast enough to keep circling it."
+          },
+          {
+            "id": "gcat-orbit",
+            "focus": 1957,
+            "note": "Count the launches each country attempted in 1957. Move the slider to 1969, when the US landed astronauts on the Moon. Would counting launches give you the same winner as counting Moon landings?"
+          }
+        ],
+        "prompt": "If both countries had to agree to one rule for winning in 1957, what would you propose?"
+      },
+      {
+        "date": "1959–1962",
+        "title": "A machine, then a passenger",
+        "intro": "The Soviet Union soon sent a machine all the way to the Moon. Sending a human even a short distance into space raised a new question. How do you bring your passenger safely home?",
+        "items": [
+          {
+            "id": "ia-1959-09-14_Reds_Lunik_Hits_The_Moon",
+            "note": "The Soviet spacecraft Luna 2 reached the Moon in 1959 by crashing into it. While watching this one-minute report, consider what a crew would need the spacecraft to do in its final seconds."
+          },
+          {
+            "id": "ia-1961-04-13_Cosmos_Pioneer",
+            "note": "In April 1961, Soviet pilot Yuri Gagarin became the first person to orbit Earth and return alive. What does this brief American report let you learn about the man inside the capsule?"
+          },
+          {
+            "id": "ia-1962-02-22_Space_Triumph",
+            "note": "John Glenn became the first American to orbit Earth in 1962. His flight gets six minutes of coverage here. Which details would you have liked to hear about Gagarin too?"
+          }
+        ]
+      },
+      {
+        "date": "1968–1969",
+        "title": "Where to point a camera",
+        "intro": "The US set a new goal for its Apollo missions. Astronauts would land on the Moon and return safely to Earth before the 1960s ended. First, Apollo 8 would circle the Moon. Seven months later, Apollo 11 would attempt the landing.",
+        "items": [
+          {
+            "id": "nasa-e0cec1b9fe5de8a1",
+            "note": "As Apollo 8 circled the Moon in 1968, astronaut Bill Anders photographed our blue planet rising above the gray lunar horizon. Hear him recall the moment the view of home stole the show."
+          },
+          {
+            "id": "moma-55862",
+            "note": "On July 16, 1969, Garry Winogrand photographed the people watching Apollo 11 leave Florida. Try to locate the rocket beyond the frame from the tilt of the spectators’ heads."
+          },
+          {
+            "id": "commons-96464383",
+            "note": "NASA announcer Jack King told people around the world when the rocket left the ground. Listen to these 21 seconds for the gap between the engines firing and liftoff."
+          },
+          {
+            "id": "commons-91010657",
+            "note": "Four days after launch, Neil Armstrong and Buzz Aldrin stepped onto the Moon. Try a minute of this restored recording. Watch how they learn to balance as they walk in weak gravity."
+          }
+        ]
+      },
+      {
+        "date": "1970",
+        "title": "What did we bring back?",
+        "intro": "Photographs from space gave people a new way to picture home. In Washington, DC, painter Alma Thomas imagined how Earth might look to a spacecraft the astronauts had named after a comic strip character.",
+        "items": [
+          {
+            "id": "saam-24020",
+            "note": "The Apollo 10 crew nicknamed the spacecraft they flew close to the Moon “Snoopy.” Thomas imagined the view in bands of color. Where does sunset seem to begin?"
+          }
+        ],
+        "prompt": "Which would you show someone first, the newsreel about Sputnik or the view of Earth that surprised Bill Anders? What would each suggest the race was for?"
+      }
+    ]
+  },
+  {
+    "slug": "industrialization",
+    "title": "The Industrial Revolution",
+    "mode": "Learn",
+    "subject": "Economics",
+    "style": "tour",
+    "time": "weekend",
+    "hero": "nga-43624",
+    "description": "How did a faster way to make a pin change a worker’s day? Visit the mills, railways and streets of the industrial age.",
+    "intro": "Beginning in eighteenth-century Britain, more and more people went to work in factories. Machines could turn out goods at remarkable speeds, and owners could set the pace of a whole room. Follow the changes from the workshop to the street and ask who gained from them.",
+    "query": "Industrial Revolution",
+    "next": [
+      "economy",
+      "civil-war",
+      "essential-novels"
+    ],
+    "pick": "nga-43624",
+    "chapters": [
+      {
+        "title": "Divide the work",
+        "intro": "Even a pin needs a sharp point at one end and a head at the other. What happens if one worker sharpens every pin while another fits every head? An economist and a mill worker take us inside the factory.",
+        "items": [
+          {
+            "id": "pg3300",
+            "note": "Adam Smith opens Book I with a visit to a pin workshop. Count the separate tasks he describes, then check how many pins he estimates each worker could make alone."
+          },
+          {
+            "id": "pg72757",
+            "note": "Harriet Robinson started work as a child in a cotton mill in Lowell, Massachusetts. In her account of a strike, notice how she decides whether to join the women walking out."
+          }
+        ],
+        "prompt": "If a team could make twice as much in a day, who would decide whether that meant shorter hours or more pins?"
+      },
+      {
+        "title": "Give the machines power",
+        "intro": "Dividing tasks let people work faster. A steady source of power could keep many machines running at once. Steam engines burned fuel to boil water, giving factory owners a way to run machinery far from a fast-flowing river.",
+        "items": [
+          {
+            "id": "pg52069",
+            "note": "James Watt saved fuel by cooling steam in a separate chamber while the engine’s cylinder stayed hot. Samuel Smiles explains how manufacturer Matthew Boulton helped turn that improvement into a business."
+          },
+          {
+            "id": "nber-a01172a",
+            "note": "Horsepower measures how much work an engine can do in a given time. Compare the combined power of steam engines in France in 1839 and 1859. What could a factory owner do with the extra power?"
+          },
+          {
+            "id": "nga-43624",
+            "note": "A steam locomotive could take goods and passengers into the heart of Paris. In Édouard Manet’s painting a child peers through iron railings. How can you tell a train is there?"
+          }
+        ]
+      },
+      {
+        "title": "Move to town",
+        "intro": "Workers and their families crowded into cities where factories promised jobs. In northern England, thousands needed housing close enough to reach the mills on foot. An observer and two novelists show us the streets they shared with their employers.",
+        "items": [
+          {
+            "id": "pg17306",
+            "note": "In “The Great Towns,” Friedrich Engels walks through Manchester. He sketches a route a wealthy visitor could follow along the main roads without ever seeing the crowded housing just behind them."
+          },
+          {
+            "id": "pg4276",
+            "note": "Margaret Hale moves from rural southern England to a northern mill town. Listen to the first conversation she has with mill owner John Thornton. What does each assume about the other’s social standing?"
+          },
+          {
+            "id": "pg786",
+            "note": "Charles Dickens gives his imaginary factory town the name Coketown. In Chapter V he repeats certain words and phrases until the sentences themselves begin to sound like a day at the mill."
+          }
+        ]
+      },
+      {
+        "title": "What counts as progress?",
+        "intro": "Britain was producing more goods and services per person. Did a mill worker’s family have more space, cleaner water or time to rest? Compare a national estimate with a reporter’s visit to crowded housing across the Atlantic.",
+        "items": [
+          {
+            "id": "maddison-gbr",
+            "note": "Each point estimates the value of Britain’s yearly production per person, adjusted for changing prices. Compare 1800, 1850 and 1900. Could a few wealthy families have gained most of the increase?",
+            "focus": 1850
+          },
+          {
+            "id": "pg45502",
+            "note": "Jacob Riis took readers inside New York tenements, buildings divided into small rented apartments. Compare his descriptions with those of Engels. Where do the writers give residents a voice, and where do they stereotype them?"
+          }
+        ],
+        "prompt": "Imagine visiting the same mill family fifty years apart. What would you ask about work, pay and housing to find out whether faster machines had improved their lives?"
+      }
+    ]
+  },
+  {
+    "slug": "economy",
+    "title": "Understanding the economy",
+    "mode": "Learn",
+    "subject": "Economics",
+    "style": "data",
+    "time": "evening",
+    "hero": "met-459052",
+    "description": "If the economy is growing, why are people still losing jobs? Learn to read the numbers behind the headlines.",
+    "intro": "A grocery bill tells you what your money can buy. A builder’s order book offers a clue about who might have work next month. Discover how economists measure prices, production and jobs, then follow those numbers through the US financial crisis of 2007–2009.",
+    "query": "Economics",
+    "next": [
+      "great-depression",
+      "industrialization",
+      "thinking"
+    ],
+    "pick": "fred-cpiaucns",
+    "chapters": [
+      {
+        "title": "What does a dollar buy?",
+        "intro": "Picture a basket of things your household buys regularly. A price index tracks the cost of that basket over time. Inflation is the rate at which prices rise. Explore the consumer price index and see if you can spot a year when the basket got cheaper.",
+        "items": [
+          {
+            "id": "ia-WhatIsMo1947",
+            "note": "In this 1947 classroom film, money helps people compare prices and pay for purchases. Think of the last time you paid by phone or card. Which of those jobs did money still do?"
+          },
+          {
+            "id": "fred-cpiaucns",
+            "note": "The US consumer price index tracks the cost of a typical household’s purchases. Compare January 1929 with January 1933. What would the same grocery budget buy?",
+            "focus": 1933
+          }
+        ],
+        "prompt": "A basket costs $100. Its price rises 8% one year and 2% the next. When inflation slows, does the basket get cheaper?"
+      },
+      {
+        "title": "What do we produce and trade?",
+        "intro": "A bakery might take in more money by charging more or selling more loaves. How do we measure production across a whole country? Gross domestic product, or GDP, adds up the value of final goods and services made there. Real GDP adjusts for price changes.",
+        "items": [
+          {
+            "id": "fred-gdpc1",
+            "note": "Look for the quarters in 2008 and 2009 when US production fell. Each point covers three months, adjusted for price changes and expressed at an annual rate.",
+            "focus": 2008
+          },
+          {
+            "id": "fred-b021re1a156nbea",
+            "note": "American shoppers also buy goods made abroad. Find imports as a share of the US economy in 2008 and again in 2009. Did imports keep pace with production?",
+            "focus": 2009
+          },
+          {
+            "id": "owid-553",
+            "note": "Where does the pollution from making imported goods show up? Look up the United States in 1998. A positive number means producing US imports released more carbon dioxide abroad than producing US exports released at home."
+          }
+        ]
+      },
+      {
+        "title": "When a building boom ends",
+        "intro": "Why did US production fall in 2008? One early warning came from construction. As the housing boom ended, builders needed fewer materials and workers. The country’s central bank, the Federal Reserve, tried to make borrowing cheaper.",
+        "items": [
+          {
+            "id": "fred-houst",
+            "note": "A housing start means construction began on a new home. Compare the pace of building in early 2006 and early 2009. When might a lumberyard first have noticed a slowdown?",
+            "focus": 2006
+          },
+          {
+            "id": "fred-fedfunds",
+            "note": "This is the interest rate banks pay to borrow from one another overnight. Look at how the rate changed in 2008. Was construction already slowing when the cuts began?"
+          },
+          {
+            "id": "fred-unrate",
+            "note": "The unemployment rate measures the share of the labor force out of work and seeking jobs. Compare the timing of the peak in unemployment with the low point in construction.",
+            "focus": 2009
+          }
+        ],
+        "prompt": "Imagine you run a lumberyard. Which of these three measures would have warned you first that orders might dry up?"
+      },
+      {
+        "title": "What averages miss",
+        "intro": "A growing economy can still leave a family struggling with a monthly loan payment. To understand what the averages leave out, look at borrowing from both sides of the desk. What does the family need, and what does the lender want?",
+        "items": [
+          {
+            "id": "ia-Financin1935",
+            "note": "During the Great Depression a lender made the case for borrowing money and paying it back in installments. Listen for what this film assumes about how regularly a paycheck arrives."
+          },
+          {
+            "id": "course-yale-econ-252",
+            "note": "In the 2011 course, find economist Robert Shiller’s lecture on real estate. Follow a home loan from the family making payments to the people who bear the risk if the family falls behind."
+          }
+        ],
+        "prompt": "A headline says the economy has recovered. Which figure would you check before taking out a home loan, and what would only your own household budget tell you?"
+      }
+    ]
+  }
+]

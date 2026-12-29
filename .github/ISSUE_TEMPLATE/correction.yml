@@ -1,0 +1,27 @@
+name: Suggest a correction
+description: Flag an inaccurate credit, duplicate work, broken provider link, chart error or confusing passage.
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share public references and describe the problem in your own words. Omit personal information, private correspondence, account links and backups. For sensitive concerns, follow the [private reporting instructions](https://github.com/ant-writes-code/public-library/blob/main/docs/SECURITY.md).
+  - type: textarea
+    id: location
+    attributes:
+      label: Which entry or passage needs attention?
+      description: Give the title and provider, guide and chapter, or chart name, place and year. For a grouping error, name both records.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What looks wrong or unclear?
+      description: Explain what you noticed. Include the proposed correction if you know it.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: What can we use to check this?
+      description: A public catalog link, page number, museum record, data table or license statement helps us verify a change.

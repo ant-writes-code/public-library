@@ -1,0 +1,315 @@
+[
+  {
+    "id": "fred-fedfunds",
+    "title": "The overnight rate banks pay each other",
+    "source": "New York Fed",
+    "author": "Federal Reserve Bank of New York",
+    "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+    "description": "The effective federal funds rate measures overnight borrowing in the US federal funds market. Follow the drops during the 2008 financial crisis.",
+    "categories": [
+      "Economics",
+      "Business"
+    ],
+    "subjects": [
+      "Banking",
+      "Interest rates",
+      "Monetary policy",
+      "Effective federal funds rate",
+      "Great Recession",
+      "EFFR"
+    ],
+    "places": [
+      "United States"
+    ],
+    "start": 2000,
+    "end": 2025,
+    "frequency": "Daily",
+    "unit": "Percent",
+    "access": "Open the New York Fed’s market data page for the series and its terms.",
+    "note": "Choose a historical date range at the source. The effective rate can differ from the Federal Reserve’s target range. The calculation changed in March 2016.",
+    "priority": 10
+  },
+  {
+    "id": "nhgis-dust-bowl-population",
+    "title": "Population change in Dust Bowl counties",
+    "author": "IPUMS NHGIS, University of Minnesota",
+    "source": "IPUMS NHGIS",
+    "url": "https://www.nhgis.org/time-series-tables",
+    "description": "Compare three groups of Great Plains counties between the 1930 and 1940 censuses. In Oklahoma, use Beaver, Cimarron and Texas counties.",
+    "categories": [
+      "History",
+      "Sociology",
+      "Agriculture"
+    ],
+    "subjects": [
+      "Great Depression",
+      "Dust Bowl",
+      "Great Plains",
+      "Population change",
+      "Migration",
+      "1930s",
+      "Census",
+      "Drought",
+      "Farming",
+      "Beaver County",
+      "Cimarron County",
+      "Texas County",
+      "Morton County",
+      "Seward County",
+      "Stevens County",
+      "Dallam County",
+      "Hansford County",
+      "Sherman County"
+    ],
+    "places": [
+      "United States",
+      "Oklahoma",
+      "Kansas",
+      "Texas",
+      "Great Plains"
+    ],
+    "start": 1910,
+    "end": 1960,
+    "frequency": "Decennial",
+    "unit": "1930 = 100",
+    "access": "Free registration for extracts. Cite IPUMS NHGIS and check redistribution terms.",
+    "note": "For each state, combine three counties. Kansas includes Morton, Seward and Stevens. Texas includes Dallam, Hansford and Sherman. Changes include births, deaths and migration. NHGIS table A00 uses each census year’s boundaries.",
+    "priority": 4,
+    "observationYears": [
+      1910,
+      1920,
+      1930,
+      1940,
+      1950,
+      1960
+    ]
+  },
+  {
+    "id": "nhgis-expansion",
+    "title": "Population growth along the early Atlantic coast",
+    "author": "IPUMS NHGIS, University of Minnesota",
+    "source": "IPUMS NHGIS",
+    "url": "https://www.nhgis.org/time-series-tables",
+    "description": "Compare population growth from the first US census through the eve of the Civil War.",
+    "categories": [
+      "History",
+      "Sociology"
+    ],
+    "subjects": [
+      "Census",
+      "Population change",
+      "Early republic",
+      "Westward expansion",
+      "Antebellum",
+      "Thirteen colonies"
+    ],
+    "places": [
+      "United States",
+      "Connecticut",
+      "New York",
+      "Pennsylvania"
+    ],
+    "start": 1790,
+    "end": 1860,
+    "frequency": "Decennial",
+    "unit": "1790 = 100",
+    "access": "Free registration for extracts. Cite IPUMS NHGIS and check redistribution terms.",
+    "note": "Start each state at 100 in 1790. Table A00 uses historical census counts. Boundaries, enumeration practices and the groups counted changed over time.",
+    "observationYears": [
+      1790,
+      1800,
+      1810,
+      1820,
+      1830,
+      1840,
+      1850,
+      1860
+    ]
+  },
+  {
+    "id": "nhgis-urban",
+    "title": "Urban share of the population",
+    "author": "IPUMS NHGIS, University of Minnesota",
+    "source": "IPUMS NHGIS",
+    "url": "https://www.nhgis.org/time-series-tables",
+    "description": "What fraction of each state’s residents lived in urban areas?",
+    "categories": [
+      "Sociology",
+      "History"
+    ],
+    "subjects": [
+      "Census",
+      "Urbanization",
+      "Cities",
+      "Rural"
+    ],
+    "places": [
+      "United States",
+      "California",
+      "Texas",
+      "Iowa",
+      "Maine"
+    ],
+    "start": 1970,
+    "end": 2010,
+    "frequency": "Decennial",
+    "unit": "%",
+    "access": "Free registration for extracts. Cite IPUMS NHGIS and check redistribution terms.",
+    "note": "Table A57. The census definition of an urban area changed across decades.",
+    "observationYears": [
+      1970,
+      1980,
+      1990,
+      2000,
+      2010
+    ]
+  },
+  {
+    "id": "nhgis-immigration",
+    "title": "Foreign-born share of the population",
+    "author": "IPUMS NHGIS, University of Minnesota",
+    "source": "IPUMS NHGIS",
+    "url": "https://www.nhgis.org/time-series-tables",
+    "description": "Compare three states with long histories of immigration.",
+    "categories": [
+      "Sociology",
+      "History"
+    ],
+    "subjects": [
+      "Census",
+      "Immigration",
+      "Migration",
+      "Nativity"
+    ],
+    "places": [
+      "United States",
+      "California",
+      "Florida",
+      "New York"
+    ],
+    "start": 1970,
+    "end": 2000,
+    "frequency": "Decennial",
+    "unit": "%",
+    "access": "Free registration for extracts. Cite IPUMS NHGIS and check redistribution terms.",
+    "note": "Table AT5 counts residents by nativity. These percentages cannot measure annual arrivals.",
+    "observationYears": [
+      1970,
+      1980,
+      1990,
+      2000
+    ]
+  },
+  {
+    "id": "nhgis-housing",
+    "title": "Housing units occupied by households",
+    "author": "IPUMS NHGIS, University of Minnesota",
+    "source": "IPUMS NHGIS",
+    "url": "https://www.nhgis.org/time-series-tables",
+    "description": "Track occupied housing as a percentage of all housing units in each state.",
+    "categories": [
+      "Sociology",
+      "Economics"
+    ],
+    "subjects": [
+      "Census",
+      "Housing",
+      "Real estate",
+      "Vacancy",
+      "Households"
+    ],
+    "places": [
+      "United States",
+      "Arizona",
+      "Michigan",
+      "Florida"
+    ],
+    "start": 1970,
+    "end": 2010,
+    "frequency": "Decennial",
+    "unit": "%",
+    "access": "Free registration for extracts. Cite IPUMS NHGIS and check redistribution terms.",
+    "note": "Tables AR5 and A41. Seasonal homes count in the total stock of housing.",
+    "observationYears": [
+      1970,
+      1980,
+      1990,
+      2000,
+      2010
+    ]
+  },
+  {
+    "id": "nhgis-labor",
+    "title": "Women’s labor force participation",
+    "author": "IPUMS NHGIS, University of Minnesota",
+    "source": "IPUMS NHGIS",
+    "url": "https://www.nhgis.org/time-series-tables",
+    "description": "Compare the share of women aged 16 or older in the labor force at four censuses.",
+    "categories": [
+      "Sociology",
+      "Economics"
+    ],
+    "subjects": [
+      "Census",
+      "Employment",
+      "Labor",
+      "Women",
+      "Workforce"
+    ],
+    "places": [
+      "United States",
+      "Massachusetts",
+      "Illinois",
+      "Texas"
+    ],
+    "start": 1970,
+    "end": 2000,
+    "frequency": "Decennial",
+    "unit": "%",
+    "access": "Free registration for extracts. Cite IPUMS NHGIS and check redistribution terms.",
+    "note": "Table BS4 includes the armed forces and unemployed people in the labor force.",
+    "observationYears": [
+      1970,
+      1980,
+      1990,
+      2000
+    ]
+  },
+  {
+    "id": "nhgis-college",
+    "title": "College attainment among adults",
+    "author": "IPUMS NHGIS, University of Minnesota",
+    "source": "IPUMS NHGIS",
+    "url": "https://www.nhgis.org/time-series-tables",
+    "description": "Compare the share of adults aged 25 and older who completed four years of college or earned a degree.",
+    "categories": [
+      "Sociology",
+      "Education"
+    ],
+    "subjects": [
+      "Census",
+      "Education",
+      "College",
+      "Universities",
+      "Degrees"
+    ],
+    "places": [
+      "United States",
+      "New York",
+      "California",
+      "Ohio"
+    ],
+    "start": 1970,
+    "end": 2000,
+    "frequency": "Decennial",
+    "unit": "%",
+    "access": "Free registration for extracts. Cite IPUMS NHGIS and check redistribution terms.",
+    "note": "Table BX3 measures four or more college years through 1980 and bachelor’s or higher degrees from 1990.",
+    "observationYears": [
+      1970,
+      1980,
+      1990,
+      2000
+    ]
+  }
+]

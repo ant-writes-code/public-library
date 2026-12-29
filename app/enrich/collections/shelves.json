@@ -1,0 +1,908 @@
+[
+  {
+    "slug": "essential-novels",
+    "title": "Essential novels",
+    "mode": "Discover",
+    "subject": "Literature",
+    "style": "shelf",
+    "time": "project",
+    "hero": "nga-46303",
+    "description": "A party guest, a frightened child and a young woman at a dance show how novels get us to take sides.",
+    "intro": "A story can make you trust a stranger in a single paragraph. Try the openings of the first two novels to see how. Then follow what happens when a writer lets you in on several people’s thoughts, or gives one person the last word.",
+    "query": "Novels",
+    "next": [
+      "jane-austen",
+      "russian-classics",
+      "dinner"
+    ],
+    "pick": "pg1342",
+    "chapters": [
+      {
+        "title": "Make a first impression",
+        "intro": "The person telling you a story has had time to think about what happened. Can you hear the difference between the voice of the man looking back and the thoughts of his younger self?",
+        "prompt": "Which detail makes you inclined to trust one of these voices?",
+        "items": [
+          {
+            "id": "pg64317",
+            "note": "Nick Carraway, the man telling us about his wealthy neighbor Gatsby, says he tries to reserve judgment. How far into the first chapter does he get before passing one?"
+          },
+          {
+            "id": "pg1400",
+            "note": "An orphan named Pip tries to picture his parents from the lettering on their gravestones. The adult Pip can see the humor in the little boy’s reasoning while remembering how alone he felt."
+          }
+        ]
+      },
+      {
+        "title": "Look over someone’s shoulder",
+        "intro": "A writer can also steer your sympathies without a character ever addressing you. At a dance, in a marriage or on a busy street, whose thoughts do you get to hear first?",
+        "items": [
+          {
+            "id": "pg1342",
+            "note": "At a neighborhood dance, Elizabeth Bennet overhears the wealthy Mr. Darcy decline to dance with her. How much of your first impression of him comes from the way she retells the insult?"
+          },
+          {
+            "id": "pg145",
+            "note": "Dorothea hopes marriage to an older scholar will give her a share in his life’s work. Just as her disappointment sets in, George Eliot asks us to consider her husband’s fears."
+          },
+          {
+            "id": "pg71865",
+            "note": "A car backfires on a London street. As people turn to look, Virginia Woolf slips from one person’s thoughts into another’s. The sound lasts a second. See how far it travels."
+          },
+          {
+            "id": "pg541",
+            "note": "At the opera in New York, young Newland Archer can read a whole family scandal in the seating arrangements. Watch for the first sign that the women in the audience know more than he does."
+          }
+        ]
+      },
+      {
+        "title": "Who gets to tell it?",
+        "intro": "What if someone else wrote the story of your life? A young woman insists on speaking for herself. A sailor tells us about his captain. Letters and a handwritten memoir give two other novels their starting points.",
+        "prompt": "Choose a scene you remember clearly. Who else was there, and what might that person have noticed that your storyteller missed?",
+        "items": [
+          {
+            "id": "pg1260",
+            "note": "Jane grows up an orphan in a household where adults decide what kind of girl she is. Telling her own story gives her the chance to appeal directly to you, the reader."
+          },
+          {
+            "id": "pg15",
+            "note": "Ishmael signs on for a whaling voyage and keeps interrupting the chase to explain whales. In “The Whiteness of the Whale,” a single color becomes a way to describe his fear."
+          },
+          {
+            "id": "pg2891",
+            "note": "We first visit the country house called Howards End through letters from a young guest, Helen. Compare her account of the family who lives there with what you learn when they speak for themselves."
+          },
+          {
+            "id": "pg242",
+            "note": "Jim Burden writes down his memories of a girl he grew up with on the Nebraska prairie. In the introduction he adds a word to his title. What does “My” tell you about the story ahead?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gothic-fiction",
+    "title": "Gothic fiction",
+    "mode": "Discover",
+    "subject": "Literature",
+    "style": "shelf",
+    "time": "evening",
+    "hero": "aic-154235",
+    "description": "Watch Frankenstein’s creature come to life on the page and on film, then follow a trail of hidden rooms and unreliable witnesses.",
+    "intro": "Gothic stories make familiar places feel unsafe. A bedroom window, a theater box or a portrait can hide something dreadful. Start by watching a young scientist frighten himself, then see how much harder it gets to tell where the danger lies.",
+    "query": "Gothic fiction",
+    "next": [
+      "fears",
+      "cinema",
+      "mystery"
+    ],
+    "pick": "pg84",
+    "chapters": [
+      {
+        "title": "When a creature opens its eyes",
+        "intro": "Victor Frankenstein has worked in secret to bring a body to life. The experiment succeeds. Why does the sight of his creation fill him with horror? Compare the moment in Mary Shelley’s novel and an early silent film.",
+        "prompt": "If the creature could describe those first moments, how might Victor look through its eyes?",
+        "items": [
+          {
+            "id": "pg84",
+            "note": "Find the paragraph beginning “It was on a dreary night of November.” Victor chose each feature for its beauty. Listen to the way his description changes as soon as the creature breathes."
+          },
+          {
+            "id": "ia-frankenstein-1910-1080p-hd-2017-restoration",
+            "note": "The film lets us watch a body take shape in a huge vessel. Shelley leaves much of the process to our imagination. Which version makes you more curious about the creature itself?"
+          }
+        ]
+      },
+      {
+        "title": "The double life",
+        "intro": "Victor shuts his work away behind a door. In the next three stories a respectable street, a fashionable home and a grand theater all have places where someone can keep a secret.",
+        "items": [
+          {
+            "id": "pg42",
+            "note": "On a Sunday walk, a London lawyer hears a disturbing story about a neglected door. Keep track of where the door leads as he investigates the connection between Dr. Jekyll and Mr. Hyde."
+          },
+          {
+            "id": "pg174",
+            "note": "Young Dorian wishes that his painted portrait could grow old in his place. Soon the most revealing picture of him is the one he can least afford to show a visitor."
+          },
+          {
+            "id": "pg175",
+            "note": "The new managers of the Paris Opera learn that a mysterious resident expects them to leave Box Five empty. An ordinary seating request becomes a test of who really runs the theater."
+          }
+        ]
+      },
+      {
+        "title": "Can you trust the witness?",
+        "intro": "A locked door makes you wonder what’s on the other side. A frightened witness leaves you with a harder question. How much of the danger comes from what happened, and how much from the person describing it?",
+        "prompt": "Which of these accounts would still frighten you if you heard it from a second witness? What would you ask that person to confirm?",
+        "items": [
+          {
+            "id": "pg345",
+            "note": "A young woman named Mina collects diaries, telegrams and even spoken recordings to track a vampire. Look for a moment when one person’s account helps another make sense of a frightening encounter."
+          },
+          {
+            "id": "pg768",
+            "note": "A visitor named Lockwood spends a terrifying night in a remote Yorkshire house. Nelly Dean, who worked there for years, knows the story behind the names he finds scratched on a window ledge."
+          },
+          {
+            "id": "pg209",
+            "note": "A governess responsible for two children sees a stranger on a tower. Read the scene twice, once for what she sees and once for what she believes he wants."
+          },
+          {
+            "id": "pg8492",
+            "note": "In “The Repairer of Reputations,” a man who has read a dangerous play explains his grand plans for America. Pay attention to what he tells you about his recent stay in a hospital."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "adventures-at-sea",
+    "title": "Adventures at sea",
+    "mode": "Discover",
+    "subject": "Literature",
+    "style": "tour",
+    "time": "weekend",
+    "hero": "met-11122",
+    "description": "A shark circles a broken boat. A captain offers gold for a whale. Who’s really in danger on these voyages?",
+    "intro": "From shore it’s easy to picture the sea as the danger. Step aboard and the captain, the cargo or a decision made in a few seconds can matter just as much. Start with two boats in trouble and see who has a chance of getting home.",
+    "query": "Sea stories",
+    "next": [
+      "lost",
+      "japanese-prints",
+      "evolution"
+    ],
+    "pick": "pg15",
+    "chapters": [
+      {
+        "title": "Find the way out",
+        "intro": "One man is adrift in a damaged boat. A few oceans away, crews crouch beneath an enormous wave. Before you decide what will happen to them, give the distant horizon as much attention as the water.",
+        "prompt": "Which boat seemed to be in more trouble at first glance? Did the distant view change your mind?",
+        "items": [
+          {
+            "id": "met-11122",
+            "note": "Sharks surround the sailor in Winslow Homer’s painting. Look past the broken mast to the left horizon. That tiny ship changes the odds of a rescue."
+          },
+          {
+            "id": "met-36491",
+            "note": "Find the long, narrow boats in Hokusai’s print. The white peak in the distance is Mount Fuji. Compare its size with the nearest wave to get a sense of what the crews see."
+          }
+        ]
+      },
+      {
+        "title": "Who’s the monster?",
+        "intro": "Now imagine a captain who deliberately steers toward danger. The crew of a whaling ship expects to earn money from the hunt. Captain Ahab has a private reason for chasing one particular whale.",
+        "prompt": "If the catch falls, does that mean fewer whales, fewer hunters or both? What else would you want to count?",
+        "items": [
+          {
+            "id": "pg15",
+            "note": "A white whale took Captain Ahab’s leg. In Chapter 36, “The Quarter-Deck,” he offers a gold coin to the first sailor who sights it. Listen for the one man willing to question the bargain."
+          },
+          {
+            "id": "ia-the-sea-beast-1926",
+            "note": "This silent film turns Ahab’s pursuit into a love story. Watch actor John Barrymore’s face when he plays the wounded sailor. What explanation does the film give him for wanting revenge?"
+          },
+          {
+            "id": "ia-moby-dick_1930",
+            "note": "John Barrymore plays Ahab again four years later, this time in a film with sound. Listen to his voice. Is this the captain you imagined when you read the scene on deck?"
+          },
+          {
+            "id": "owid-4192",
+            "note": "The white whale in the novel is a sperm whale. The catch records begin in 1900, decades after the novel appeared. Compare sperm whale catches with those of the other species."
+          }
+        ]
+      },
+      {
+        "title": "Read the signs",
+        "intro": "Ahab’s sailors search the horizon for a whale. Once ashore, travelers have to read smaller clues. A cross on a map, a footprint and the shape of a shell can each change the course of a voyage.",
+        "items": [
+          {
+            "id": "pg120",
+            "note": "Young Jim Hawkins finds a map in a dead sailor’s chest. The crosses promise buried treasure. As the ship sets out, see who else knows what those marks mean."
+          },
+          {
+            "id": "pg521",
+            "note": "After years alone on an island, the shipwrecked Robinson Crusoe finds a human footprint in the sand. Why would a man so starved for company be terrified of another person?"
+          },
+          {
+            "id": "pg944",
+            "note": "In his account of the Galápagos Islands, the naturalist Charles Darwin meets an official who can tell where a tortoise comes from by its shell. What does Darwin wish he had written down?"
+          }
+        ]
+      },
+      {
+        "title": "The price of coming home",
+        "intro": "You can find your way back to a familiar port and still feel like a stranger. One traveler returns in disguise, one has grown to dislike people, and one can’t escape a decision he made at sea.",
+        "prompt": "Pick one of these travelers. If someone at home asked what happened on the voyage, which part would be hardest to tell?",
+        "items": [
+          {
+            "id": "pg1727",
+            "note": "After twenty years away, Odysseus comes home dressed as a beggar. In Book 17, watch for the first flicker of recognition from Argos, the dog he left behind."
+          },
+          {
+            "id": "pg829",
+            "note": "Gulliver has been living among horses who reason and talk. Back in England, even sitting down to dinner with his family is an ordeal. What has he come to think of his own species?"
+          },
+          {
+            "id": "pg5658",
+            "note": "Jim is a young officer who dreams of rescuing people at sea. When his ship, the Patna, appears to be sinking, he has only seconds to decide what kind of man he’ll be."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "philosophy",
+    "title": "A first taste of philosophy",
+    "mode": "Discover",
+    "subject": "Philosophy",
+    "style": "tour",
+    "time": "short",
+    "hero": "met-437394",
+    "description": "How do you deal with a difficult person? Start with a Roman emperor’s morning routine and work up to the problem of governing strangers.",
+    "intro": "Philosophy often starts with an ordinary decision and a request for reasons. Try the first paragraph of Book II of Meditations over breakfast. Then widen the circle from choices you make for yourself to rules you would ask everyone to live by.",
+    "query": "Philosophy",
+    "next": [
+      "good-life",
+      "political-thought",
+      "skepticism"
+    ],
+    "pick": "pg2680",
+    "chapters": [
+      {
+        "title": "What can I change about my day?",
+        "intro": "The Roman emperor Marcus Aurelius expects a day full of tiresome people. The American writer Henry David Thoreau worries about the time it takes to pay for a home. Both start by questioning what they have to put up with.",
+        "prompt": "Which part of your morning would you approach differently if you took one of these writers seriously?",
+        "items": [
+          {
+            "id": "pg2680",
+            "note": "Marcus wrote these reminders for himself. At the start of Book II he lists the people likely to annoy him, then explains why he still owes them his cooperation."
+          },
+          {
+            "id": "pg205",
+            "note": "Thoreau built a small house beside Walden Pond. Find the building costs in “Economy,” his opening chapter. What would your own shelter cost if you measured it in hours of work?"
+          }
+        ]
+      },
+      {
+        "title": "Who gets to choose?",
+        "intro": "It helps to know what you want from a day. But what if the people around you can silence an opinion or decide what you’re allowed to learn? Two writers make a case for greater freedom.",
+        "items": [
+          {
+            "id": "pg34901",
+            "note": "In Chapter II, John Stuart Mill asks you to imagine that an opinion everyone wants to silence turns out to be true. What would the majority lose by refusing to listen?"
+          },
+          {
+            "id": "pg3420",
+            "note": "Mary Wollstonecraft wrote when many girls were educated mainly to please a future husband. She asks how anyone could judge women’s ability to reason if they had so little chance to practice."
+          }
+        ]
+      },
+      {
+        "title": "What holds a society together?",
+        "intro": "If freedom matters, why give a ruler the power to make us obey? Try the question from both sides, first as an adviser to a prince and then as someone who needs protection.",
+        "prompt": "Think of a rule at work or school that limits your choices. What danger is it supposed to prevent, and would that reason persuade the people who lose the most freedom?",
+        "items": [
+          {
+            "id": "pg1232",
+            "note": "Should a ruler try to be loved or feared? In Chapter 17, Niccolò Machiavelli explains why a prince might welcome fear while going to great lengths to avoid hatred."
+          },
+          {
+            "id": "pg3207",
+            "note": "Imagine making a promise to a stranger when there’s no one to enforce it. In Chapter 13, Thomas Hobbes explains how two people who both want safety might end up fighting."
+          },
+          {
+            "id": "pg4363",
+            "note": "Friedrich Nietzsche suspects philosophers have personal reasons for the principles they defend. Read the opening of “On the Prejudices of Philosophers” and try his line of questioning on the adviser to the prince."
+          },
+          {
+            "id": "course-yale-plsc-114",
+            "note": "Yale professor Steven Smith devotes lectures to both Machiavelli and Hobbes. Pick the writer whose argument surprised you most and listen for the problem he was trying to solve."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "russian-classics",
+    "title": "The Russian classics",
+    "mode": "Discover",
+    "subject": "Literature",
+    "style": "shelf",
+    "time": "project",
+    "hero": "nga-46114",
+    "description": "An argumentative stranger, a family in crisis and an emperor at his desk raise a question that runs through these novels. Who’s in control?",
+    "intro": "The long cast lists can wait. Begin with one man in a room in St. Petersburg, insisting that he knows his own mind. Then watch two Russian novelists, Fyodor Dostoevsky and Leo Tolstoy, test how much one person can really direct a family or even a war.",
+    "query": "Russian fiction",
+    "next": [
+      "essential-novels",
+      "ethics",
+      "revolution"
+    ],
+    "pick": "pg600",
+    "chapters": [
+      {
+        "title": "A voice in a small room",
+        "intro": "Dostoevsky takes us inside the thoughts of two men who live alone in St. Petersburg. One rehearses arguments with people who aren’t there. The other has a dangerous plan and must walk past his landlady to carry it out.",
+        "prompt": "Which man seems more certain of himself? Pick a line that made you doubt him.",
+        "items": [
+          {
+            "id": "pg600",
+            "note": "The speaker is a retired official who has withdrawn from society. He still wants an audience, and he’s picked you. Read the first page aloud and catch him contradicting himself."
+          },
+          {
+            "id": "pg2554",
+            "note": "Raskolnikov is a former student who thinks exceptional people can break ordinary rules. On the first page he’s afraid of meeting the woman he owes rent. How do those two facts fit together?"
+          }
+        ]
+      },
+      {
+        "title": "Family emergencies",
+        "intro": "It’s easy to feel in charge when you’re alone. At a family gathering, everyone has a different idea of who’s to blame. Watch two families pin their hopes on one person’s ability to keep the peace.",
+        "items": [
+          {
+            "id": "pg1399",
+            "note": "Anna travels to Moscow because her brother has been unfaithful and his wife is ready to leave. Remember the sympathy Anna brings to their marriage when others begin to judge her own."
+          },
+          {
+            "id": "pg28054",
+            "note": "A father and his sons take a quarrel over money to a respected monk. The father treats the meeting as a chance to perform. Notice which son is most embarrassed and which is most angry."
+          }
+        ]
+      },
+      {
+        "title": "Did one man make history?",
+        "intro": "If a family is hard to manage, how could one man direct an army? Compare a French portrait of the emperor Napoleon at work with Tolstoy’s account of a Russian officer who once dreamed of becoming just like him.",
+        "prompt": "Return to the portrait. What might a painter have to put beside that desk to tell the story of the battle from Prince Andrei’s point of view?",
+        "items": [
+          {
+            "id": "nga-46114",
+            "note": "French painter Jacques-Louis David shows Napoleon at his desk after a night’s work. Look at the clock and the candles. What does the artist want you to believe the emperor does while everyone else sleeps?"
+          },
+          {
+            "id": "pg2600",
+            "note": "At the Battle of Austerlitz, the wounded Prince Andrei lies looking up at the sky when Napoleon approaches. For once the young officer can see his hero up close. Notice what holds his attention."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jane-austen",
+    "title": "Jane Austen’s six novels",
+    "mode": "Discover",
+    "subject": "Literature",
+    "style": "shelf",
+    "time": "project",
+    "hero": "nga-46437",
+    "description": "A bad dance partner, an awkward portrait and a letter written in a crowded room offer three ways into Jane Austen’s six novels.",
+    "intro": "In Jane Austen’s England, a young woman’s choice of husband could determine where she lived and how she supported herself. Getting a person’s character right mattered. These three pairs of novels follow women who speak their minds, keep secrets or have to read between the lines.",
+    "query": "Jane Austen",
+    "next": [
+      "dinner",
+      "gothic-fiction",
+      "essential-novels"
+    ],
+    "pick": "pg158",
+    "chapters": [
+      {
+        "title": "The pleasures of being right",
+        "intro": "Meet Elizabeth Bennet and Emma Woodhouse. Both are quick to spot other people’s mistakes and very funny about them. It’s a pleasure to agree with them, which is how Austen gets us into trouble.",
+        "prompt": "Imagine Harriet sitting for that portrait. Which of Emma’s little improvements might feel like an insult?",
+        "items": [
+          {
+            "id": "pg1342",
+            "note": "Elizabeth overhears Mr. Darcy dismiss her as a possible dance partner. By the time she tells her friends about it, she has turned a hurtful remark into a very good story."
+          },
+          {
+            "id": "pg158",
+            "note": "Emma is a wealthy young woman with a taste for matchmaking. Watch her draw a portrait of her friend Harriet. The little improvements she makes on paper give away her plans for Harriet’s future."
+          }
+        ]
+      },
+      {
+        "title": "The costs of keeping quiet",
+        "intro": "Elizabeth and Emma can make their opinions heard. Elinor Dashwood has promised to keep a painful secret, and Fanny Price depends on the relatives who took her in. Even a polite reply takes some calculation.",
+        "items": [
+          {
+            "id": "pg161",
+            "note": "Lucy Steele tells Elinor in confidence that she’s engaged to the man Elinor loves. Listen to the questions Lucy asks. Is she looking for a friend, or warning off a rival?"
+          },
+          {
+            "id": "pg141",
+            "note": "Fanny’s wealthy cousins want her to act in a play while the head of the household is away. Follow the conversation as her simple refusal becomes a test of her gratitude."
+          }
+        ]
+      },
+      {
+        "title": "Reading the wrong signs",
+        "intro": "What if the one thing you need to know is tucked away in a letter? Austen uses the discovery of a few sheets of paper for a joke in one novel and a second chance in another.",
+        "prompt": "Think back to Elizabeth at the dance and Anne at the inn. Both scenes turn on an overheard conversation. What makes one painful and the other hopeful?",
+        "items": [
+          {
+            "id": "pg121",
+            "note": "Catherine loves novels full of family secrets and sinister old houses. On a stormy night at Northanger Abbey she finds a bundle of papers in a cabinet. Try to guess what’s written on them."
+          },
+          {
+            "id": "pg105",
+            "note": "Eight years after Anne Elliot broke off an engagement, her former fiancé sits writing nearby at the White Hart inn. Notice how much of her conversation about lasting love he can hear."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "science-fiction-pioneers",
+    "title": "Science fiction pioneers",
+    "mode": "Discover",
+    "subject": "Literature",
+    "style": "tour",
+    "time": "weekend",
+    "hero": "met-10499",
+    "description": "What if time were a road, or a man could disappear? See how early science fiction writers make an impossible idea feel real.",
+    "intro": "Give a writer permission to change one rule of nature. What else has to change to make the story work? Start with a drawing on a sheet of paper, follow a few experiments that get out of hand, and end with a real view from Mars.",
+    "query": "Science fiction",
+    "next": [
+      "moon",
+      "tomorrow",
+      "endings"
+    ],
+    "pick": "pg35",
+    "chapters": [
+      {
+        "title": "Change one dimension",
+        "intro": "Imagine a creature that lives entirely on a sheet of paper. It can move left and right, forward and back. How would you explain “up” to it? Two writers use this puzzle to make room for a new direction of travel.",
+        "prompt": "What demonstration would persuade you that the model had traveled through time?",
+        "items": [
+          {
+            "id": "pg97",
+            "note": "The narrator is a square. When a ball passes through his flat world, all he sees is a circle that grows and shrinks. Try drawing what he sees at each stage."
+          },
+          {
+            "id": "pg35",
+            "note": "A dinner host tells his guests that time is a fourth dimension, a direction we might travel in just as we cross a room. Then he puts a working model of a time machine on the table."
+          }
+        ]
+      },
+      {
+        "title": "Give the scientist a bill",
+        "intro": "Making the impossible happen is only the beginning. An invisible man still needs a coat, and a creature brought to life needs someone to teach him about the world. Who will take care of the details?",
+        "items": [
+          {
+            "id": "pg5230",
+            "note": "A stranger arrives at a country inn wrapped in bandages. As you learn how he made himself invisible, keep an eye on ordinary things that might give him away, especially food and footprints."
+          },
+          {
+            "id": "pg84",
+            "note": "Victor Frankenstein abandons the living being he has made. In the creature’s own account, a crack in a wall becomes a classroom where he learns to speak by watching a family."
+          },
+          {
+            "id": "pg159",
+            "note": "A shipwrecked man discovers that Dr. Moreau has been reshaping animals to resemble humans. Listen to the rules the island’s inhabitants repeat to one another. Which habits are they struggling to keep?"
+          }
+        ]
+      },
+      {
+        "title": "Visit an impossible country",
+        "intro": "Move the experiment outdoors and it can open up a whole new country. Jules Verne sends a party down a volcano in Iceland. H. G. Wells gives two travelers a way to escape Earth’s gravity.",
+        "items": [
+          {
+            "id": "pg3748",
+            "note": "A professor and his nephew decipher a message hidden in an old book. Before you follow them underground, look at the evidence that convinces the professor someone has already made the trip."
+          },
+          {
+            "id": "pg1013",
+            "note": "A scientist and a businessman reach the Moon in a sphere coated with a substance that blocks gravity. Underground they find a society where even the shapes of people’s bodies depend on their jobs."
+          }
+        ]
+      },
+      {
+        "title": "Reverse the telescope",
+        "intro": "So far, humans have done the exploring. Suppose someone on Mars had plans for us. Read one version of an encounter on Earth and another on Mars, then look at what a robot explorer actually found there.",
+        "prompt": "If you set a story in that crater, which real detail would you keep and which rule of nature would you change?",
+        "items": [
+          {
+            "id": "pg36",
+            "note": "As the Martians prepare to invade England, Wells reminds his readers of the violence European settlers inflicted on Indigenous Tasmanians. That comparison changes what it means to see a strange craft land nearby."
+          },
+          {
+            "id": "pg62",
+            "note": "An American soldier named John Carter finds himself on Mars. Its weaker gravity turns his first attempt at walking into a spectacular leap. See how quickly he learns to use that advantage."
+          },
+          {
+            "id": "nasa-b27ed1c76ce4b94d",
+            "note": "NASA’s Perseverance rover photographed its surroundings after landing in Jezero Crater in 2021. Follow the view all the way around and pick a landmark that could guide a traveler back to the rover."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mystery",
+    "title": "First steps in mystery",
+    "mode": "Discover",
+    "subject": "Literature",
+    "style": "shelf",
+    "time": "evening",
+    "hero": "met-436838",
+    "description": "Spot a theft in a painting, follow Sherlock Holmes on a case, then see if you can solve a murder before Hercule Poirot.",
+    "intro": "A good mystery gives you the clues and a reason to look somewhere else. Try sorting what you know into three groups as you go. What did you see for yourself? What did someone tell you? What have you guessed?",
+    "query": "Detective fiction",
+    "next": [
+      "gothic-fiction",
+      "thinking",
+      "cinema"
+    ],
+    "pick": "pg1661",
+    "chapters": [
+      {
+        "title": "Train your eye",
+        "intro": "A fortune-teller is about to read a young man’s future. While he waits, something is happening right under his nose. Give the painting ten seconds before you look closely. Then try the same trick on a short detective story.",
+        "prompt": "Which detail did you dismiss at first because the more obvious mystery was so entertaining?",
+        "items": [
+          {
+            "id": "met-436838",
+            "note": "In Georges de La Tour’s painting, the young man watches the older woman. Follow the other women’s eyes, then their hands. What might he discover when he gets home?"
+          },
+          {
+            "id": "pg1661",
+            "note": "In “The Red-Headed League,” a pawnbroker gets paid to copy an encyclopedia simply because he has red hair. Why is Sherlock Holmes so interested in the knees of a shop assistant’s trousers?"
+          }
+        ]
+      },
+      {
+        "title": "Meet the detective twice",
+        "intro": "Dr. Watson tells most of the stories about his friend Sherlock Holmes. We meet the detective through Watson’s eyes twice, first as a stranger and later as a trusted partner. In a film inspired by Holmes, the audience gets to know more than the detective.",
+        "items": [
+          {
+            "id": "pg244",
+            "note": "Watson needs someone to share the rent. When he moves in with Holmes, he starts a list of the things his new companion knows. Can you work out his profession from the list?"
+          },
+          {
+            "id": "pg2852",
+            "note": "A family legend tells of a monstrous dog that haunts the Baskervilles. Holmes sends Watson to investigate on the moors. Separate the things the doctor sees for himself from the stories he hears."
+          },
+          {
+            "id": "ia-sherlock.-jr.-1924.1080p",
+            "note": "A movie projectionist dreams of becoming a detective. In the pool hall scene, Buster Keaton lets the audience in on a danger the hero can’t see. Watch how long he can stretch the joke."
+          }
+        ]
+      },
+      {
+        "title": "Sit down with Poirot",
+        "intro": "Agatha Christie’s detective Hercule Poirot likes to sit still and think. Take him on at his own game. Choose one of these cases and write down a solution before he explains his, including the clue that convinced you.",
+        "items": [
+          {
+            "id": "pg863",
+            "note": "A wealthy woman dies at her country house. As Poirot questions the household, sketch the rooms and mark who could have heard what through the doors."
+          },
+          {
+            "id": "pg58866",
+            "note": "A man is found dead on a golf course in France. Poirot’s rival, a French detective named Giraud, searches the ground for tiny clues. Notice where Poirot looks instead."
+          },
+          {
+            "id": "pg69087",
+            "note": "A village doctor describes the evening a wealthy neighbor was murdered. Build a timetable from his account, marking which times he can vouch for and which ones come from other people."
+          }
+        ]
+      },
+      {
+        "title": "Question the record",
+        "intro": "Now take away the detective who sorts things out for you. In two earlier mysteries, Wilkie Collins lets one witness after another tell part of the story. You decide whose memory and judgment to trust.",
+        "prompt": "Choose one suspect you had your eye on. How much of the case against them came from a clue you saw, and how much from someone else’s opinion?",
+        "items": [
+          {
+            "id": "pg155",
+            "note": "A valuable diamond has disappeared. The first witness to give a long account, a family servant named Gabriel Betteredge, consults his favorite adventure novel for advice. What does that habit tell you about him?"
+          },
+          {
+            "id": "pg583",
+            "note": "A drawing teacher meets a woman dressed in white on a lonely road. Later witnesses supply pieces of her story. Notice which questions are still open when each person hands the account to the next."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "moon",
+    "title": "The Moon before we got there",
+    "mode": "Discover",
+    "subject": "Imagination",
+    "style": "timeline",
+    "time": "evening",
+    "hero": "nga-42927",
+    "description": "Could you shoot a spaceship out of a cannon? Follow a century of imaginary Moon trips all the way to Apollo 11.",
+    "intro": "Millions of people watched Neil Armstrong step onto the Moon in 1969. Movie audiences had already seen a lunar landing in 1902. How close did the storytellers come? Start with the problem of getting off the ground.",
+    "query": "Moon",
+    "next": [
+      "space-race",
+      "cinema",
+      "cold-war"
+    ],
+    "pick": "ia-a-trip-to-the-moon-1902-tmdbid-775",
+    "chapters": [
+      {
+        "title": "Book a seat in a cannonball",
+        "intro": "The American Civil War has just ended, and the cannon designers in Jules Verne’s fictional Baltimore Gun Club are bored. Then the club’s president sets them a challenge. Can they build a cannon powerful enough to hit the Moon?",
+        "date": "1865–1870",
+        "prompt": "If you were offered the fourth seat, what would you want to know about the landing?",
+        "items": [
+          {
+            "id": "lvfrom-the-earth-to-the-moon-by-jules-verne",
+            "note": "In this recording of Verne’s 1865 novel, listen for the argument over where to build the cannon. Florida beats Texas to the job a century before Apollo 11 lifts off from the same state."
+          },
+          {
+            "id": "pg83",
+            "note": "A French adventurer volunteers to ride inside the cannonball. Two more men join him. This edition pairs the story of the launch with its sequel, which follows the passengers around the Moon."
+          }
+        ]
+      },
+      {
+        "title": "Invent the neighbors",
+        "intro": "Verne’s travelers fly around the Moon. A generation later, the novelist H. G. Wells and the filmmaker Georges Méliès send their crews right down to the surface. Both imagine that somebody already lives there.",
+        "date": "1901–1902",
+        "prompt": "Imagine the inhabitants telling the story of that landing. What would they call the visitors?",
+        "items": [
+          {
+            "id": "pg1013",
+            "note": "A scientist named Cavor invents a substance that blocks gravity. His business partner, Bedford, sees a fortune in it. Which of the two would you trust to greet the Moon’s inhabitants?"
+          },
+          {
+            "id": "ia-a-trip-to-the-moon-1902-tmdbid-775",
+            "note": "In this 1902 comedy, a group of astronomers travels by cannon. The director, Georges Méliès, shows their landing twice. First the capsule hits the Moon in the eye. Then we see it land from the surface."
+          }
+        ]
+      },
+      {
+        "title": "Count down to impact",
+        "intro": "The cannon gives way to a rocket in a 1929 silent film. Thirty years later, a real spacecraft reaches the Moon. There’s nobody aboard to worry about the landing, which is just as well.",
+        "date": "1929–1959",
+        "items": [
+          {
+            "id": "ia-woman-in-the-moon-1929-by-fritz-lang",
+            "note": "Director Fritz Lang builds suspense before liftoff with a countdown. Watch how he cuts between the dwindling numbers and the people waiting for the rocket to move."
+          },
+          {
+            "id": "ia-1959-09-14_Reds_Lunik_Hits_The_Moon",
+            "note": "The Soviet Union’s Luna 2 probe crashed into the Moon in 1959, right on target. This American news report calls it “Lunik.” How does the narrator greet a rival’s success?"
+          }
+        ]
+      },
+      {
+        "title": "Turn the camera around",
+        "intro": "In July 1969, NASA’s Apollo 11 mission put people on the Moon for the first time. Start in the crowd watching the rocket leave Florida. Then jump ahead four days to the astronauts’ first steps.",
+        "date": "July 1969",
+        "prompt": "Imagine showing this footage to the director of the 1902 comedy. Which small detail of the astronauts’ movements would you suggest he add to his film?",
+        "items": [
+          {
+            "id": "moma-55862",
+            "note": "Photographer Garry Winogrand turned away from the rocket to show the people watching it rise. Pick one spectator. What can you tell about the launch just from their face or posture?"
+          },
+          {
+            "id": "commons-91010657",
+            "note": "Neil Armstrong and Buzz Aldrin have to learn how to walk in bulky suits in the Moon’s weak gravity. Watch what happens when one of them tries to change direction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tomorrow",
+    "title": "Yesterday’s tomorrow",
+    "mode": "Discover",
+    "subject": "Imagination",
+    "style": "data",
+    "time": "evening",
+    "hero": "nga-52202",
+    "description": "In 1888 a novelist imagined waking up in the year 2000. How well did earlier generations predict the way we’d work and live?",
+    "intro": "Ask someone to describe a better future and you’ll learn what bothers them today. Start with two writers who wanted to change the working day. Then compare films about ideal neighborhoods and the wonders of plastic with records of how life actually changed.",
+    "query": "Utopia",
+    "next": [
+      "industrialization",
+      "moon",
+      "economy"
+    ],
+    "pick": "ia-TheCity_201505",
+    "chapters": [
+      {
+        "title": "Who needs a job?",
+        "intro": "In the late 1800s, factory workers often faced long hours of exhausting labor. Two writers imagined visitors to a future where work was fairer. They had very different ideas about who would do the unpleasant jobs.",
+        "prompt": "Which job would you gladly do for free? Who would take the one you’d give up first?",
+        "items": [
+          {
+            "id": "pg25439",
+            "note": "Julian West falls asleep in Boston in 1887 and wakes up in 2000. Everyone now works for the nation. Look for the way a shorter working day helps attract people to difficult jobs."
+          },
+          {
+            "id": "pg3261",
+            "note": "A visitor to a future England takes a boat trip on the Thames and tries to pay the boatman. His offer puzzles a man who enjoys the work and lives in a world without money."
+          }
+        ]
+      },
+      {
+        "title": "Where will we live?",
+        "intro": "A shorter workday sounds less appealing if you spend the extra hour stuck in traffic. In 1939 a film at the New York World’s Fair offered a solution. Put homes, jobs and green space within easy reach of each other.",
+        "items": [
+          {
+            "id": "ia-TheCity_201505",
+            "note": "Watch a busy city give way to a carefully planned town. Even the pace of the cutting between shots changes. See how the filmmakers make one place feel exhausting and the other inviting."
+          },
+          {
+            "id": "owid-2822",
+            "note": "Find 1940 in the US census table. Did more people live in urban or rural areas? Go back one census at a time to find when cities first gained the lead."
+          }
+        ]
+      },
+      {
+        "title": "What will we buy?",
+        "intro": "Now step inside the home of the future. In 1952 a film promised that plastics would transform everyday life. How much plastic would it take to fill all those homes? We have seven decades of production figures to explore.",
+        "prompt": "Which of these visions came closest to your everyday life? What would you need to know to decide whether it made life better?",
+        "items": [
+          {
+            "id": "ia-flight-to-the-future-1952",
+            "note": "A trip into the future gives the filmmakers a chance to show off new uses for plastic. Choose an object that seems to delight them. Would you give it a second glance today?"
+          },
+          {
+            "id": "owid-2827",
+            "note": "Look at how much plastic the world produced in 1950 and 2019. If your birth year appears in the table, compare that year with the latest one. Which plastic objects have entered your life since then?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "lost",
+    "title": "The art of getting lost",
+    "mode": "Discover",
+    "subject": "Imagination",
+    "style": "tour",
+    "time": "weekend",
+    "hero": "nga-61253",
+    "description": "A confident guide gets lost in a hedge maze. A robot finds its way across Mars. What makes a set of directions worth trusting?",
+    "intro": "You can have a map and still be going in circles. Start with two trips where the travelers think they know exactly where they are. Then see how an artist, a movie crew and a team of engineers show us places we’ve never visited.",
+    "query": "Exploration",
+    "next": [
+      "adventures-at-sea",
+      "science-fiction-pioneers",
+      "cinema"
+    ],
+    "pick": "pg308",
+    "chapters": [
+      {
+        "title": "Choose your guide carefully",
+        "intro": "One traveler has studied a map of a maze. Another has timed a trip around the globe down to the minute. Both are so confident in their plans that it takes something quite small to trip them up.",
+        "prompt": "Which would you trust more if you were lost, a carefully worked out plan or a landmark you were sure you’d seen before?",
+        "items": [
+          {
+            "id": "pg308",
+            "note": "Find the story of Hampton Court Maze. Harris volunteers to lead a growing crowd to the exit. A piece of bun on the ground turns out to be a better guide than he is."
+          },
+          {
+            "id": "pg103",
+            "note": "Phileas Fogg bets that he can travel around the world in eighty days. Trace his journey east from London. If you kept adjusting your watch to local time along the way, how would you keep track of the date?"
+          }
+        ]
+      },
+      {
+        "title": "Fill in the blank spaces",
+        "intro": "A picture of a place can feel even more persuasive than a map. Here’s a chance to test that feeling with a forest painted in Paris and a land of living dinosaurs that made its way from a novel to the screen.",
+        "items": [
+          {
+            "id": "nga-61253",
+            "note": "Henri Rousseau never visited a tropical forest. He studied plants in Paris and built this one leaf by leaf. Start by finding the monkeys. Which shapes made them hardest to spot?"
+          },
+          {
+            "id": "pg139",
+            "note": "Professor Challenger claims to have found a South American plateau where prehistoric animals still live. When he shows a skeptical journalist his photographs, look for the weaknesses in his evidence."
+          },
+          {
+            "id": "ia-the.-lost.-world.-1925.1080p.-blu-ray.x-264-sadpanda",
+            "note": "In this silent film, model dinosaurs appear to move because the filmmakers shifted them a little between photographs. Watch one take a step. What gives it a convincing sense of weight?"
+          }
+        ]
+      },
+      {
+        "title": "Leave directions for the next traveler",
+        "intro": "A traveler needs more from a picture than a convincing view. Where does the road go? Can you get around that rock? Follow the people who turn observations into directions on Earth and on Mars.",
+        "prompt": "Give Harris in the maze one tip from the people who guide the Mars rover. What should he check before he asks the crowd to follow him again?",
+        "items": [
+          {
+            "id": "ia-CaughtMa1940",
+            "note": "This 1940 film follows the crews who gathered details for road maps. Look for something they record that could change before a driver ever unfolds the map."
+          },
+          {
+            "id": "nasa-7b9eef48e958fe46",
+            "note": "A radio message from Earth takes minutes to reach Mars. NASA’s Perseverance rover uses its own cameras to spot obstacles and choose a safe path between instructions from its drivers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dinner",
+    "title": "The world’s worst dinner guests",
+    "mode": "Discover",
+    "subject": "Imagination",
+    "style": "comparison",
+    "time": "short",
+    "hero": "met-436622",
+    "description": "The sandwiches are gone, the tea party is full of empty chairs, and a king sees a ghost at dinner. Who gets invited back?",
+    "intro": "A host has three simple jobs. Make room for everyone, keep the conversation going and deal with surprises. Start with the crowd in a Dutch painting and the tea party in Wonderland. You’ll know in five minutes which table you’d rather join.",
+    "query": "Etiquette",
+    "next": [
+      "jane-austen",
+      "essential-novels",
+      "gothic-fiction"
+    ],
+    "pick": "pg11",
+    "chapters": [
+      {
+        "title": "Make room for one more",
+        "intro": "Before anyone offers you a seat, you can usually tell whether you’re welcome. Try squeezing into a noisy celebration, then join a little girl named Alice as she takes a seat without waiting for an invitation.",
+        "prompt": "Which table looks easier to join? What would you say to get a seat at the other one?",
+        "items": [
+          {
+            "id": "met-436622",
+            "note": "Shrovetide was a time for feasting before the Christian season of Lent. Painter Frans Hals puts you right up against the laden table. Look for a face that seems to acknowledge your arrival."
+          },
+          {
+            "id": "pg11",
+            "note": "In Chapter VII, Alice finds three guests crowded at one end of a large table. They shout that there’s no room. Watch what happens to the seating plan when someone wants a clean cup."
+          }
+        ]
+      },
+      {
+        "title": "Keep the guests talking",
+        "intro": "Once you’ve found a chair, the next hazard is conversation. A young host has to explain what happened to his aunt’s sandwiches. A dinner guest discovers that even a compliment can give offense.",
+        "items": [
+          {
+            "id": "pg844",
+            "note": "In Act I of Oscar Wilde’s comedy, Algernon insists the cucumber sandwiches are reserved for his aunt. Keep an eye on who eats them and who has to explain their disappearance."
+          },
+          {
+            "id": "pg1342",
+            "note": "Mr. Collins asks which of the Bennet daughters cooked his excellent dinner. Their mother is horrified that he thinks they can’t afford a cook. See whether his apology makes things any better."
+          }
+        ]
+      },
+      {
+        "title": "Save an empty chair",
+        "intro": "Two dinner parties turn on the presence of someone the other guests can’t see. A king is terrified by a familiar face at the table. A miser gets to hear what his relatives say about him when he stays home.",
+        "prompt": "You have one place left at your dinner. Whom would you invite, and who should sit at the other end of the table?",
+        "items": [
+          {
+            "id": "pg1129",
+            "note": "At the banquet in Act III, Scene 4, King Macbeth sees the ghost of a man he had killed. His wife sees an empty seat. Imagine trying to explain his outburst to their guests."
+          },
+          {
+            "id": "pg46",
+            "note": "Scrooge refuses his nephew Fred’s invitation to Christmas dinner. Then a visiting spirit takes him to the party unseen. Listen for the moment when Fred’s teasing turns into an act of kindness."
+          },
+          {
+            "id": "pg14314",
+            "note": "In her guide to formal dinners, American etiquette writer Emily Post explains how to seat guests and keep the evening moving. Try applying her advice to the Hatter’s tea table."
+          }
+        ]
+      }
+    ]
+  }
+]

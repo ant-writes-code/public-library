@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "history", "name": "History & Civilizations", "image": "met-11417",
+    "intro": "Follow empires, revolutions and everyday lives through eyewitness accounts, newsreels and the numbers behind them.",
+    "tags": ["History", "Historical Fiction"], "kinds": ["History", "US president"],
+    "topics": ["Ancient Rome", "French Revolution", "American Civil War", "World War I", "Great Depression", "World War II", "Cold War", "Vietnam War", "1990s", "The Adams presidencies", "The Bush presidencies", "The Roosevelt presidencies"],
+    "guides": ["cold-war", "great-depression", "wwii", "civil-war", "wwi"],
+    "picks": ["pg18910","pg23","pg147","pg5767","pg73","pg15776","loc-2007640253","ia-1962-10-25_The_Cuban_Crisis","course-yale-hist-116","commons-91010657","maddison-recovery","owid-5534","nhgis-dust-bowl-population","met-11417","nga-30115","moma-50989","moma-55862"],
+    "lead": "video", "tools": ["time","places","people"]
+  },
+  {
+    "slug": "literature", "name": "Literature & Fiction", "image": "nga-46303",
+    "intro": "Meet the writers behind novels, verse and stories. Compare translations and narrators, then see how a story changes on screen.",
+    "tags": ["Fiction","Classics","Science Fiction","Mystery","Fantasy","Romance","Horror","Adventure","Poetry","Drama","Short Stories","Humor","Historical Fiction","Essays","Children's Literature","Language"],
+    "topics": ["Science fiction","Jane Austen","Charles Dickens","Romantic poetry","Harlem Renaissance","William Blake","Zora Neale Hurston","Langston Hughes","Claude McKay"],
+    "guides": ["essential-novels","science-fiction-pioneers","mystery","fears","endings"],
+    "picks": ["pg1342","pg15","pg1661","pg84","pg2600","pg11","ia-frankenstein-1910-1080p-hd-2017-restoration","ia-moby-dick_1930","ia-sherlock.-jr.-1924.1080p","ia-AChristmasCarol1910","nga-46303","met-438814","nga-46437","met-437394"],
+    "lead": "books", "tools": ["people","formats"]
+  },
+  {
+    "slug": "art", "name": "Art & Design", "image": "nga-61379",
+    "intro": "Look closely at a painting, follow a movement across borders or explore the holdings of six museums.",
+    "tags": ["Art"], "kinds": ["Art","Artist"],
+    "topics": ["Renaissance","Impressionism","Japanese prints","Cubism","Surrealism","Modern architecture","Japanese art"],
+    "guides": ["impressionism","looking","japanese-prints","renaissance","baroque","romanticism","post-impressionism"],
+    "picks": ["nga-61379","met-435844","aic-27992","nga-46569","pg69533","pg30325","pg14056","pg15400","course-yale-hsar-252","course-mit-21l-011","loc-mp76000090","course-mit-4-241j"],
+    "lead": "art", "tools": ["movements","people","sources"]
+  },
+  {
+    "slug": "science", "name": "Science & Nature", "image": "met-10481",
+    "intro": "Travel from the Galápagos to Mars with naturalists’ field notes, space missions and long records of a changing planet.",
+    "tags": ["Science","Nature"], "topics": ["Astronomy","Charles Darwin","Albert Einstein","Climate change","Apollo 11","Space Race","Carbon emissions","Pandemic","World population"],
+    "guides": ["evolution","space-race","moon"],
+    "picks": ["pg1228","pg944","pg205","pg42606","pg20417","pg61113","nasa-42721c8fe34ebfc5","course-yale-eeb-122","commons-91010657","nasa-143190be2a217947","owid-1902","noaa-pcp-ok-ks-tx","owid-4192","met-436106","nga-166436","met-10481","nga-61253"],
+    "lead": "video", "tools": ["people","places","indicators"]
+  },
+  {
+    "slug": "technology", "name": "Mathematics & Technology", "image": "nga-43624",
+    "intro": "Explore the language of mathematics and see how factories, computers and spacecraft put ideas to work.",
+    "tags": ["Mathematics","Technology"], "topics": ["Calculus","Algorithms","Artificial intelligence","Machine learning","Industrial Revolution","Space Race","Apollo 11"],
+    "guides": ["industrialization","tomorrow","space-race"],
+    "picks": ["pg97","pg5000","pg52069","pg12082","course-mit-6-034","nasa-42721c8fe34ebfc5","course-mit-6-0002","commons-91010657","owid-3177","owid-2827","nber-a01172a","nga-43624","moma-55862"],
+    "lead": "video", "tools": ["indicators","people"]
+  },
+  {
+    "slug": "philosophy", "name": "Philosophy & Religion", "image": "met-437394",
+    "intro": "Compare ideas about duty, belief and the good life in ancient dialogues, sacred texts, paintings and modern lectures.",
+    "tags": ["Philosophy","Religion","Mythology"], "topics": ["Stoicism","Ethics","Plato","Ancient Rome","Islamic art","Byzantine art"],
+    "guides": ["good-life","stoicism","skepticism","ethics"],
+    "picks": ["pg2680","pg3330","pg205","pg1642","pg34901","pg45109","course-yale-phil-176","course-yale-plsc-114","course-yale-phil-181","met-436105","met-437394","nga-1236","nga-71349"],
+    "lead": "books", "tools": ["people","time"]
+  },
+  {
+    "slug": "economics", "name": "Economics & Business", "image": "met-459052",
+    "intro": "Compare prices, wages and growth over time. Pair an indicator with a classic argument about how markets work.",
+    "tags": ["Economics","Business"], "topics": ["Inflation","Unemployment","GDP","Poverty","Great Depression","Great Recession","Wall Street crash","Military spending","Industrial Revolution"],
+    "guides": ["economy","great-depression","industrialization"],
+    "picks": ["fred-cpiaucns","nber-m11025a","maddison-recovery","pg3300","pg15776","pg61","pg8581","course-yale-econ-252","course-mit-14-01","ia-WhatIsMo1947","loc-97516784","met-459052","nga-1236","moma-50989","aic-14572"],
+    "lead": "dataset", "tools": ["indicators","places","sources"]
+  },
+  {
+    "slug": "society", "name": "Politics & Society", "image": "nga-30115",
+    "intro": "Read laws and speeches, study public movements and see who gained a voice in government.",
+    "tags": ["Politics","Law","Sociology"], "kinds": ["US president"],
+    "topics": ["Civil Rights Movement","Women’s suffrage","US Constitution","Slavery","Abolition","Nelson Mandela","Military spending","Poverty","World population","Magna Carta","Declaration of Independence","The Adams presidencies","The Bush presidencies","The Roosevelt presidencies"],
+    "guides": ["political-thought","persuasion","revolution"],
+    "picks": ["pg408","pg34901","pg3420","pg1232","pg3207","pg5","course-yale-plsc-114","ia-1967-04-18_Peace_March","loc-2001642615","ia-gov.fdr.257","owid-669","owid-126","nhgis-college","nga-30115","met-436105","met-11417","nga-46114"],
+    "lead": "books", "tools": ["people","time","places"]
+  },
+  {
+    "slug": "people", "name": "People & Biography", "image": "nga-50724",
+    "intro": "Find memoirs, objects and works by the people who made them. Step into a studio, a laboratory or the White House.",
+    "tags": ["Biography"], "kinds": ["US president","Artist","Person"],
+    "topics": ["Leonardo da Vinci","Claude Monet","Mahatma Gandhi","Nelson Mandela","Napoleon Bonaparte","Winston Churchill","Martin Luther King Jr"],
+    "guides": ["jane-austen","russian-classics","philosophy"],
+    "picks": ["pg23","pg2680","pg3296","pg944","pg5767","pg4367","loc-00694187","ia-gov.fdr.257","ia-1965-05-13_Johnson_On_Vietnam","nga-46114","nga-50724","aic-80607","met-436106"],
+    "lead": "books", "tools": ["people","time"]
+  },
+  {
+    "slug": "geography", "name": "Geography & Travel", "image": "met-10497",
+    "intro": "Browse by place, tracing routes through travelers’ accounts, city films, regional statistics and art.",
+    "tags": ["Travel"], "kinds": ["Place"],
+    "topics": ["Africa","Asia","Europe","Latin America","East Asia","Georgia (US state)","World population"],
+    "guides": ["lost","adventures-at-sea","japanese-prints"],
+    "picks": ["pg10636","pg944","pg103","pg245","pg6818","pg308","loc-00694408","loc-mp76000090","loc-00694205","loc-00694275","maddison-ind","owid-2822","noaa-pcp-ok-ks-tx","met-10497","nga-254","aic-20684","nga-71503"],
+    "lead": "art", "tools": ["places","time"]
+  },
+  {
+    "slug": "performing", "name": "Film, Music & Performing Arts", "image": "met-438817",
+    "intro": "Trace a story from stage to screen, explore silent cinema and read about musicians in their own words.",
+    "tags": ["Drama","Music"], "videoKinds": ["Film"],
+    "topics": ["Jazz Age","Harlem Renaissance","Edgar Degas","Silent cinema"],
+    "guides": ["cinema","year-1936","gothic-fiction"],
+    "picks": ["ia-a-trip-to-the-moon-1902-tmdbid-775","ia-my-man-godfrey-4-k","ia-the-general-1926-remux-1080p-dts-hd-ma-51-x264","course-mit-21l-011","pg1122","pg844","pg2542","pg5197","pg175","met-438817","met-435844","nga-46434","met-437654"],
+    "lead": "video", "tools": ["formats","people","sources"]
+  },
+  {
+    "slug": "life", "name": "Health & Everyday Life", "image": "met-435809",
+    "intro": "Explore the histories of food, farming, medicine, education and psychology. Historical health texts reflect the knowledge of their time.",
+    "tags": ["Medicine","Psychology","Cooking","Agriculture","Education","Self-Help"],
+    "topics": ["Gardening","Nursing","Pandemic","Black Death","COVID-19","1918 influenza pandemic","Dust Bowl","Poverty"],
+    "guides": ["thinking","good-life","dinner","year-1936"],
+    "picks": ["pg28500","pg37423","pg57628","pg10136","pg40058","pg59331","course-yale-psyc-110","loc-2017604960","ia-buying_food","ia-bacteria_friend_and_foe","owid-933","nhgis-college","owid-240","met-435809","aic-111442","nga-61368","nga-46660"],
+    "lead": "books", "tools": ["indicators","people"]
+  }
+]

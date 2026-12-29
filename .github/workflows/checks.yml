@@ -1,0 +1,35 @@
+name: Library checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/scan_history.py
+      - run: npm ci
+      - run: npm test
+      - run: python3 -m pip install playwright && python3 -m playwright install --with-deps chromium
+      - run: npm run test:browser -- --file
+      - name: Check the public package
+        run: npm run release && npm run site && python3 tools/check_site.py
