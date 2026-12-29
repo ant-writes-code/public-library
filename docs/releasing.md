@@ -11,6 +11,14 @@
 
 The top-level snapshot is a standalone copy. It can stay fixed while development continues in `app/`. GitHub Releases provide versioned downloads and checksums. Only update the shared snapshot deliberately.
 
+## Review dependency updates
+
+Keep Dependabot alerts and security updates enabled in **Settings → Advanced Security**. Review security alerts and proposed fixes as they arrive. The [monthly schedule](../.github/dependabot.yml) applies to routine version updates only.
+
+Each month, review the grouped GitHub Actions updates and the grouped npm minor and patch updates. Review major npm upgrades individually. Check the release notes for breaking changes, especially for actions used only by the manual release and Pages workflows.
+
+Keep auto-merge off. If a pull request is behind, update its branch and wait for **Library checks** to pass on the latest changes. Squash-merge reviewed updates manually and confirm that checks on `main` pass. These changes leave downloaded copies of Library untouched.
+
 ## Before making a repository public
 
 Check earlier commits as well as the latest snapshot. Older versions can still contain withdrawn provider exports, including the previous bulk FRED listings. A new commit that removes a file leaves the earlier copies accessible. Where history includes material that should remain private, publish a clean source export in a fresh repository and keep the original history private.
