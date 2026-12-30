@@ -20,25 +20,47 @@ def check_site(site, shots=None):
 
 def run(site, shots, host):
     bad = []
+    catalog_requests = []
 
     def request(route):
         if route.request.url.startswith(host):
+            if route.request.url == host + "Library.html":
+                catalog_requests.append(route.request.url)
             return route.continue_()
         bad.append(route.request.url)
         route.abort()
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
-        page = browser.new_page(accept_downloads=True, service_workers="block", viewport={"width":1440,"height":948})
+        page = browser.new_page(accept_downloads=True, service_workers="block", has_touch=True,
+                                viewport={"width":1440,"height":948})
         page.route("**/*", request)
         page.on("pageerror", lambda error: bad.append(str(error)[:120]))
         page.goto(host + "index.html")
         page.evaluate("document.fonts.ready")
-        for width in (1440, 960, 810, 540, 390, 320):
+        launch = page.locator(".hero").get_by_role("link", name="Open Library", exact=True)
+        expect(launch).to_have_attribute("href", "Library.html")
+        assert launch.get_attribute("download") is None
+        expect(page.locator(".hero")).not_to_contain_text("Safari")
+        toggle = page.locator(".download-toggle")
+        downloads = page.locator("#downloads")
+        for width in (1440, 960, 810, 800, 540, 390, 320):
             page.set_viewport_size({"width":width,"height":948})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
+            expect(launch).to_be_in_viewport()
+            expect(toggle).to_be_visible(visible=width <= 800)
+            expect(downloads).to_be_visible(visible=width > 800)
             if shots and width in (1440, 390):
                 page.screenshot(path=shots / f"site-{width}.jpg", full_page=True, quality=90)
+        assert not catalog_requests, "The landing page should not preload the catalog"
+        toggle.tap()
+        expect(toggle).to_have_attribute("aria-expanded", "true")
+        expect(downloads).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        toggle.press("Enter")
+        expect(downloads).to_be_hidden()
+        page.set_viewport_size({"width":1280,"height":850})
+        expect(downloads).to_be_visible()
         topics = page.locator("#tour").get_by_role("heading", level=3)
         expect(topics).to_have_count(2)
         for choice, image, other in (("Collections", "moon", "home"), ("Home", "home", "moon")):
@@ -49,6 +71,9 @@ def run(site, shots, host):
             expect(page.locator(f"#{other}")).to_be_hidden()
             expect(topics).to_have_count(2)
         expect(page.locator("#faq details[open] summary")).to_have_text("What sources are included?")
+        browser_help = page.locator("#faq details").filter(has_text="Do I need to download")
+        expect(browser_help).to_contain_text("phone, tablet or computer")
+        expect(browser_help.locator('a[href="Library.html"]')).to_have_count(1)
         for item in page.locator("#faq details").all():
             question = item.locator("summary")
             answer = item.locator("p").first
@@ -69,9 +94,19 @@ def run(site, shots, host):
             item = event.value
             assert item.suggested_filename == name
             assert item.path().read_bytes() == (site / name).read_bytes()
+        page.set_viewport_size({"width":390,"height":844})
+        expect(downloads).to_be_hidden()
+        launch.tap()
+        expect(page).to_have_url(host + "Library.html", timeout=30_000)
+        expect(page.locator(".card-main").first).to_be_visible(timeout=30_000)
+        page.get_by_role("textbox", name="Search library").fill("Pride and Prejudice")
+        expect(page.locator(".browse .card-main h3").first).to_have_text("Pride and Prejudice", timeout=30_000)
+        page.set_viewport_size({"width":1280,"height":850})
+        expect(page.locator(".browse .card-main h3").first).to_have_text("Pride and Prejudice")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         browser.close()
     assert not bad, bad
-    print("Local tour, narrow layouts, FAQ and three downloads passed.")
+    print("Local tour, narrow layouts, FAQ, three downloads and phone browser search passed.")
 
 
 if __name__ == "__main__":

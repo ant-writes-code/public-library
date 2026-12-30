@@ -39,21 +39,58 @@ window.portableLibrary = (() => {
 
   function initialize() {
     return new Promise((resolve,reject) => {
-      const source = new Blob([take('library-worker')],{type:'text/javascript'})
-      const src = URL.createObjectURL(source)
-      worker = new Worker(src)
+      const total = cache['/api/info'].total
+      const panel = document.getElementById('catalog-progress')
+      const label = panel.querySelector('[role="status"]')
+      const count = panel.querySelector('[aria-hidden]')
+      const bar = panel.querySelector('progress')
+      bar.max = total
+      panel.hidden = false
+      let src, timer
+      function watch() {
+        clearTimeout(timer)
+        timer = setTimeout(() => stop(Error('Catalog startup timed out')), 30000)
+      }
+      function finish() {
+        clearTimeout(timer)
+        if (src) URL.revokeObjectURL(src)
+        src = undefined
+        panel.hidden = true
+      }
       function stop(error) {
-        URL.revokeObjectURL(src)
+        finish()
+        document.getElementById('catalog-error').hidden = false
         failed = error
         reject(error)
         for (const entry of pending.values()) entry.reject(error)
         pending.clear()
-        worker.terminate()
+        worker?.terminate()
+      }
+      try {
+        const source = new Blob([take('library-worker')],{type:'text/javascript'})
+        src = URL.createObjectURL(source)
+        worker = new Worker(src)
+      } catch (error) {
+        stop(error)
+        return
       }
       worker.onerror = event => stop(Error(event.message))
+      worker.onmessageerror = () => stop(Error('Could not read the catalog response'))
       worker.onmessage = ({data}) => {
-        if (data.ready) {
-          URL.revokeObjectURL(src)
+        if (data.progress !== undefined) {
+          watch()
+          if (data.progress < total) {
+            if (!bar.hasAttribute('value')) label.textContent = 'Unpacking works'
+            bar.value = data.progress
+            count.textContent = Math.floor(100 * data.progress / total) + '%'
+          } else {
+            label.textContent = 'Preparing search…'
+            count.textContent = ''
+            bar.removeAttribute('value')
+            bar.setAttribute('aria-label', 'Preparing search')
+          }
+        } else if (data.ready) {
+          finish()
           resolve()
         } else if (!data.id) {
           stop(Error(data.error))
@@ -65,7 +102,12 @@ window.portableLibrary = (() => {
           else request.resolve(data.result)
         }
       }
-      worker.postMessage({payload: take('library-books'), total:cache['/api/info'].total, discovery:rules.discovery})
+      try {
+        watch()
+        worker.postMessage({payload: take('library-books'), total, discovery:rules.discovery})
+      } catch (error) {
+        stop(error)
+      }
     })
   }
 

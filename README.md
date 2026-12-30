@@ -6,12 +6,14 @@ This is my attempt at bringing together dispersed, free knowledge sources into o
 
 ## How to access it
 
-**[Open Library.html on GitHub](https://github.com/ant-writes-code/public-library/blob/main/Library.html)** and click the **↓ Download raw file** button in the upper right. That’s the only file you need (about 17 MB). You can download it even if GitHub says it’s too large to preview.
+**In your browser**, visit the [Library website](https://ant-writes-code.github.io/public-library/) and choose **Open Library**. The catalog fits your phone, tablet or computer. You need an internet connection to open it, but there’s no file to save or app to install.
+
+**For offline use on a computer**, [open Library.html on GitHub](https://github.com/ant-writes-code/public-library/blob/main/Library.html) and click the **↓ Download raw file** button in the upper right. That’s the only file you need (about 17 MB). You can download it even if GitHub says it’s too large to preview.
 
 ## Get started
 
-1. Double-click **Library.html** in your Downloads folder to open it in your browser. There’s nothing to install.
-2. Search for a topic or open **Collections** to browse. The entire catalog works offline.
+1. Choose **Open Library** on the website or double-click your downloaded **Library.html** file.
+2. Search for a topic or open **Collections** to browse.
 3. When you’re online, follow a work’s link to read, listen, watch or download it from the original website.
 
 ![Library’s home screen with a search box, format choices and illustrated book covers](docs/library.jpg)

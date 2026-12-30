@@ -9,7 +9,7 @@ a:hover { text-decoration-thickness: 2px; }
 .skip { position: absolute; top: -10rem; background: white; padding: 12px; }
 .skip:focus { top: 10px; left: 10px; }
 .page { width: min(1160px,88%); margin: auto; }
-header, nav, footer, .brand, .actions, .primary, .choices { display: flex; align-items: center; }
+header, nav, footer, .brand, .browser, .actions, .primary, .file, .choices { display: flex; align-items: center; }
 header { min-height: 84px; justify-content: space-between; }
 nav { gap: clamp(18px,3vw,44px); font-size: 16px; }
 nav a, .brand, .primary { text-decoration: none; }
@@ -22,11 +22,14 @@ h1,h2,h3 { color: #173f35; font: 520 46px/1.08 Source, Georgia, serif; letter-sp
 h1 { font-size: clamp(50px,5.3vw,80px); line-height: 1.02; }
 .eyebrow { color: #526757; font-size: 13px; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 18px; }
 .lede { max-width: min(43vw,515px); margin: 23px 0 30px; font-size: clamp(17px,1.32vw,20px); }
-.actions { gap: 15px 24px; flex-wrap: wrap; font-size: 16px; }
-.primary { background: #194d41; color: white; gap: 10px; padding: 15px 22px; border-radius: 9px; }
-.primary:hover { background: #10382e; }
-.version { font-size: 14px; color: #4f5d55; margin: 16px 0 0; }
-.demo { margin-top: 18px; font-size: 15px; max-width: 410px; }
+.actions, .browser { gap: 12px 22px; flex-wrap: wrap; font-size: 16px; }
+.browser { margin-bottom: 24px; }
+.browser p, .version { font-size: 14px; color: #4f5d55; }
+.file { gap: 7px; }
+.primary, #downloads:first-of-type .file { background: #194d41; color: white; gap: 10px; padding: 15px 22px; border-radius: 9px; text-decoration: none; }
+.primary:hover, #downloads:first-of-type .file:hover { background: #10382e; }
+.version { margin-bottom: 7px; }
+.download-toggle { display: none; }
 .tour, .faq { display: grid; grid-template-columns: 36fr 56fr; gap: 8%; padding-block: clamp(58px,7vw,110px); }
 .tour { align-items: center; }
 .choices { display: inline-flex; border-bottom: 1px solid #d5d8ce; margin-bottom: 18px; gap: 24px; }
@@ -58,6 +61,11 @@ footer span { margin-right: auto; }
   .hero { background: linear-gradient(180deg,#faf2e3 0%,#faf2e3 calc(100% - 46vw),transparent calc(100% - 30vw)),url(landscape.webp) right bottom / auto 46vw no-repeat, #faf2e3; }
   .hero .page { padding: 46px 0 44vw; }
   .lede { max-width: 550px; }
+  .browser { margin-bottom: 6px; }
+  .download-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; color: #194d41; font-size: 15px; }
+  .download-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+  .download-toggle:not([hidden])[aria-expanded="false"] + #downloads { display: none; }
+  .actions a { min-height: 44px; display: flex; align-items: center; }
   footer span { width: 100%; }
 }
 @media (max-width: 540px) {
@@ -67,8 +75,15 @@ footer span { margin-right: auto; }
   header { min-height: 68px; }
   nav { gap: 13px; font-size: 14px; }
   h1 { font-size: 11vw; }
-  .actions { align-items: start; flex-direction: column; }
-  .primary { padding: 13px 19px; }
+  .browser { flex-direction: column; text-align: center; gap: 10px; }
+  .browser br { display: none; }
+  .download-toggle { width: 100%; }
+  .download-toggle + #downloads { text-align: center; }
+  .download-toggle + #downloads .actions { justify-content: center; }
+  .primary { justify-content: center; width: 100%; }
+  .actions { gap: 8px 16px; font-size: 15px; }
+  .actions a { gap: 5px; }
+  .primary, #downloads:first-of-type .file { padding: 13px 19px; }
   .version { font-size: 13px; }
 }
 @media (max-width: 365px) {

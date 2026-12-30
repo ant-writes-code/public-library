@@ -94,16 +94,17 @@ def export(destination):
 <style>{css}</style>
 </head>
 <body>
-<div id="root"><main style="padding:8vh;text-align:center">
-<h1>Library</h1><p>Opening your local catalog…</p>
-<noscript>Enable JavaScript in your browser to use Library.</noscript>
-</main></div>
+{read(SCRIPTS / "start.html").replace("{{logo}}", assets["logo"])}
 <template id="notices"><pre>{html.escape(notices)}</pre></template>
 <script id="library-books" type="application/zstd">{books}</script>
 <script id="library-assets" type="application/json">{metadata}</script>
 <script id="library-worker" type="text/plain">{script(worker)}</script>
 <script>{script(bridge)}</script>
-<script type="module">{script(read(js_path))}</script>
+<script type="module">
+// A broken or blocked bridge must not switch this file to development server mode.
+if (!window.portableLibrary) throw Error('Library could not read this file')
+{script(read(js_path))}
+</script>
 </body>
 </html>"""
     destination.write_text(document, encoding="utf-8")

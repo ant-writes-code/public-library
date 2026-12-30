@@ -33,6 +33,8 @@ The index stores work details, versions, searchable fields, topic scores and [su
 
 The builder uses [Node’s Zstandard codec](../app/tools/zstd.mjs) and bundles the fzstd decoder in the worker. The worker decodes one block at a time, carrying incomplete UTF-8 characters and lines across block boundaries. Readers need no network connection or extra software.
 
+The [opening screen](../app/portable/start.html) provides instructions even when a file preview suppresses scripts and `noscript` content. A browser replaces that screen with the app. The worker reports the number of decoded works, then signals when lookups are ready. The same HTML can be served over HTTPS for mobile browsers. It makes no automatic requests for catalog data.
+
 The [packer](../app/tools/packing.py) stores 13 bits per pair of printable characters in the catalog and the WebP previews. Its alphabet excludes double quotes, backslashes and the less-than sign so the text can safely appear inside inline JSON. The [decoder](../app/portable/unpack.js) restores the original bytes. The bridge builds each image URL on first use and caches it. The home landscape stays in the embedded stylesheet.
 
 If you add a filter, update both engines and the shared [TypeScript types](../app/src/data.ts). Test on each side with the same query.

@@ -13,6 +13,6 @@ The aim is to help someone follow a question across sources while keeping the ca
 - Improve the empty, indirect and off-topic cases in the [search evaluation](../app/benchmark/README.md), with particular attention to [thin subjects](../app/benchmark/categories.md).
 - Expand chart coverage when a producer permits redistribution and we can explain the units, changes and sources.
 - Add reader-proposed guides that make an unexpected connection between a work, a place and a period.
-- Evaluate an optional browser demo after the download experience is reliable. Keep the portable file usable offline.
+- Test the browser version on physical phones and tablets running iOS, iPadOS and Android, including reopening saved lists and moving backups between devices.
 
 [Suggest a correction or a collection](CONTRIBUTING.md) with a concrete example of what you tried to find.

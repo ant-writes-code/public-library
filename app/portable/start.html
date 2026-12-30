@@ -1,0 +1,64 @@
+<!-- File previews can strip scripts while still suppressing noscript content.
+     Show usable instructions until the browser actually starts the app. -->
+<style>
+  #library-start { max-width: 30rem; margin: clamp(40px, 10vh, 100px) auto; padding: 0 22px; line-height: 1.55; }
+  #library-start h1 { display: flex; align-items: center; gap: 10px; font-size: 42px; }
+  #library-start h2 { margin: 28px 0 12px; font-size: 28px; }
+  #library-start p { margin-top: 16px; }
+  #library-start a { display: block; margin: 8px 0 24px; color: var(--green); overflow-wrap: anywhere;
+    font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+  #library-start small { color: var(--muted); }
+  #library-start progress, #catalog-progress progress { display: block; width: 100%; height: 8px; margin-top: 10px; accent-color: var(--green); }
+  #catalog-progress { position: fixed; z-index: 4; bottom: max(18px, env(safe-area-inset-bottom)); left: 50%;
+    transform: translateX(-50%); width: min(90%, 310px); pointer-events: none; background: #fffefa;
+    color: var(--ink); padding: 13px 18px; border-radius: 12px; box-shadow: 0 3px 18px #172d2626;
+    border: 1px solid var(--border); font-size: 14px; text-align: center; }
+  #catalog-error { padding: 16px 5%; line-height: 1.5; text-align: center; background: #fff0d8; }
+  #catalog-error a { font-weight: 650; text-decoration: underline; }
+</style>
+<div id="catalog-error" role="alert" hidden>
+  Library couldn’t prepare the catalog. <a href="">Reload the page</a> or open the file in a desktop browser.
+</div>
+<div id="root">
+  <main id="library-start">
+    <h1><img src="{{logo}}" width="42" height="37" alt="">Library</h1>
+    <div id="preview-help">
+      <h2>Open Library in a browser</h2>
+      <p>Library needs JavaScript to run. Some file previews can only show this message.</p>
+      <p>On a phone, tablet or computer, visit this address in your web browser and choose <strong>Open Library</strong>. You’ll need an internet connection to open it.</p>
+      <a href="https://ant-writes-code.github.io/public-library/">ant-writes-code.github.io/public-library/</a>
+      <p><strong>For offline use on a computer</strong>, open <strong>Library.html</strong> in a browser with JavaScript enabled.</p>
+    </div>
+    <div id="reading-file" role="status" hidden>
+      <p>Reading the catalog file…</p>
+      <progress aria-label="Reading the catalog file"></progress>
+      <p><small>Your browser will unpack the works on this device to prepare search.</small></p>
+    </div>
+  </main>
+</div>
+<script>
+{
+  const start = document.getElementById('library-start')
+  const help = document.getElementById('preview-help')
+  const reading = document.getElementById('reading-file')
+  // Reveal the instructions again if the rest of the document fails to start.
+  if ('noModule' in HTMLScriptElement.prototype && window.Worker) {
+    reading.hidden = false
+    help.hidden = true
+    const recover = () => {
+      if (start.isConnected) {
+        reading.hidden = true
+        help.hidden = false
+      }
+      window.removeEventListener('error', recover)
+    }
+    window.addEventListener('error', recover)
+    setTimeout(recover, 30000)
+  }
+}
+</script>
+<div id="catalog-progress" hidden>
+  <span role="status">Preparing the catalog…</span>
+  <span aria-hidden="true"></span>
+  <progress aria-label="Unpacking works"></progress>
+</div>

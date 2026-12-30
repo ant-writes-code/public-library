@@ -1,11 +1,23 @@
 # Using Library
 
+## In your browser
+
+Visit the [Library website](https://ant-writes-code.github.io/public-library/) and choose **Open Library**. The same catalog adjusts to the width of your screen on a phone, tablet or computer. Bookmark the page to come back.
+
+You need a connection to open the web version. Your browser loads about 17 MB and runs searches on your device. No installation is required. Your browser keeps web saves separate from the downloaded copy. Use **Saved → Backup & restore** to transfer bookmarks, lists and collection progress.
+
+Some file previews, including the Files app on iPhone or iPad, display the opening text without running the interactive catalog. If a download gets stuck there, close the preview, return to the website in a browser such as Safari and choose **Open Library**.
+
+## Offline on a computer
+
 1. Click **Library.html** in the repository’s file list or [open the file on GitHub](https://github.com/ant-writes-code/public-library/blob/main/Library.html).
 2. Click **Download raw file** (the down arrow in the upper right). You can download the file even if GitHub says it’s too large to preview.
 3. Find **Library.html** in your Downloads folder. Move it to a folder you’ll keep, then double-click it to open it in your browser.
 4. Search for a topic or open **Collections** to browse the offline catalog. The first search can take a few seconds.
 
-If you see code in your browser, go back to the GitHub file page and click the down arrow. If the downloaded file opens in a text editor, check that its name ends in `.html` and choose **Open with** to select your browser.
+The file contains a compressed catalog. Each time you open it, your browser unpacks the works and prepares search in memory. You can browse the home shelves while this happens. The percentage shows how many works have been unpacked. The first keyword search can take a few more seconds.
+
+If you see code in your browser, go back to the GitHub file page and click the down arrow. If the downloaded file opens in a text editor, check that its name ends in `.html` and choose **Open with** to select your browser. Make sure JavaScript is enabled.
 
 You can explore the catalog offline. When you find something you want to read, hear or watch, follow its link to the original website. That part requires an internet connection.
 

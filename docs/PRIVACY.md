@@ -18,7 +18,7 @@ To remove local data, clear storage for this file or site in your browser. Remov
 | Enable online art images | Your browser requests available images as you browse. Museum servers see the requested image and your network address. Reload to switch this off. |
 | Open a provider or project link | Your browser visits the destination, which has its own privacy practices and may use cookies. |
 | Use the optional server | Queries and requested IDs go to your local Python process. It disables request logging and binds to the loopback address by default. Keep it local. |
-| Visit a hosted project page or demo | The hosting provider receives the initial web request. A hosted demo has its own browser storage, separate from your downloaded file. |
+| Visit the project website or choose **Open Library** | The hosting provider receives the web requests to load the pages. Search runs on your device. The web version uses browser storage separate from the downloaded file. |
 
 The catalog is a fixed snapshot. Library never contacts a server to check for new listings. To get newer listings, download **Library.html** from a future release.
 

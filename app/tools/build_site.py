@@ -12,6 +12,9 @@ from server import DOCS
 
 
 def build(repository=None, demo=False):
+    # The local preview already contains Library.html. Exercise the browser
+    # link here too, without changing what a download-only deployment hosts.
+    demo = demo or not repository
     version = json.loads((ROOT / "package.json").read_text())["version"]
     repo = repository or "ant-writes-code/public-library"
     check(re.fullmatch(r"[\w.-]+/[\w.-]+", repo), "Expected GitHub owner/repository")
@@ -47,9 +50,9 @@ def build(repository=None, demo=False):
         "sources": f"{len(info['sourceCounts']):,}", "collections": f"{len(info['collections']):,}",
         "size": f"{len(contents)/1e6:.1f}",
         "zip": f"{(release / 'Library.zip').stat().st_size/1e6:.1f}",
-        "demo": '<p class="demo"><a href="Library.html">Try it in your browser ↗</a> · Saves here stay separate from your downloaded file.</p>' if demo else "",
     }
     template = (ROOT / "site/index.html").read_text(encoding="utf-8")
+    template = re.sub(r"{{#demo}}(.*?){{/demo}}", r"\1" if demo else "", template, flags=re.S)
     output = re.sub(r"{{(\w+)}}", lambda m: values[m[1]], template)
     check("{{" not in output, "Unknown template variable")
     (out / "index.html").write_bytes(output.encode())

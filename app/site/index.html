@@ -20,15 +20,26 @@
         <p class="eyebrow">A free, open-source catalog</p>
         <h1 id="intro">Many sources.<br>One library.</h1>
         <p class="lede">Search {{works}} books, audiobooks, films, datasets and works of art. Or browse a curated collection to find something you’d never think to search for. Each listing links to the original site.</p>
-        <div class="actions">
-          <a class="primary" href="{{assets}}Library.html" download>
-            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
-            Download Library.html
+        {{#demo}}<div class="browser">
+          <a class="primary" href="Library.html">Open Library
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
           </a>
-          <a href="{{assets}}Library.zip" download>Get the ZIP <span>({{zip}} MB)</span></a>
+          <p>Opens in your browser. <br>No file to save.</p>
         </div>
-        <p class="version">v{{version}} · {{size}} MB · Double-click to open the offline catalog.</p>
-        {{demo}}
+        <button class="download-toggle" aria-controls="downloads" aria-expanded="false" hidden>
+          Offline downloads
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>{{/demo}}
+        <div id="downloads">
+          <p class="version">For offline use on a computer, save one of these files.</p>
+          <div class="actions">
+            <a class="file" href="{{assets}}Library.html" download>
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+              Library.html ({{size}} MB)
+            </a>
+            <a href="{{assets}}Library.zip" download>ZIP ({{zip}} MB)</a>
+          </div>
+        </div>
       </div>
     </section>
     <section id="tour" class="page tour" aria-labelledby="look">
@@ -60,18 +71,24 @@
           <details open><summary>What sources are included?</summary>
             <p>Library links to public-domain works and other material you can explore for free. You’ll find ebooks from Project Gutenberg and Standard Ebooks, audiobooks from LibriVox and films from the Internet Archive. You can also explore art from The Met and data from the World Bank.</p>
             <p>Browse all {{sources}} sources under <strong>Categories → Sources</strong> or see <a href="{{repo}}/blob/main/docs/ATTRIBUTION.md">sources and credits</a>.</p></details>
+          {{#demo}}<details><summary>Do I need to download Library?</summary>
+            <p>Choose <a href="Library.html">Open Library</a> on your phone, tablet or computer. The layout adjusts to your screen. Your browser loads the catalog (about {{size}} MB) when you open it. You don’t need to save a file or install an app.</p>
+            <p>To open Library without an internet connection, save a copy on your computer. The web version and the downloaded file keep separate saves. Use <strong>Saved → Backup &amp; restore</strong> to move them.</p></details>{{/demo}}
           <details><summary>How do I read, listen or watch?</summary>
-            <p>The download contains the catalog and selected previews. Open a work and follow its link to the provider’s website. For example, open <em>Pride and Prejudice</em>, choose <strong>Audiobooks</strong> and select <strong>LibriVox</strong> beside a recording. You can listen to it or download it there.</p>
+            <p>Library contains the catalog and selected previews. Open a work and follow its link to the provider’s website. For example, open <em>Pride and Prejudice</em>, choose <strong>Audiobooks</strong> and select <strong>LibriVox</strong> beside a recording. You can listen to it or download it there.</p>
             <p>Some providers require a free account. Availability and reuse rights vary by work and country. Check the provider’s terms before sharing or republishing a work.</p></details>
-          <details><summary>How do I open Library.html?</summary>
+          <details><summary>Why is my download stuck on the opening screen?</summary>
+            <p>Some file previews, including Files on iPhone and iPad, can display the opening screen without running the catalog.{{#demo}} Close the preview, visit this page in your browser and choose <a href="Library.html">Open Library</a>.{{/demo}}</p>
+            <p>On a computer, open the downloaded file in a browser with JavaScript enabled. It can take a few seconds to unpack the catalog and prepare search.</p></details>
+          <details><summary>How do I open Library.html on a computer?</summary>
             <p>Save <strong>Library.html</strong> in a folder you’ll keep. If you downloaded the ZIP, extract the HTML file first. Double-click <strong>Library.html</strong> to open it in your desktop browser. You don’t need to install anything or create a Library account.</p></details>
           <details><summary>What works offline?</summary>
-            <p>You can search the entire catalog, browse collections, save works and explore {{charts}} interactive charts offline. The file also includes selected book covers and art previews. You’ll need an internet connection to open the original works and full datasets on provider websites.</p></details>
+            <p>With the desktop download, you can search the entire catalog, browse collections, save works and explore {{charts}} interactive charts offline. The file also includes selected book covers and art previews. You’ll need an internet connection to open the original works and full datasets on provider websites.</p></details>
           <details><summary>How do I get updates and keep my saves?</summary>
             <p>Each file is a snapshot of the catalog at the time of release. To get new listings, download <strong>Library.html</strong> from the <a href="{{repo}}/releases/latest">latest release</a>. Your copy won’t update automatically.</p>
             <p>Before moving or replacing your file, use <strong>Saved → Backup &amp; restore → Download backup</strong> to keep your bookmarks, lists and collection progress. Open the new file in the same location and browser profile. If your saves are missing, <a href="{{repo}}/blob/main/docs/user-guide.md#moving-to-another-computer-or-browser">restore your backup</a>.</p></details>
           <details><summary>What happens to my searches and saves?</summary>
-            <p>The downloaded file runs searches locally and has no analytics. Your browser stores your saves and may keep searches in its history. Following a link connects you to the destination site. If you turn on online art previews, your browser requests images from museums. <a href="{{repo}}/blob/main/docs/PRIVACY.md">Privacy details</a></p></details>
+            <p>Library runs searches on your device and has no analytics. Your browser stores your saves and may keep searches in its history. Following a link connects you to the destination site. If you turn on online art previews, your browser requests images from museums. <a href="{{repo}}/blob/main/docs/PRIVACY.md">Privacy details</a></p></details>
           <details><summary>Can I suggest a collection or report a broken link?</summary>
             <p>Yes. <a href="{{repo}}/issues/new?template=collection.yml">Suggest a collection</a> with a question and one work to start with, or <a href="{{repo}}/issues/new?template=correction.yml">report a broken link</a> with the title and source. These reports are public on GitHub. Leave out personal details.</p></details>
         </div>

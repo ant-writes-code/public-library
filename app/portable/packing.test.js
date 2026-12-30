@@ -43,3 +43,13 @@ test('the bundled decoder preserves records and UTF-8 across Zstandard blocks', 
   assert.throws(() => readBooks(packed.slice(0, Math.floor(packed.length / 2))))
   assert.throws(() => readBooks(pack(data.trimEnd(), true)), /Truncated/)
 })
+
+test('unpacking reports increasing counts while the catalog is still being read', () => {
+  const total = 15000
+  const packed = pack('{"title":"A work"}\n'.repeat(total), true)
+  const counts = []
+  assert.equal(readBooks(packed, n => counts.push(n)).length, total)
+  assert.ok(counts.length >= 2)
+  assert.ok(counts[0] > 0 && counts[0] < total)
+  assert.ok(counts.every((n, i) => n <= total && (!i || n > counts[i - 1])))
+})

@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       include_demo:
-        description: Offer a live copy of Library in addition to the download links
+        description: Include Open Library for browser access alongside offline downloads
         type: boolean
-        default: false
+        default: true
 permissions:
   contents: read
 concurrency:
