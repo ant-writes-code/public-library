@@ -20,8 +20,8 @@
     "portable": "npm run build && python3 build_portable.py"
   },
   "dependencies": {
-    "@fontsource-variable/dm-sans": "^6.0.0",
-    "@fontsource-variable/source-serif-4": "^6.0.1",
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/source-serif-4": "^6.0.2",
     "fzstd": "0.1.1",
     "lucide-react": "^1.96.0",
     "react": "^19.3.1",
